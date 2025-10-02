@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import Button from "../components/Button";
 import { CheckCircle, AlertCircle } from "lucide-react";
 
 interface FormData {
@@ -97,7 +96,7 @@ const Contact: React.FC = () => {
 
   if (isSuccess) {
     return (
-      <div className="min-h-screen pt-20 pb-16">
+      <div className="min-h-screen pt-24 pb-16">
         <div className="container mx-auto px-4 max-w-2xl">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -123,7 +122,7 @@ const Contact: React.FC = () => {
               whileTap={{ scale: 0.95 }}
               transition={{ type: "spring", stiffness: 200 }}
               onClick={() => setIsSuccess(false)}
-              className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors focus-ring"
+              className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
             >
               Send Another Message
             </motion.button>
@@ -134,7 +133,7 @@ const Contact: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen pt-20 pb-16">
+    <div className="min-h-screen pt-24 pb-16">
       <div className="container mx-auto px-4 max-w-2xl">
         {/* Header */}
         <motion.div
@@ -162,118 +161,116 @@ const Contact: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
-          className="relative"
+          className="relative max-w-xl mx-auto"
         >
           <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-2xl" />
           <div className="relative glass rounded-3xl p-8 md:p-12">
-          <form onSubmit={handleSubmit} className="space-y-6">
-            {/* Name Field */}
-            <div>
-              <label htmlFor="name" className="block text-sm font-medium text-white mb-2">
-                Name *
-              </label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                value={formData.name}
-                onChange={handleInputChange}
-                className={`w-full px-4 py-3 rounded-lg bg-neutral-800 border text-white placeholder-neutral-400 focus-ring ${
-                  errors.name ? "border-red-500" : "border-neutral-600 focus:border-blue-500"
-                }`}
-                placeholder="Your full name"
-                aria-describedby={errors.name ? "name-error" : undefined}
-              />
-              {errors.name && (
-                <div id="name-error" className="flex items-center mt-2 text-red-400 text-sm">
-                  <AlertCircle className="w-4 h-4 mr-2" />
-                  {errors.name}
-                </div>
-              )}
-            </div>
+            <form onSubmit={handleSubmit} className="space-y-6">
+              {/* Name Field */}
+              <div>
+                <label htmlFor="name" className="block text-sm font-medium text-neutral-300 mb-2">
+                  Name *
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  value={formData.name}
+                  onChange={handleInputChange}
+                  className={`w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none ${
+                    errors.name ? "border-red-500" : "border-purple-500/20"
+                  }`}
+                  placeholder="Your full name"
+                  aria-describedby={errors.name ? "name-error" : undefined}
+                />
+                {errors.name && (
+                  <div id="name-error" className="flex items-center mt-2 text-red-400 text-sm">
+                    <AlertCircle className="w-4 h-4 mr-2" />
+                    {errors.name}
+                  </div>
+                )}
+              </div>
 
-            {/* Email Field */}
-            <div>
-              <label htmlFor="email" className="block text-sm font-medium text-white mb-2">
-                Email *
-              </label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                value={formData.email}
-                onChange={handleInputChange}
-                className={`w-full px-4 py-3 rounded-lg bg-neutral-800 border text-white placeholder-neutral-400 focus-ring ${
-                  errors.email ? "border-red-500" : "border-neutral-600 focus:border-blue-500"
-                }`}
-                placeholder="your@email.com"
-                aria-describedby={errors.email ? "email-error" : undefined}
-              />
-              {errors.email && (
-                <div id="email-error" className="flex items-center mt-2 text-red-400 text-sm">
-                  <AlertCircle className="w-4 h-4 mr-2" />
-                  {errors.email}
-                </div>
-              )}
-            </div>
+              {/* Email Field */}
+              <div>
+                <label htmlFor="email" className="block text-sm font-medium text-neutral-300 mb-2">
+                  Email *
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleInputChange}
+                  className={`w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none ${
+                    errors.email ? "border-red-500" : "border-purple-500/20"
+                  }`}
+                  placeholder="your@email.com"
+                  aria-describedby={errors.email ? "email-error" : undefined}
+                />
+                {errors.email && (
+                  <div id="email-error" className="flex items-center mt-2 text-red-400 text-sm">
+                    <AlertCircle className="w-4 h-4 mr-2" />
+                    {errors.email}
+                  </div>
+                )}
+              </div>
 
-            {/* Company Field */}
-            <div>
-              <label htmlFor="company" className="block text-sm font-medium text-white mb-2">
-                Company
-              </label>
-              <input
-                type="text"
-                id="company"
-                name="company"
-                value={formData.company}
-                onChange={handleInputChange}
-                className="w-full px-4 py-3 rounded-lg bg-neutral-800 border border-neutral-600 text-white placeholder-neutral-400 focus-ring focus:border-blue-500"
-                placeholder="Your company name (optional)"
-              />
-            </div>
+              {/* Company Field */}
+              <div>
+                <label htmlFor="company" className="block text-sm font-medium text-neutral-300 mb-2">
+                  Company
+                </label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  value={formData.company}
+                  onChange={handleInputChange}
+                  className="w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border border-purple-500/20 text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none"
+                  placeholder="Your company name (optional)"
+                />
+              </div>
 
-            {/* Message Field */}
-            <div>
-              <label htmlFor="message" className="block text-sm font-medium text-white mb-2">
-                Message *
-              </label>
-              <textarea
-                id="message"
-                name="message"
-                value={formData.message}
-                onChange={handleInputChange}
-                rows={6}
-                className={`w-full px-4 py-3 rounded-lg bg-neutral-800 border text-white placeholder-neutral-400 focus-ring resize-none ${
-                  errors.message ? "border-red-500" : "border-neutral-600 focus:border-blue-500"
-                }`}
-                placeholder="Tell us about your project, goals, and any specific requirements..."
-                aria-describedby={errors.message ? "message-error" : undefined}
-              />
-              {errors.message && (
-                <div id="message-error" className="flex items-center mt-2 text-red-400 text-sm">
-                  <AlertCircle className="w-4 h-4 mr-2" />
-                  {errors.message}
-                </div>
-              )}
-            </div>
+              {/* Message Field */}
+              <div>
+                <label htmlFor="message" className="block text-sm font-medium text-neutral-300 mb-2">
+                  Message *
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  value={formData.message}
+                  onChange={handleInputChange}
+                  rows={4}
+                  className={`w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none resize-none ${
+                    errors.message ? "border-red-500" : "border-purple-500/20"
+                  }`}
+                  placeholder="Tell us about your project, goals, and any specific requirements..."
+                  aria-describedby={errors.message ? "message-error" : undefined}
+                />
+                {errors.message && (
+                  <div id="message-error" className="flex items-center mt-2 text-red-400 text-sm">
+                    <AlertCircle className="w-4 h-4 mr-2" />
+                    {errors.message}
+                  </div>
+                )}
+              </div>
 
-            {/* Privacy Note */}
-            <p className="text-sm text-neutral-400">
-              We'll never share your info.
-            </p>
+              {/* Privacy Note */}
+              <p className="text-xs text-neutral-500 mt-2">
+                We'll never share your info.
+              </p>
 
-            {/* Submit Button */}
-            <Button
-              type="submit"
-              disabled={isSubmitting}
-              size="lg"
-              variant="primary"
-              className="w-full"
-            >
-              {isSubmitting ? "Sending..." : "Send Message"}
-            </Button>
-          </form>
+              {/* Submit Button */}
+              <button
+                type="submit"
+                disabled={isSubmitting}
+                className="w-full px-6 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium rounded-full shadow-md hover:scale-105 transition-transform focus:outline-none focus:ring-2 focus:ring-purple-500/50 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
+              >
+                {isSubmitting ? "Sending..." : "Send Message"}
+              </button>
+            </form>
           </div>
         </motion.div>
       </div>

@@ -3,109 +3,17 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import Button from "../components/Button";
 import OrganicDivider from "../components/OrganicDivider";
-import LogoLoop from "@/components/LogoLoop";
-import { SpeedIcon, MobileIcon, SupportIcon, BuildIcon, HostIcon, MaintainIcon } from "../components/icons/AbstractIcons";
+import { BuildIcon, HostIcon, MaintainIcon } from "../components/icons/AbstractIcons";
 import PixelBlastBackground from "../components/backgrounds/PixelBlastBackground";
 
 const Home: React.FC = () => {
-  // Technology logos for the LogoLoop
-  const techLogos = [
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">R</span>
-          </div>
-          <span className="font-semibold">React</span>
-        </div>
-      ),
-      title: "React"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">N</span>
-          </div>
-          <span className="font-semibold">Next.js</span>
-        </div>
-      ),
-      title: "Next.js"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-purple-500 to-purple-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">T</span>
-          </div>
-          <span className="font-semibold">TypeScript</span>
-        </div>
-      ),
-      title: "TypeScript"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">T</span>
-          </div>
-          <span className="font-semibold">Tailwind</span>
-        </div>
-      ),
-      title: "Tailwind CSS"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">V</span>
-          </div>
-          <span className="font-semibold">Vite</span>
-        </div>
-      ),
-      title: "Vite"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">N</span>
-          </div>
-          <span className="font-semibold">Node.js</span>
-        </div>
-      ),
-      title: "Node.js"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">J</span>
-          </div>
-          <span className="font-semibold">JavaScript</span>
-        </div>
-      ),
-      title: "JavaScript"
-    },
-    {
-      node: (
-        <div className="flex items-center space-x-2 text-white">
-          <div className="w-8 h-8 bg-gradient-to-br from-pink-500 to-pink-600 rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-sm">S</span>
-          </div>
-          <span className="font-semibold">Sass</span>
-        </div>
-      ),
-      title: "Sass"
-    }
-  ];
 
   return (
     <div className="relative min-h-screen">
       {/* Skip to content link for accessibility */}
       <a
         href="#content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-blue-600 text-white px-4 py-2 rounded-md z-50 focus-ring"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-blue-600 text-white px-4 py-2 rounded-md z-50 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
       >
         Skip to main content
       </a>
@@ -150,32 +58,6 @@ const Home: React.FC = () => {
             </div>
 
             {/* Value Bullets */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: true }}
-              className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto pt-16"
-            >
-              <div className="flex flex-col items-center space-y-3 text-neutral-300 group">
-                <div className="p-3 rounded-2xl bg-gradient-to-br from-indigo-500/20 to-purple-500/20 group-hover:from-indigo-500/30 group-hover:to-purple-500/30 transition-all duration-300">
-                  <SpeedIcon className="w-8 h-8 text-indigo-400" />
-                </div>
-                <span className="font-medium text-lg">Lightning-fast</span>
-              </div>
-              <div className="flex flex-col items-center space-y-3 text-neutral-300 group">
-                <div className="p-3 rounded-2xl bg-gradient-to-br from-purple-500/20 to-violet-500/20 group-hover:from-purple-500/30 group-hover:to-violet-500/30 transition-all duration-300">
-                  <MobileIcon className="w-8 h-8 text-purple-400" />
-                </div>
-                <span className="font-medium text-lg">Mobile-first</span>
-              </div>
-              <div className="flex flex-col items-center space-y-3 text-neutral-300 group">
-                <div className="p-3 rounded-2xl bg-gradient-to-br from-violet-500/20 to-indigo-500/20 group-hover:from-violet-500/30 group-hover:to-indigo-500/30 transition-all duration-300">
-                  <SupportIcon className="w-8 h-8 text-violet-400" />
-                </div>
-                <span className="font-medium text-lg">Ongoing support</span>
-              </div>
-            </motion.div>
           </motion.div>
         </section>
 

@@ -17,19 +17,19 @@ const Footer: React.FC = () => {
           <nav className="flex space-x-6">
             <Link
               to="/"
-              className="text-neutral-400 hover:text-white transition-colors focus-ring rounded-md px-2 py-1 text-sm"
+              className="text-neutral-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1 text-sm"
             >
               Home
             </Link>
             <Link
               to="/pricing"
-              className="text-neutral-400 hover:text-white transition-colors focus-ring rounded-md px-2 py-1 text-sm"
+              className="text-neutral-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1 text-sm"
             >
               Pricing
             </Link>
             <Link
               to="/contact"
-              className="text-neutral-400 hover:text-white transition-colors focus-ring rounded-md px-2 py-1 text-sm"
+              className="text-neutral-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1 text-sm"
             >
               Contact
             </Link>

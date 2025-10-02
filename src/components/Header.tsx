@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { motion } from "framer-motion";
-import Button from "./Button";
 import { Menu, X } from "lucide-react";
 
 const Header: React.FC = () => {
@@ -16,106 +15,101 @@ const Header: React.FC = () => {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full glass">
-      <div className="container mx-auto px-4">
-        <div className="flex h-16 items-center justify-between">
-          {/* Brand */}
-          <motion.div
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            transition={{ type: "spring", stiffness: 200 }}
-          >
-            <Link 
-              to="/" 
-              className="text-xl font-bold text-white hover:text-blue-400 transition-colors focus-ring rounded-md px-2 py-1"
-              onClick={handleMobileMenuClose}
-            >
-              Pixel Lift
-            </Link>
-          </motion.div>
+    <header className="fixed top-4 left-1/2 -translate-x-1/2 z-50 rounded-full px-6 py-3 flex items-center justify-between w-[90%] max-w-5xl glass">
+      {/* Brand */}
+      <motion.div
+        whileHover={{ scale: 1.05 }}
+        whileTap={{ scale: 0.95 }}
+        transition={{ type: "spring", stiffness: 200 }}
+      >
+        <Link 
+          to="/" 
+          className="text-lg font-bold text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+          onClick={handleMobileMenuClose}
+        >
+          Pixel Lift
+        </Link>
+      </motion.div>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+      {/* Desktop Navigation */}
+      <nav className="hidden md:flex items-center gap-x-6">
+        <NavLink
+          to="/"
+          className="text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+        >
+          Home
+        </NavLink>
+        <NavLink
+          to="/pricing"
+          className="text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+        >
+          Pricing
+        </NavLink>
+        <NavLink
+          to="/contact"
+          className="text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+        >
+          Contact
+        </NavLink>
+        <Link
+          to="/contact"
+          className="ml-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
+        >
+          Get a Quote
+        </Link>
+      </nav>
+
+      {/* Mobile Menu Button */}
+      <button
+        onClick={handleMobileMenuToggle}
+        className="md:hidden text-white focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md p-2"
+        aria-label="Toggle mobile menu"
+        aria-expanded={isMobileMenuOpen}
+      >
+        {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+      </button>
+
+      {/* Mobile Menu Panel */}
+      {isMobileMenuOpen && (
+        <motion.div
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -20 }}
+          transition={{ duration: 0.2 }}
+          className="md:hidden absolute top-16 left-0 w-full bg-neutral-900/90 backdrop-blur-lg border-b border-white/10 py-4 rounded-lg"
+        >
+          <nav className="flex flex-col items-center space-y-4">
             <NavLink
               to="/"
-              className={({ isActive }) =>
-                `text-neutral-300 hover:text-white transition-colors focus-ring rounded-md px-3 py-2 ${
-                  isActive ? "text-white font-medium" : ""
-                }`
-              }
+              className="text-neutral-300 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-3 py-2"
+              onClick={handleMobileMenuClose}
             >
               Home
             </NavLink>
             <NavLink
               to="/pricing"
-              className={({ isActive }) =>
-                `text-neutral-300 hover:text-white transition-colors focus-ring rounded-md px-3 py-2 ${
-                  isActive ? "text-white font-medium" : ""
-                }`
-              }
+              className="text-neutral-300 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-3 py-2"
+              onClick={handleMobileMenuClose}
             >
               Pricing
             </NavLink>
             <NavLink
               to="/contact"
-              className={({ isActive }) =>
-                `text-neutral-300 hover:text-white transition-colors focus-ring rounded-md px-3 py-2 ${
-                  isActive ? "text-white font-medium" : ""
-                }`
-              }
+              className="text-neutral-300 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-3 py-2"
+              onClick={handleMobileMenuClose}
             >
               Contact
             </NavLink>
-            <Button asChild size="md" variant="primary">
-              <Link to="/contact">Get a Quote</Link>
-            </Button>
+            <Link
+              to="/contact"
+              className="mt-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
+              onClick={handleMobileMenuClose}
+            >
+              Get a Quote
+            </Link>
           </nav>
-
-          {/* Mobile Menu Button */}
-          <button
-            onClick={handleMobileMenuToggle}
-            className="md:hidden p-2 text-neutral-300 hover:text-white transition-colors focus-ring rounded-md"
-            aria-expanded={isMobileMenuOpen}
-            aria-label="Toggle mobile menu"
-          >
-            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
-        </div>
-
-        {/* Mobile Navigation */}
-        {isMobileMenuOpen && (
-          <div className="md:hidden border-t border-white/10 py-4">
-            <nav className="flex flex-col space-y-2">
-              <NavLink
-                to="/"
-                className="text-neutral-300 hover:text-white transition-colors focus-ring rounded-md px-3 py-2"
-                onClick={handleMobileMenuClose}
-              >
-                Home
-              </NavLink>
-              <NavLink
-                to="/pricing"
-                className="text-neutral-300 hover:text-white transition-colors focus-ring rounded-md px-3 py-2"
-                onClick={handleMobileMenuClose}
-              >
-                Pricing
-              </NavLink>
-              <NavLink
-                to="/contact"
-                className="text-neutral-300 hover:text-white transition-colors focus-ring rounded-md px-3 py-2"
-                onClick={handleMobileMenuClose}
-              >
-                Contact
-              </NavLink>
-              <div className="mt-4">
-                <Button asChild size="md" variant="primary" className="w-full">
-                  <Link to="/contact" onClick={handleMobileMenuClose}>Get a Quote</Link>
-                </Button>
-              </div>
-            </nav>
-          </div>
-        )}
-      </div>
+        </motion.div>
+      )}
     </header>
   );
 };

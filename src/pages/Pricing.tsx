@@ -8,7 +8,7 @@ import { CheckIcon } from "../components/icons/AbstractIcons";
 
 const Pricing: React.FC = () => {
   return (
-    <div className="min-h-screen pt-20 pb-16">
+    <div className="min-h-screen pt-24 pb-16">
       <div className="container mx-auto px-4 max-w-4xl">
         {/* Header */}
         <motion.div
@@ -123,7 +123,7 @@ const Pricing: React.FC = () => {
           <div className="space-y-4">
             {/* FAQ 1 */}
             <details className="glass rounded-lg group">
-              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus-ring rounded-lg">
+              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-lg">
                 <span className="text-lg font-semibold text-white">
                   What's included in $500?
                 </span>
@@ -140,7 +140,7 @@ const Pricing: React.FC = () => {
 
             {/* FAQ 2 */}
             <details className="glass rounded-lg group">
-              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus-ring rounded-lg">
+              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-lg">
                 <span className="text-lg font-semibold text-white">
                   What's the $15/month cover?
                 </span>
@@ -157,7 +157,7 @@ const Pricing: React.FC = () => {
 
             {/* FAQ 3 */}
             <details className="glass rounded-lg group">
-              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus-ring rounded-lg">
+              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-lg">
                 <span className="text-lg font-semibold text-white">
                   Can I add pages later?
                 </span>
@@ -174,7 +174,7 @@ const Pricing: React.FC = () => {
 
             {/* FAQ 4 */}
             <details className="glass rounded-lg group">
-              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus-ring rounded-lg">
+              <summary className="flex items-center justify-between p-6 cursor-pointer list-none focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-lg">
                 <span className="text-lg font-semibold text-white">
                   How long does it take?
                 </span>

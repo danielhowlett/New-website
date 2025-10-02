@@ -14,8 +14,9 @@ const config: Config = {
     },
     extend: {
       fontFamily: {
+        sans: ['Space Grotesk', 'sans-serif'],
         'heading': ['Space Grotesk', 'sans-serif'],
-        'body': ['Inter Tight', 'sans-serif'],
+        'body': ['Space Grotesk', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
