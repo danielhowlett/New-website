@@ -17,9 +17,9 @@ export default defineConfig({
       // your exact current host:
       "2dc2fe30-d1d8-4ae0-b890-6fb4fcd790f3-00-ueicvcdap794.spock.replit.dev",
       // wildcards so future Replit URLs work too:
-      /\.replit\.dev$/,
-      /\.repl\.co$/,
-      /spock\.replit\.dev$/,
+      ".replit.dev",
+      ".repl.co",
+      "spock.replit.dev",
     ],
     // HMR over HTTPS proxy in Replit
     hmr: { clientPort: 443 },

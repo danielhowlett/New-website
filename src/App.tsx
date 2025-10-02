@@ -1,14 +1,32 @@
-import { Routes, Route } from "react-router-dom";
-import Landing from "./pages/Landing.tsx";
-import Pricing from "./pages/Pricing.tsx";
-import Contact from "./pages/Contact.tsx";
+import { Routes, Route, Outlet } from "react-router-dom";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import SiteBackground from "./components/SiteBackground";
+import Home from "./pages/Home";
+import Pricing from "./pages/Pricing";
+import Contact from "./pages/Contact";
+
+const AppLayout: React.FC = () => {
+  return (
+    <div className="min-h-dvh relative flex flex-col">
+      <SiteBackground />
+      <Header />
+      <main className="container mx-auto px-4 flex-1">
+        <Outlet />
+      </main>
+      <Footer />
+    </div>
+  );
+};
 
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Landing />} />
-      <Route path="/pricing" element={<Pricing />} />
-      <Route path="/contact" element={<Contact />} />
+      <Route path="/" element={<AppLayout />}>
+        <Route index element={<Home />} />
+        <Route path="pricing" element={<Pricing />} />
+        <Route path="contact" element={<Contact />} />
+      </Route>
     </Routes>
   );
 }

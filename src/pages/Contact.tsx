@@ -1,10 +1,284 @@
-export default function Contact() {
-  return (
-    <section className="min-h-screen flex flex-col items-center justify-center bg-black text-white">
-      <h1 className="text-4xl font-bold">Contact Us</h1>
-      <p className="mt-4 text-lg text-white/70">
-        Email: hello@pixellift.com
-      </p>
-    </section>
-  );
+import React, { useState } from "react";
+import { motion } from "framer-motion";
+import Button from "../components/Button";
+import { CheckCircle, AlertCircle } from "lucide-react";
+
+interface FormData {
+  name: string;
+  email: string;
+  company: string;
+  message: string;
 }
+
+interface FormErrors {
+  name?: string;
+  email?: string;
+  message?: string;
+}
+
+const Contact: React.FC = () => {
+  const [formData, setFormData] = useState<FormData>({
+    name: "",
+    email: "",
+    company: "",
+    message: "",
+  });
+
+  const [errors, setErrors] = useState<FormErrors>({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSuccess, setIsSuccess] = useState(false);
+
+  const validateForm = (): boolean => {
+    const newErrors: FormErrors = {};
+
+    // Name validation
+    if (!formData.name.trim()) {
+      newErrors.name = "Name is required";
+    }
+
+    // Email validation
+    if (!formData.email.trim()) {
+      newErrors.email = "Email is required";
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) {
+      newErrors.email = "Please enter a valid email address";
+    }
+
+    // Message validation
+    if (!formData.message.trim()) {
+      newErrors.message = "Message is required";
+    } else if (formData.message.trim().length < 10) {
+      newErrors.message = "Message must be at least 10 characters long";
+    }
+
+    setErrors(newErrors);
+    return Object.keys(newErrors).length === 0;
+  };
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    const { name, value } = e.target;
+    setFormData(prev => ({ ...prev, [name]: value }));
+    
+    // Clear error when user starts typing
+    if (errors[name as keyof FormErrors]) {
+      setErrors(prev => ({ ...prev, [name]: undefined }));
+    }
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    if (!validateForm()) {
+      // Focus first error field
+      const firstErrorField = Object.keys(errors)[0] as keyof FormErrors;
+      if (firstErrorField) {
+        const element = document.querySelector(`[name="${firstErrorField}"]`) as HTMLElement;
+        element?.focus();
+      }
+      return;
+    }
+
+    setIsSubmitting(true);
+
+    // Simulate form submission
+    try {
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
+      // Log form data (in real app, this would be sent to server)
+      console.log("Form submitted:", formData);
+      
+      setIsSuccess(true);
+      setFormData({ name: "", email: "", company: "", message: "" });
+    } catch (error) {
+      console.error("Form submission error:", error);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  if (isSuccess) {
+    return (
+      <div className="min-h-screen pt-20 pb-16">
+        <div className="container mx-auto px-4 max-w-2xl">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.5 }}
+            className="glass rounded-2xl p-8 text-center"
+          >
+            <motion.div
+              initial={{ scale: 0 }}
+              animate={{ scale: 1 }}
+              transition={{ delay: 0.2, type: "spring", stiffness: 200 }}
+            >
+              <CheckCircle className="w-16 h-16 text-green-400 mx-auto mb-6" />
+            </motion.div>
+            <h1 className="text-3xl font-bold text-white mb-4">
+              Thank you!
+            </h1>
+            <p className="text-xl text-neutral-300 mb-8">
+              We've received your message and will reach out within 1-2 business days.
+            </p>
+            <motion.button
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              transition={{ type: "spring", stiffness: 200 }}
+              onClick={() => setIsSuccess(false)}
+              className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors focus-ring"
+            >
+              Send Another Message
+            </motion.button>
+          </motion.div>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen pt-20 pb-16">
+      <div className="container mx-auto px-4 max-w-2xl">
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="text-center mb-16"
+        >
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+            Let's build your
+            <br />
+            <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
+              site
+            </span>
+          </h1>
+          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
+            Tell us about your business and we'll reach out within 1–2 business days.
+          </p>
+        </motion.div>
+
+        {/* Contact Form */}
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          viewport={{ once: true }}
+          className="relative"
+        >
+          <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-2xl" />
+          <div className="relative glass rounded-3xl p-8 md:p-12">
+          <form onSubmit={handleSubmit} className="space-y-6">
+            {/* Name Field */}
+            <div>
+              <label htmlFor="name" className="block text-sm font-medium text-white mb-2">
+                Name *
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                value={formData.name}
+                onChange={handleInputChange}
+                className={`w-full px-4 py-3 rounded-lg bg-neutral-800 border text-white placeholder-neutral-400 focus-ring ${
+                  errors.name ? "border-red-500" : "border-neutral-600 focus:border-blue-500"
+                }`}
+                placeholder="Your full name"
+                aria-describedby={errors.name ? "name-error" : undefined}
+              />
+              {errors.name && (
+                <div id="name-error" className="flex items-center mt-2 text-red-400 text-sm">
+                  <AlertCircle className="w-4 h-4 mr-2" />
+                  {errors.name}
+                </div>
+              )}
+            </div>
+
+            {/* Email Field */}
+            <div>
+              <label htmlFor="email" className="block text-sm font-medium text-white mb-2">
+                Email *
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                value={formData.email}
+                onChange={handleInputChange}
+                className={`w-full px-4 py-3 rounded-lg bg-neutral-800 border text-white placeholder-neutral-400 focus-ring ${
+                  errors.email ? "border-red-500" : "border-neutral-600 focus:border-blue-500"
+                }`}
+                placeholder="your@email.com"
+                aria-describedby={errors.email ? "email-error" : undefined}
+              />
+              {errors.email && (
+                <div id="email-error" className="flex items-center mt-2 text-red-400 text-sm">
+                  <AlertCircle className="w-4 h-4 mr-2" />
+                  {errors.email}
+                </div>
+              )}
+            </div>
+
+            {/* Company Field */}
+            <div>
+              <label htmlFor="company" className="block text-sm font-medium text-white mb-2">
+                Company
+              </label>
+              <input
+                type="text"
+                id="company"
+                name="company"
+                value={formData.company}
+                onChange={handleInputChange}
+                className="w-full px-4 py-3 rounded-lg bg-neutral-800 border border-neutral-600 text-white placeholder-neutral-400 focus-ring focus:border-blue-500"
+                placeholder="Your company name (optional)"
+              />
+            </div>
+
+            {/* Message Field */}
+            <div>
+              <label htmlFor="message" className="block text-sm font-medium text-white mb-2">
+                Message *
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                value={formData.message}
+                onChange={handleInputChange}
+                rows={6}
+                className={`w-full px-4 py-3 rounded-lg bg-neutral-800 border text-white placeholder-neutral-400 focus-ring resize-none ${
+                  errors.message ? "border-red-500" : "border-neutral-600 focus:border-blue-500"
+                }`}
+                placeholder="Tell us about your project, goals, and any specific requirements..."
+                aria-describedby={errors.message ? "message-error" : undefined}
+              />
+              {errors.message && (
+                <div id="message-error" className="flex items-center mt-2 text-red-400 text-sm">
+                  <AlertCircle className="w-4 h-4 mr-2" />
+                  {errors.message}
+                </div>
+              )}
+            </div>
+
+            {/* Privacy Note */}
+            <p className="text-sm text-neutral-400">
+              We'll never share your info.
+            </p>
+
+            {/* Submit Button */}
+            <Button
+              type="submit"
+              disabled={isSubmitting}
+              size="lg"
+              variant="primary"
+              className="w-full"
+            >
+              {isSubmitting ? "Sending..." : "Send Message"}
+            </Button>
+          </form>
+          </div>
+        </motion.div>
+      </div>
+    </div>
+  );
+};
+
+export default Contact;
