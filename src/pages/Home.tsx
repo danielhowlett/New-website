@@ -8,13 +8,96 @@ import { SpeedIcon, MobileIcon, SupportIcon, BuildIcon, HostIcon, MaintainIcon }
 import PixelBlastBackground from "../components/backgrounds/PixelBlastBackground";
 
 const Home: React.FC = () => {
-  const companyLogos = [
-    { node: <div className="text-white/90 text-2xl font-bold">Stripe</div>, title: "Stripe" },
-    { node: <div className="text-white/90 text-2xl font-bold">Shopify</div>, title: "Shopify" },
-    { node: <div className="text-white/90 text-2xl font-bold">Airbnb</div>, title: "Airbnb" },
-    { node: <div className="text-white/90 text-2xl font-bold">Netflix</div>, title: "Netflix" },
-    { node: <div className="text-white/90 text-2xl font-bold">Uber</div>, title: "Uber" },
-    { node: <div className="text-white/90 text-2xl font-bold">Spotify</div>, title: "Spotify" },
+  // Technology logos for the LogoLoop
+  const techLogos = [
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">R</span>
+          </div>
+          <span className="font-semibold">React</span>
+        </div>
+      ),
+      title: "React"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-green-500 to-green-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">N</span>
+          </div>
+          <span className="font-semibold">Next.js</span>
+        </div>
+      ),
+      title: "Next.js"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-purple-500 to-purple-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">T</span>
+          </div>
+          <span className="font-semibold">TypeScript</span>
+        </div>
+      ),
+      title: "TypeScript"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">T</span>
+          </div>
+          <span className="font-semibold">Tailwind</span>
+        </div>
+      ),
+      title: "Tailwind CSS"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-orange-500 to-orange-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">V</span>
+          </div>
+          <span className="font-semibold">Vite</span>
+        </div>
+      ),
+      title: "Vite"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-red-500 to-red-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">N</span>
+          </div>
+          <span className="font-semibold">Node.js</span>
+        </div>
+      ),
+      title: "Node.js"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-yellow-500 to-yellow-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">J</span>
+          </div>
+          <span className="font-semibold">JavaScript</span>
+        </div>
+      ),
+      title: "JavaScript"
+    },
+    {
+      node: (
+        <div className="flex items-center space-x-2 text-white">
+          <div className="w-8 h-8 bg-gradient-to-br from-pink-500 to-pink-600 rounded-lg flex items-center justify-center">
+            <span className="text-white font-bold text-sm">S</span>
+          </div>
+          <span className="font-semibold">Sass</span>
+        </div>
+      ),
+      title: "Sass"
+    }
   ];
 
   return (
@@ -96,14 +179,6 @@ const Home: React.FC = () => {
           </motion.div>
         </section>
 
-        <section className="py-16 text-center">
-          <h2 className="text-2xl font-semibold text-white mb-8">
-            Trusted by leading brands
-          </h2>
-          <div className="max-w-5xl mx-auto">
-            <LogoLoop logos={companyLogos} speed={60} direction="left" logoHeight={40} gap={48} pauseOnHover={true} fadeOut={true} scaleOnHover={true} />
-          </div>
-        </section>
 
         {/* Organic Divider */}
         <OrganicDivider variant="wave" className="text-neutral-900/20" />
