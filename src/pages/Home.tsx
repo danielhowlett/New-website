@@ -179,20 +179,6 @@ const Home: React.FC = () => {
           </motion.div>
         </section>
 
-        {/* Trusted Brands Section */}
-        <section className="py-16 text-center">
-          <h2 className="text-2xl font-semibold text-white mb-8">Trusted by leading brands</h2>
-          <LogoLoop
-            logos={techLogos}
-            speed={60}
-            direction="left"
-            logoHeight={40}
-            gap={48}
-            pauseOnHover={true}
-            fadeOut={true}
-            scaleOnHover={true}
-          />
-        </section>
 
         {/* Organic Divider */}
         <OrganicDivider variant="wave" className="text-neutral-900/20" />
