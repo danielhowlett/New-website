@@ -36,20 +36,20 @@ const Pricing: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: true }}
-          className="relative mb-20 max-w-3xl mx-auto"
+          className="relative mb-20 max-w-2xl mx-auto"
         >
           <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-purple-500/20 rounded-3xl blur-2xl" />
-          <div className="relative glass rounded-3xl p-8 md:p-12">
+          <div className="relative glass rounded-3xl p-8 md:p-10">
             <div className="text-center">
-              <div className="mb-12">
-                <div className="text-6xl md:text-7xl font-bold text-white mb-4">
+              <div className="mb-10">
+                <div className="text-5xl md:text-6xl font-bold text-white mb-3">
                   $500
                 </div>
-                <div className="text-2xl text-neutral-300 mb-6">
+                <div className="text-lg text-neutral-300 mb-5">
                   up front
                 </div>
                 
-                <div className="text-3xl md:text-4xl font-semibold bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
+                <div className="text-2xl md:text-3xl font-semibold bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
                   Then just $15/month
                 </div>
               </div>
@@ -60,37 +60,37 @@ const Pricing: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.4 }}
                 viewport={{ once: true }}
-                className="space-y-6 mb-12 text-left max-w-2xl mx-auto"
+                className="space-y-5 mb-10 text-left max-w-xl mx-auto"
               >
-                <div className="flex items-center space-x-4">
+                <div className="flex items-center space-x-3">
                   <div className="flex-shrink-0">
-                    <CheckIcon className="w-6 h-6 text-green-400" />
+                    <CheckIcon className="w-5 h-5 text-green-400" />
                   </div>
-                  <span className="text-neutral-300 text-lg">Custom responsive site (up to 5 pages)</span>
+                  <span className="text-neutral-300 text-base">Custom responsive site (up to 5 pages)</span>
                 </div>
-                <div className="flex items-center space-x-4">
+                <div className="flex items-center space-x-3">
                   <div className="flex-shrink-0">
-                    <CheckIcon className="w-6 h-6 text-green-400" />
+                    <CheckIcon className="w-5 h-5 text-green-400" />
                   </div>
-                  <span className="text-neutral-300 text-lg">Hosting + SSL</span>
+                  <span className="text-neutral-300 text-base">Hosting + SSL</span>
                 </div>
-                <div className="flex items-center space-x-4">
+                <div className="flex items-center space-x-3">
                   <div className="flex-shrink-0">
-                    <CheckIcon className="w-6 h-6 text-green-400" />
+                    <CheckIcon className="w-5 h-5 text-green-400" />
                   </div>
-                  <span className="text-neutral-300 text-lg">Basic SEO setup</span>
+                  <span className="text-neutral-300 text-base">Basic SEO setup</span>
                 </div>
-                <div className="flex items-center space-x-4">
+                <div className="flex items-center space-x-3">
                   <div className="flex-shrink-0">
-                    <CheckIcon className="w-6 h-6 text-green-400" />
+                    <CheckIcon className="w-5 h-5 text-green-400" />
                   </div>
-                  <span className="text-neutral-300 text-lg">Content updates (1 request/month)</span>
+                  <span className="text-neutral-300 text-base">Content updates (1 request/month)</span>
                 </div>
-                <div className="flex items-center space-x-4">
+                <div className="flex items-center space-x-3">
                   <div className="flex-shrink-0">
-                    <CheckIcon className="w-6 h-6 text-green-400" />
+                    <CheckIcon className="w-5 h-5 text-green-400" />
                   </div>
-                  <span className="text-neutral-300 text-lg">Email/contact form integration</span>
+                  <span className="text-neutral-300 text-base">Email/contact form integration</span>
                 </div>
               </motion.div>
 
