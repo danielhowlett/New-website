@@ -34,16 +34,17 @@ const Home: React.FC = () => {
             viewport={{ once: true }}
             className="text-center space-y-8 max-w-5xl mx-auto px-4"
           >
-            <div className="space-y-6">
-              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.9] tracking-tight">
-                Launch a modern
+            <div>
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold mb-6">
+                Your website.
                 <br />
-                <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
-                  website—fast.
+                <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                  Done right.
                 </span>
               </h1>
-              <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-                One simple plan. Built for speed, clarity, and growth.
+              <p className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto">
+                Professional websites built with modern tech. 
+                Fast, beautiful, and ready to grow with your business.
               </p>
             </div>
             
