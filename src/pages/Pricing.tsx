@@ -40,7 +40,7 @@ const Pricing: React.FC = () => {
           className="relative mb-20 max-w-2xl mx-auto"
         >
           <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-purple-500/20 rounded-3xl blur-2xl" />
-          <ElectricBorder color="#8b5cf6" speed={0.6} chaos={1.2} thickness={2}>
+          <ElectricBorder color="#8b5cf6" speed={1.5} chaos={1.2} thickness={2}>
             <div className="relative glass rounded-3xl p-8 md:p-10">
             <div className="text-center">
               <div className="mb-10">
