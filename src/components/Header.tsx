@@ -28,7 +28,7 @@ const Header: React.FC = () => {
           onClick={handleMobileMenuClose}
         >
           <img 
-            src="/src/assets/pixel-lift-logo.png" 
+            src="/pixel-lift-logo.png" 
             alt="Pixel Lift Logo" 
             className="w-8 h-8 rounded-lg"
           />

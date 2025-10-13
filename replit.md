@@ -121,6 +121,14 @@ pixel-lift/
   - Added custom `bg-gradient-radial` utility for radial gradients
   - Extended backgroundImage configuration
 
+### 2025-10-13: Production Image Path Fixes
+- **Image Path Issues Fixed**:
+  - Moved all images from `src/assets/` to `public/` folder for production builds
+  - Updated logo path from `/src/assets/pixel-lift-logo.png` to `/pixel-lift-logo.png`
+  - Moved testimonial images (Sarah Bennett, Olivia Carter) to public folder
+  - Renamed demo screenshot to `demo-screenshot.png` for cleaner reference
+  - All images now load correctly in both development and production environments
+
 ### 2025-10-02: Initial Pixel Lift Setup
 - Built web design company landing page
 - Integrated PixelBlast THREE.js animated background

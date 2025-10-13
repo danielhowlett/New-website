@@ -416,7 +416,7 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="/attached_assets/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
+                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
                       alt="Sarah Bennett"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
@@ -480,7 +480,7 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="/attached_assets/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
+                      src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
                       alt="Olivia Carter"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
@@ -535,7 +535,7 @@ const Home: React.FC = () => {
                   {/* Project Image */}
                   <div className="mb-8">
                     <img
-                      src="/attached_assets/Screenshot 2025-10-13 at 11.43.49_1760374022259.png"
+                      src="/demo-screenshot.png"
                       alt="Luxury Real Estate Website"
                       className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
                     />
