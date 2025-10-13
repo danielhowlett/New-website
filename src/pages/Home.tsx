@@ -393,6 +393,245 @@ const Home: React.FC = () => {
             </div>
           </div>
         </section>
+
+        {/* Portfolio / Demo Section */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            {/* Section Header */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="text-center mb-16"
+            >
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                Recent Work
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                See one of our latest projects — designed, built, and launched by Pixel Lift.
+              </p>
+            </motion.div>
+
+            {/* Featured Project */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="max-w-4xl mx-auto"
+            >
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
+                <div className="relative glass rounded-3xl p-8 md:p-10 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+                  {/* Project Image */}
+                  <div className="mb-8">
+                    <img
+                      src="https://via.placeholder.com/1000x600/1e1b4b/8b5cf6?text=Evergreen+Realty+Demo"
+                      alt="Evergreen Realty Website"
+                      className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
+                    />
+                  </div>
+                  
+                  {/* Project Details */}
+                  <div className="text-center">
+                    <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+                      Evergreen Realty — Modern Real Estate Website
+                    </h3>
+                    <p className="text-neutral-300 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+                      A clean, professional real estate site designed for lead generation, featuring property highlights, agent profiles, and a contact form.
+                    </p>
+                    
+                    {/* CTA Button */}
+                    <Button asChild size="lg" variant="primary">
+                      <a href="#" target="_blank" rel="noopener noreferrer">
+                        View Live Demo
+                      </a>
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </section>
+
+        {/* Pricing Preview Section */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            {/* Section Header */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="text-center mb-16"
+            >
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                Simple, Transparent Pricing
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                No hidden fees. Every site includes hosting, SSL, and ongoing support.
+              </p>
+            </motion.div>
+
+            {/* Pricing Summary */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="max-w-4xl mx-auto mb-16"
+            >
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
+                <div className="relative glass rounded-3xl p-8 md:p-10">
+                  <div className="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                      <div className="text-4xl md:text-5xl font-bold text-white mb-2">$500</div>
+                      <div className="text-xl text-neutral-300 mb-6">one-time setup</div>
+                      <div className="text-2xl font-semibold text-purple-400">$20/month</div>
+                      <div className="text-lg text-neutral-300">hosting & support</div>
+                    </div>
+                    <div className="space-y-4">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">Custom design & development</span>
+                      </div>
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">2 revisions per month included</span>
+                      </div>
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">SEO setup & SSL included</span>
+                      </div>
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">Direct support with your designer</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Comparison Table */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="max-w-4xl mx-auto mb-12"
+            >
+              <h3 className="text-2xl md:text-3xl font-bold text-white text-center mb-8">
+                Pixel Lift vs. Traditional Agency
+              </h3>
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl overflow-hidden">
+                  <div className="overflow-x-auto">
+                    <table className="w-full">
+                      <thead>
+                        <tr className="border-b border-purple-400/20">
+                          <th className="px-6 py-4 text-left text-white font-semibold">Feature</th>
+                          <th className="px-6 py-4 text-center text-purple-400 font-semibold">Pixel Lift</th>
+                          <th className="px-6 py-4 text-center text-neutral-400 font-semibold">Typical Agency</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr className="border-b border-purple-400/10">
+                          <td className="px-6 py-4 text-neutral-300">Upfront Cost</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$500 flat</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">$3,000–$8,000+</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
+                          <td className="px-6 py-4 text-neutral-300">Monthly Hosting</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$20/month</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">$100+/month</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10">
+                          <td className="px-6 py-4 text-neutral-300">Revisions</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">2 per month included</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">Billed hourly</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
+                          <td className="px-6 py-4 text-neutral-300">Delivery Time</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">3–7 days</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">4–6 weeks</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10">
+                          <td className="px-6 py-4 text-neutral-300">Support</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Direct with your designer</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">Delayed or ticket-based</td>
+                        </tr>
+                        <tr>
+                          <td className="px-6 py-4 text-neutral-300">SEO & SSL</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Included</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">Often extra cost</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* CTA Button */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="text-center"
+            >
+              <Button asChild size="lg" variant="primary">
+                <a href="#contact">
+                  Get Started for $500
+                </a>
+              </Button>
+            </motion.div>
+          </div>
+        </section>
+
+        {/* Final CTA Section */}
+        <section className="relative">
+          {/* CTA Section with seamless footer blend */}
+          <div className="relative py-20 px-4 bg-gradient-to-b from-[#1a133d] via-[#100b22] to-[#0a0715]">
+            {/* Animated Gradient Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-r from-purple-700/5 via-fuchsia-600/8 to-indigo-700/5 animate-[gradientMove_20s_ease-in-out_infinite] blur-2xl"></div>
+            
+            <div className="container mx-auto max-w-7xl relative">
+              {/* CTA Content */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.8 }}
+                viewport={{ once: true }}
+                className="text-center py-20"
+              >
+                <h2 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                  Let's build your new website this week.
+                </h2>
+                <p className="text-lg text-gray-300 max-w-2xl mx-auto mt-3 mb-12">
+                  We design, host, and manage everything — so you can focus on your business.
+                </p>
+                
+                {/* Enhanced CTA Button with premium effects */}
+                <div className="relative inline-block">
+                  {/* Subtle Radial Glow */}
+                  <div className="absolute inset-0 bg-gradient-to-r from-purple-500/40 to-transparent opacity-30 blur-md rounded-full w-[250px] h-[250px] -translate-x-1/2 -translate-y-1/2 left-1/2 top-1/2"></div>
+                  
+                  <button
+                    onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                    className="relative px-12 py-4 bg-gradient-to-r from-purple-500 via-fuchsia-500 to-indigo-500 text-white font-semibold rounded-full shadow-lg shadow-purple-700/30 hover:scale-105 hover:brightness-110 transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#100b22] animate-[pulse_6s_infinite]"
+                  >
+                    Get a Quote
+                  </button>
+                </div>
+              </motion.div>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
   );
