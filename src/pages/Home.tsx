@@ -104,7 +104,7 @@ const Home: React.FC = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-4">Reach Out</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Tell us what kind of site you need.
+                    Tell us what kind of website you're looking for and what your goals are. We'll guide you through the simple next steps.
                   </p>
                 </div>
               </motion.div>
@@ -129,7 +129,7 @@ const Home: React.FC = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-4">Send Your Stuff</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Email your logo, images, or any text — even screenshots or phone photos work.
+                    Email your logo, photos, and any text you have — even screenshots or phone pictures are totally fine to start with.
                   </p>
                 </div>
               </motion.div>
@@ -154,7 +154,7 @@ const Home: React.FC = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-4">We Build It</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    We design, host, and launch your site while you focus on your business.
+                    We design, host, and launch your new website quickly and professionally while you focus on running your business.
                   </p>
                 </div>
               </motion.div>
