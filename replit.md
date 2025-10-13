@@ -45,6 +45,16 @@ pixel-lift/
 
 ## Recent Changes
 
+### 2025-10-13: Landing Page Updates & Logo Integration
+- **Landing Page Copy**:
+  - Updated headline to "Premium websites. Startup speed."
+  - Updated subheadline to emphasize lightning-fast development without agency timelines or price tags
+
+- **Logo Integration**:
+  - Added Pixel Lift logo (purple/blue icon with white diamonds) to header
+  - Logo displays next to brand name with hover animation
+  - Consistent logo placement across all pages
+
 ### 2025-10-13: Page Reorganization & Pricing Consistency
 - **Content Reorganization**:
   - Moved comparison table from homepage to pricing page (above FAQ)

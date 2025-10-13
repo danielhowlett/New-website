@@ -24,10 +24,15 @@ const Header: React.FC = () => {
       >
         <Link 
           to="/" 
-          className="text-lg font-bold text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+          className="flex items-center gap-3 text-lg font-bold text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
           onClick={handleMobileMenuClose}
         >
-          Pixel Lift
+          <img 
+            src="/src/assets/pixel-lift-logo.png" 
+            alt="Pixel Lift Logo" 
+            className="w-8 h-8 rounded-lg"
+          />
+          <span>Pixel Lift</span>
         </Link>
       </motion.div>
 
