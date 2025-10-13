@@ -50,6 +50,7 @@ pixel-lift/
   - Moved comparison table from homepage to pricing page (above FAQ)
   - Moved FAQ accordion from pricing page to homepage (in pricing section)
   - Updated delivery time from "3-7 days" to "5-10 days" in comparison table
+  - Removed final CTA section from homepage for cleaner ending
 
 - **FAQ Accordion Component**:
   - Interactive accordion/dropdown format with one-at-a-time expansion
