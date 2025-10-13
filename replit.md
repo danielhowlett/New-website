@@ -136,6 +136,7 @@ pixel-lift/
 - Listen on `0.0.0.0:5000` (required for Replit)
 - HMR with clientPort 443 (for Replit proxy)
 - Path alias `@` pointing to `./src`
+- Allowed hosts: Replit domains + pixel-lift.com custom domain
 
 ### Available Scripts
 - `npm run dev` - Start development server (port 5000)

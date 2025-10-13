@@ -20,6 +20,8 @@ export default defineConfig({
       ".replit.dev",
       ".repl.co",
       "spock.replit.dev",
+      // custom domain:
+      "pixel-lift.com",
     ],
     // HMR over HTTPS proxy in Replit
     hmr: { clientPort: 443 },
