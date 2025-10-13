@@ -1,48 +1,97 @@
-# React Vite UI Template
+# Pixel Lift - Web Design Company Website
 
 ## Overview
-A modern React + Vite + TypeScript starter template featuring shadcn/ui components, Tailwind CSS v3, and ESLint. This is a frontend-only application showcasing a simple counter component with beautiful UI elements.
+A modern web design company website built with React + Vite + TypeScript, featuring an animated THREE.js background (PixelBlast effect), multi-page routing, and a clean minimal design showcasing web design services with purple/indigo gradient accents.
 
 ## Project Architecture
 
 ### Tech Stack
 - **Frontend Framework**: React 19 with TypeScript
 - **Build Tool**: Vite 6
-- **Styling**: Tailwind CSS v3 with PostCSS and Autoprefixer
+- **Styling**: Tailwind CSS v3 with custom gradients and animations
 - **UI Components**: shadcn/ui (Radix UI primitives)
+- **Animations**: Framer Motion for scroll-based animations
+- **3D Graphics**: THREE.js for PixelBlast animated background
+- **Routing**: React Router v6
 - **Code Quality**: ESLint with React hooks and refresh plugins
 
 ### Project Structure
 ```
-react-vite-ui/
-├── public/           # Static assets (vite.svg)
+pixel-lift/
+├── attached_assets/         # Uploaded images and assets
+├── public/                  # Static assets
 ├── src/
-│   ├── assets/       # React logo
+│   ├── assets/              # Images and media
 │   ├── components/
-│   │   ├── ui/       # shadcn/ui components (badge, button)
-│   │   └── count-btn.tsx  # Counter component
-│   ├── lib/          # Utility functions
-│   ├── styles/       # Global CSS
-│   ├── App.tsx       # Main app component
-│   └── main.tsx      # Entry point
-├── vite.config.ts    # Vite configuration
-├── tailwind.config.ts # Tailwind configuration
-└── package.json      # Dependencies and scripts
+│   │   ├── ui/              # shadcn/ui components
+│   │   │   ├── PixelBlast/  # THREE.js animated background
+│   │   │   ├── badge.tsx
+│   │   │   └── button.tsx
+│   │   ├── Footer.tsx       # Site footer with navigation
+│   │   ├── Header.tsx       # Navigation header
+│   │   └── ...
+│   ├── pages/
+│   │   ├── Home.tsx         # Homepage with hero, features, testimonials
+│   │   ├── Pricing.tsx      # Pricing page
+│   │   └── Contact.tsx      # Contact page
+│   ├── lib/                 # Utility functions
+│   ├── styles/              # Global CSS
+│   ├── App.tsx              # Main app with routing
+│   └── main.tsx             # Entry point
+├── vite.config.ts           # Vite configuration
+├── tailwind.config.ts       # Tailwind with custom gradients
+└── package.json             # Dependencies
 ```
 
 ## Recent Changes
-- **2025-10-02**: Initial setup for Replit environment
-  - Configured Vite to run on 0.0.0.0:5000 for Replit proxy
-  - Added HMR client port configuration (443) for hot module replacement
-  - Installed all dependencies via npm
-  - Set up Server workflow for frontend development
+
+### 2025-10-13: Enhanced CTA & Footer, Added Demo Section
+- **CTA Section Enhancements**:
+  - Added smooth gradient background blend: `from-[#1a133d] via-[#100b22] to-[#0a0715]`
+  - Implemented soft vertical fade transition with ~100px blur
+  - Added radial glow behind "Get a Quote" button (250px, purple-500/40)
+  - Button hover animations: scale-105, gradient brightening, 300ms transitions
+  - Added slow pulse animation (6s infinite) for ambient motion
+  - Optional animated gradient overlay for premium effect
+
+- **Footer Improvements**:
+  - Enhanced layout: flex justify-between on desktop, stacked on mobile
+  - Updated text colors: gray-400 with hover:text-gray-100 transitions
+  - Added subtle border-top: border-white/10 for separation
+  - Increased padding to py-12 for better spacing
+  - Smooth transitions on all interactive elements
+
+- **Demo Section**:
+  - Updated with ISO Luxury Real Estate screenshot
+  - Linked to live demo: https://realestatedemosite-danielhowlett20.replit.app
+  - Professional property showcase example
+
+- **Testimonials Section**:
+  - Sarah Bennett (Boutique Owner) - custom uploaded photo
+  - Marcus Lee (Real Estate Agent) - placeholder avatar
+  - Olivia Carter (Café Manager) - custom uploaded photo
+  - Glass effect cards with purple glow on hover
+  - Responsive 3-column grid (stacks on mobile)
+  - Fade-up animations on scroll
+
+- **Tailwind Configuration**:
+  - Added custom `bg-gradient-radial` utility for radial gradients
+  - Extended backgroundImage configuration
+
+### 2025-10-02: Initial Pixel Lift Setup
+- Built web design company landing page
+- Integrated PixelBlast THREE.js animated background
+- Created multi-page routing (Home, Pricing, Contact)
+- Implemented "How It Works" process section
+- Added "Get Started" contact form with two-column layout
+- Configured Vite to run on 0.0.0.0:5000 for Replit proxy
+- Set up HMR with clientPort 443 for hot module replacement
 
 ## Configuration
 
 ### Vite Configuration
-The Vite dev server is configured to:
 - Listen on `0.0.0.0:5000` (required for Replit)
-- Use HMR with clientPort 443 (for Replit proxy)
+- HMR with clientPort 443 (for Replit proxy)
 - Path alias `@` pointing to `./src`
 
 ### Available Scripts
@@ -52,7 +101,10 @@ The Vite dev server is configured to:
 - `npm run preview` - Preview production build
 
 ## User Preferences
-None documented yet.
+- **Design Style**: Clean, minimal modern design without excessive branding
+- **Color Scheme**: Dark gradient backgrounds with soft purple/indigo glow accents
+- **Effects**: Glass morphism, gradient blends, smooth animations
+- **Layout**: Responsive with mobile-first approach
 
 ## Deployment
 Configured for Replit Autoscale deployment with:
