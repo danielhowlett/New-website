@@ -308,7 +308,7 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=11"
+                      src="/attached_assets/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
                       alt="Sarah Bennett"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
@@ -372,7 +372,7 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=13"
+                      src="/attached_assets/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
                       alt="Olivia Carter"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
