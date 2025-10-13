@@ -45,6 +45,15 @@ pixel-lift/
 
 ## Recent Changes
 
+### 2025-10-13: FAQ Accordion, Enhanced CTA & Footer, Added Demo Section
+- **FAQ Accordion Component**:
+  - Converted FAQ section to interactive accordion/dropdown format
+  - Added large gradient radial background effect (purple-500/20 with blur-3xl)
+  - Glassmorphism styling with backdrop-blur
+  - Smooth expand/collapse animations
+  - Hover effects: border changes to purple-500/30, text to purple-300
+  - Built with Radix UI accordion primitives
+
 ### 2025-10-13: Enhanced CTA & Footer, Added Demo Section
 - **CTA Section Enhancements**:
   - Added smooth gradient background blend: `from-[#1a133d] via-[#100b22] to-[#0a0715]`

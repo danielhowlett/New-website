@@ -1,0 +1,38 @@
+Update the Pricing section’s FAQ subsection to reflect the latest pricing details and flexible payment options. 
+Maintain the Pixel Lift dark purple gradient design, rounded cards, light text, and smooth fade-up animation.
+
+---
+
+SECTION: Pricing + FAQ
+
+1. Keep the pricing summary ($500 setup, $20/month hosting) and comparison table at the top of the section.
+
+2. Below that, add or update the “Frequently Asked Questions” subsection.
+
+3. Layout & Style:
+   - Container: max-w-3xl mx-auto text-center on heading, left-aligned for FAQ content.
+   - Heading: “Frequently Asked Questions” (text-3xl font-bold text-white text-center mb-10).
+   - FAQ items in rounded boxes with subtle border (`border-white/10`) and dark purple background (`bg-[#1b1535]`).
+   - Hover effect: `hover:bg-[#2a1f5a] transition-all duration-300`.
+   - Text: questions `text-white font-semibold`, answers `text-gray-300 leading-relaxed`.
+   - Section spacing: `py-20` with consistent gap between FAQ cards.
+   - Fade-up animation for each FAQ.
+
+4. Replace FAQ content with the following:
+
+   **What’s included in $500?**  
+   The $500 covers the full design and development of your website, including up to three pages, responsive design for all devices, basic SEO setup, and complete launch configuration. It’s a one-time setup cost with no hidden fees.
+
+   **What’s the $20/month cover?**  
+   The $20 monthly plan includes hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content update per month. It keeps your site running fast, secure, and fully maintained.
+
+   **Can I add pages later?**  
+   Yes! You can add pages anytime. Each additional page is quoted individually based on the complexity and content requirements. We’ll always give you a clear, upfront price before any extra work.
+
+   **Do you offer flexible payment plans?**  
+   Definitely. If paying the full setup cost upfront isn’t ideal, we can spread the $500 across 6 to 12 months with zero interest. After the setup is fully paid, your monthly rate automatically drops to $20/month for hosting and maintenance.
+
+   **How long does it take?**  
+   Most websites are completed within 5–10 business days from the project start date. The exact timeline depends on how quickly we receive your content and any custom requests. We’ll outline a detailed timeline during your initial consultation.
+
+5. Ensure this FAQ section smoothly transitions into the Final CTA section below with matching background gradient, spacing, and fade-up animation speed.
