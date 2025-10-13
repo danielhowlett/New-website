@@ -170,19 +170,35 @@ const Home: React.FC = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
-              className="max-w-lg mx-auto"
+              className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center"
             >
-              {/* Heading */}
-              <div className="text-center mb-12">
-                <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+              {/* Content Side */}
+              <div className="text-center lg:text-left">
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
                   Ready to launch your new website?
                 </h2>
-                <p className="text-xl text-neutral-300">
+                <p className="text-xl text-neutral-300 mb-8">
                   Tell us about your project and we'll reach out within 24 hours.
                 </p>
+                
+                {/* Additional benefits or features */}
+                <div className="space-y-4 text-left max-w-md mx-auto lg:mx-0">
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">Free consultation & quote</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">Quick 5-10 day turnaround</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">No hidden fees or surprises</span>
+                  </div>
+                </div>
               </div>
 
-              {/* Form Container */}
+              {/* Form Side */}
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <form 
@@ -255,6 +271,126 @@ const Home: React.FC = () => {
                 </form>
               </div>
             </motion.div>
+          </div>
+        </section>
+
+        {/* Testimonials Section */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            {/* Section Header */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="text-center mb-16"
+            >
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                What Our Clients Say
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                Here's what people are saying about working with Pixel Lift.
+              </p>
+            </motion.div>
+
+            {/* Testimonials Grid */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Testimonial 1 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
+                viewport={{ once: true }}
+                className="relative group"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg group-hover:blur-xl transition-all duration-300" />
+                <div className="relative glass rounded-2xl p-8 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+                  {/* Profile Image */}
+                  <div className="flex justify-center mb-6">
+                    <img
+                      src="https://i.pravatar.cc/150?img=1"
+                      alt="Mary R."
+                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
+                    />
+                  </div>
+                  
+                  {/* Review Text */}
+                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
+                    "Pixel Lift made everything so easy. I just sent them my photos and had a beautiful site in days."
+                  </blockquote>
+                  
+                  {/* Author Info */}
+                  <div className="text-center">
+                    <div className="font-semibold text-white text-lg">Mary R.</div>
+                    <div className="text-purple-400 text-sm">Realtor</div>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Testimonial 2 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                viewport={{ once: true }}
+                className="relative group"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg group-hover:blur-xl transition-all duration-300" />
+                <div className="relative glass rounded-2xl p-8 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+                  {/* Profile Image */}
+                  <div className="flex justify-center mb-6">
+                    <img
+                      src="https://i.pravatar.cc/150?img=2"
+                      alt="Rey L."
+                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
+                    />
+                  </div>
+                  
+                  {/* Review Text */}
+                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
+                    "Super professional and fast. My new website looks incredible on mobile."
+                  </blockquote>
+                  
+                  {/* Author Info */}
+                  <div className="text-center">
+                    <div className="font-semibold text-white text-lg">Rey L.</div>
+                    <div className="text-purple-400 text-sm">Contractor</div>
+                  </div>
+                </div>
+              </motion.div>
+
+              {/* Testimonial 3 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+                viewport={{ once: true }}
+                className="relative group"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg group-hover:blur-xl transition-all duration-300" />
+                <div className="relative glass rounded-2xl p-8 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+                  {/* Profile Image */}
+                  <div className="flex justify-center mb-6">
+                    <img
+                      src="https://i.pravatar.cc/150?img=3"
+                      alt="Adam O."
+                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
+                    />
+                  </div>
+                  
+                  {/* Review Text */}
+                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
+                    "They handled design, hosting, and updates. I didn't have to worry about a thing."
+                  </blockquote>
+                  
+                  {/* Author Info */}
+                  <div className="text-center">
+                    <div className="font-semibold text-white text-lg">Adam O.</div>
+                    <div className="text-purple-400 text-sm">Property Manager</div>
+                  </div>
+                </div>
+              </motion.div>
+            </div>
           </div>
         </section>
       </main>
