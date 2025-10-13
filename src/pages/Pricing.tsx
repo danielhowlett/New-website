@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import Button from "../components/Button";
 import OrganicDivider from "../components/OrganicDivider";
-import { CheckIcon } from "../components/icons/AbstractIcons";
 import {
   Accordion,
   AccordionContent,
@@ -39,69 +38,39 @@ const Pricing: React.FC = () => {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+          transition={{ duration: 0.8, delay: 0.1 }}
           viewport={{ once: true }}
-          className="relative mb-20 max-w-2xl mx-auto"
+          className="max-w-4xl mx-auto mb-16"
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-purple-500/20 rounded-3xl blur-2xl" />
-          <div className="relative glass rounded-3xl p-8 md:p-10">
-            <div className="text-center">
-              <div className="mb-10">
-                <div className="text-5xl md:text-6xl font-bold text-white mb-3">
-                  $500
+          <div className="relative group">
+            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
+            <div className="relative glass rounded-3xl p-8 md:p-10">
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">$500</div>
+                  <div className="text-xl text-neutral-300 mb-6">one-time setup</div>
+                  <div className="text-2xl font-semibold text-purple-400">$20/month</div>
+                  <div className="text-lg text-neutral-300">hosting & support</div>
                 </div>
-                <div className="text-lg text-neutral-300 mb-5">
-                  up front
-                </div>
-                
-                <div className="text-2xl md:text-3xl font-semibold bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
-                  Then just $15/month
+                <div className="space-y-4">
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">Custom design & development</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">2 revisions per month included</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">SEO setup & SSL included</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                    <span className="text-neutral-300">Direct support with your designer</span>
+                  </div>
                 </div>
               </div>
-
-              {/* Features List */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: true }}
-                className="space-y-5 mb-10 text-left max-w-xl mx-auto"
-              >
-                <div className="flex items-center space-x-3">
-                  <div className="flex-shrink-0">
-                    <CheckIcon className="w-5 h-5 text-green-400" />
-                  </div>
-                  <span className="text-neutral-300 text-base">Custom responsive site (up to 5 pages)</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <div className="flex-shrink-0">
-                    <CheckIcon className="w-5 h-5 text-green-400" />
-                  </div>
-                  <span className="text-neutral-300 text-base">Hosting + SSL</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <div className="flex-shrink-0">
-                    <CheckIcon className="w-5 h-5 text-green-400" />
-                  </div>
-                  <span className="text-neutral-300 text-base">Basic SEO setup</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <div className="flex-shrink-0">
-                    <CheckIcon className="w-5 h-5 text-green-400" />
-                  </div>
-                  <span className="text-neutral-300 text-base">Content updates (1 request/month)</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <div className="flex-shrink-0">
-                    <CheckIcon className="w-5 h-5 text-green-400" />
-                  </div>
-                  <span className="text-neutral-300 text-base">Email/contact form integration</span>
-                </div>
-              </motion.div>
-
-              <Button asChild size="lg" variant="primary">
-                <Link to="/contact">Get Started</Link>
-              </Button>
             </div>
           </div>
         </motion.div>
