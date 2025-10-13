@@ -63,6 +63,14 @@ pixel-lift/
   - Form fields animate individually from top with sequential delays
   - Submit button and email text fade in at the end
 
+- **Email & Consent Updates**:
+  - Changed all email addresses to info@pixel-lift.com
+  - Added consent checkbox to contact form with validation
+  - Checkbox must be checked before form submission
+  - Shows red error message if user tries to submit without consent
+  - Includes privacy note: "We'll only use your info to reply about your project. No spam, ever."
+  - Fully accessible with aria-label and keyboard focus support
+
 ### 2025-10-13: Page Reorganization & Pricing Consistency
 - **Content Reorganization**:
   - Moved comparison table from homepage to pricing page (above FAQ)

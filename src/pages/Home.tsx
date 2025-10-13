@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import Button from "../components/Button";
@@ -13,6 +13,21 @@ import {
 } from "../components/ui/accordion";
 
 const Home: React.FC = () => {
+  const [isConsentChecked, setIsConsentChecked] = useState(false);
+  const [showConsentError, setShowConsentError] = useState(false);
+
+  const handleFormSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    if (!isConsentChecked) {
+      setShowConsentError(true);
+      return;
+    }
+    
+    setShowConsentError(false);
+    console.log('Form submitted');
+    // Handle form submission logic here
+  };
 
   return (
     <div className="relative min-h-screen">
@@ -238,10 +253,7 @@ const Home: React.FC = () => {
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <form 
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    console.log('Form submitted');
-                  }}
+                  onSubmit={handleFormSubmit}
                   className="relative glass rounded-3xl p-8 md:p-10 space-y-6"
                 >
                   {/* Name Field */}
@@ -304,14 +316,49 @@ const Home: React.FC = () => {
                     />
                   </motion.div>
 
-                  {/* Submit Button */}
-                  <motion.button
+                  {/* Consent Checkbox */}
+                  <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.4, delay: 0.4 }}
                     viewport={{ once: true }}
+                    className="mt-4"
+                  >
+                    <div className="flex items-center gap-2">
+                      <input
+                        type="checkbox"
+                        id="consent"
+                        name="consent"
+                        checked={isConsentChecked}
+                        onChange={(e) => {
+                          setIsConsentChecked(e.target.checked);
+                          if (e.target.checked) setShowConsentError(false);
+                        }}
+                        aria-label="I agree to be contacted about my website project"
+                        className="w-4 h-4 rounded border-white/20 bg-white/5 text-purple-500 focus:ring-2 focus:ring-purple-500 focus:ring-offset-0 focus:ring-offset-transparent transition-all cursor-pointer accent-purple-500"
+                      />
+                      <label htmlFor="consent" className="text-gray-300 text-sm cursor-pointer">
+                        I agree to be contacted about my website project.
+                      </label>
+                    </div>
+                    {showConsentError && (
+                      <p className="text-red-400 text-xs mt-2">
+                        Please check the box to continue
+                      </p>
+                    )}
+                    <p className="text-gray-400 text-xs mt-2 ml-6">
+                      We'll only use your info to reply about your project. No spam, ever.
+                    </p>
+                  </motion.div>
+
+                  {/* Submit Button */}
+                  <motion.button
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.4, delay: 0.5 }}
+                    viewport={{ once: true }}
                     type="submit"
-                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-indigo-600 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30 focus:outline-none focus:ring-2 focus:ring-purple-500/50"
+                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-indigo-600 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30 focus:outline-none focus:ring-2 focus:ring-purple-500/50 mt-6"
                   >
                     Send Message
                   </motion.button>
@@ -320,13 +367,13 @@ const Home: React.FC = () => {
                   <motion.p
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
-                    transition={{ duration: 0.4, delay: 0.5 }}
+                    transition={{ duration: 0.4, delay: 0.6 }}
                     viewport={{ once: true }}
                     className="text-center text-sm text-neutral-400 pt-2"
                   >
                     Prefer email? Reach us directly at{' '}
-                    <a href="mailto:hello@pixellift.com" className="text-purple-400 hover:text-purple-300 transition-colors">
-                      hello@pixellift.com
+                    <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">
+                      info@pixel-lift.com
                     </a>
                   </motion.p>
                 </form>
