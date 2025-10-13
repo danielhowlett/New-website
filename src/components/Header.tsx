@@ -24,7 +24,7 @@ const Header: React.FC = () => {
       >
         <Link 
           to="/" 
-          className="flex items-center gap-3 text-lg font-bold text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+          className="flex items-center gap-3 text-lg font-bold text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
           onClick={handleMobileMenuClose}
         >
           <img 
@@ -40,25 +40,25 @@ const Header: React.FC = () => {
       <nav className="hidden md:flex items-center gap-x-6">
         <NavLink
           to="/"
-          className="text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+          className="text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
         >
           Home
         </NavLink>
         <NavLink
           to="/pricing"
-          className="text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+          className="text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
         >
           Pricing
         </NavLink>
         <NavLink
           to="/contact"
-          className="text-white hover:text-purple-400 transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-2 py-1"
+          className="text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
         >
           Contact
         </NavLink>
         <Link
           to="/contact"
-          className="ml-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
+          className="ml-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
         >
           Get a Quote
         </Link>
@@ -67,7 +67,7 @@ const Header: React.FC = () => {
       {/* Mobile Menu Button */}
       <button
         onClick={handleMobileMenuToggle}
-        className="md:hidden text-white focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md p-2"
+        className="md:hidden text-white focus:outline-none rounded-md p-2"
         aria-label="Toggle mobile menu"
         aria-expanded={isMobileMenuOpen}
       >
@@ -86,28 +86,28 @@ const Header: React.FC = () => {
           <nav className="flex flex-col items-center space-y-4">
             <NavLink
               to="/"
-              className="text-neutral-300 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-3 py-2"
+              className="text-neutral-300 hover:text-white transition-colors focus:outline-none rounded-md px-3 py-2"
               onClick={handleMobileMenuClose}
             >
               Home
             </NavLink>
             <NavLink
               to="/pricing"
-              className="text-neutral-300 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-3 py-2"
+              className="text-neutral-300 hover:text-white transition-colors focus:outline-none rounded-md px-3 py-2"
               onClick={handleMobileMenuClose}
             >
               Pricing
             </NavLink>
             <NavLink
               to="/contact"
-              className="text-neutral-300 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 rounded-md px-3 py-2"
+              className="text-neutral-300 hover:text-white transition-colors focus:outline-none rounded-md px-3 py-2"
               onClick={handleMobileMenuClose}
             >
               Contact
             </NavLink>
             <Link
               to="/contact"
-              className="mt-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
+              className="mt-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Get a Quote
