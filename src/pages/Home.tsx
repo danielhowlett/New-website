@@ -171,41 +171,71 @@ const Home: React.FC = () => {
         {/* Get Started Section */}
         <section className="py-24 px-4 relative">
           <div className="container mx-auto max-w-7xl">
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center"
-            >
+            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               {/* Content Side */}
               <div className="text-center lg:text-left">
-                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                <motion.h2
+                  initial={{ opacity: 0, x: -40 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.6 }}
+                  viewport={{ once: true }}
+                  className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6"
+                >
                   Ready to launch your new website?
-                </h2>
-                <p className="text-xl text-neutral-300 mb-8">
+                </motion.h2>
+                <motion.p
+                  initial={{ opacity: 0, x: -40 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.6, delay: 0.1 }}
+                  viewport={{ once: true }}
+                  className="text-xl text-neutral-300 mb-8"
+                >
                   Tell us about your project and we'll reach out within 24 hours.
-                </p>
+                </motion.p>
                 
                 {/* Additional benefits or features */}
                 <div className="space-y-4 text-left max-w-md mx-auto lg:mx-0">
-                  <div className="flex items-center space-x-3">
+                  <motion.div
+                    initial={{ opacity: 0, x: -30 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.5, delay: 0.2 }}
+                    viewport={{ once: true }}
+                    className="flex items-center space-x-3"
+                  >
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
                     <span className="text-neutral-300">Free consultation & quote</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
+                  </motion.div>
+                  <motion.div
+                    initial={{ opacity: 0, x: -30 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.5, delay: 0.3 }}
+                    viewport={{ once: true }}
+                    className="flex items-center space-x-3"
+                  >
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
                     <span className="text-neutral-300">Quick 5-10 day turnaround</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
+                  </motion.div>
+                  <motion.div
+                    initial={{ opacity: 0, x: -30 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.5, delay: 0.4 }}
+                    viewport={{ once: true }}
+                    className="flex items-center space-x-3"
+                  >
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
                     <span className="text-neutral-300">No hidden fees or surprises</span>
-                  </div>
+                  </motion.div>
                 </div>
               </div>
 
               {/* Form Side */}
-              <div className="relative">
+              <motion.div
+                initial={{ opacity: 0, x: 40 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.7 }}
+                viewport={{ once: true }}
+                className="relative"
+              >
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <form 
                   onSubmit={(e) => {
@@ -215,7 +245,12 @@ const Home: React.FC = () => {
                   className="relative glass rounded-3xl p-8 md:p-10 space-y-6"
                 >
                   {/* Name Field */}
-                  <div>
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.4, delay: 0.1 }}
+                    viewport={{ once: true }}
+                  >
                     <label htmlFor="name" className="block text-white font-medium mb-2">
                       Name
                     </label>
@@ -227,10 +262,15 @@ const Home: React.FC = () => {
                       className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all"
                       placeholder="Your name"
                     />
-                  </div>
+                  </motion.div>
 
                   {/* Email Field */}
-                  <div>
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.4, delay: 0.2 }}
+                    viewport={{ once: true }}
+                  >
                     <label htmlFor="email" className="block text-white font-medium mb-2">
                       Email
                     </label>
@@ -242,10 +282,15 @@ const Home: React.FC = () => {
                       className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all"
                       placeholder="your@email.com"
                     />
-                  </div>
+                  </motion.div>
 
                   {/* Message Field */}
-                  <div>
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.4, delay: 0.3 }}
+                    viewport={{ once: true }}
+                  >
                     <label htmlFor="message" className="block text-white font-medium mb-2">
                       Message
                     </label>
@@ -257,26 +302,36 @@ const Home: React.FC = () => {
                       className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all resize-none"
                       placeholder="Tell us about your project..."
                     />
-                  </div>
+                  </motion.div>
 
                   {/* Submit Button */}
-                  <button
+                  <motion.button
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.4, delay: 0.4 }}
+                    viewport={{ once: true }}
                     type="submit"
                     className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-indigo-600 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30 focus:outline-none focus:ring-2 focus:ring-purple-500/50"
                   >
                     Send Message
-                  </button>
+                  </motion.button>
 
                   {/* Reassurance Text */}
-                  <p className="text-center text-sm text-neutral-400 pt-2">
+                  <motion.p
+                    initial={{ opacity: 0 }}
+                    whileInView={{ opacity: 1 }}
+                    transition={{ duration: 0.4, delay: 0.5 }}
+                    viewport={{ once: true }}
+                    className="text-center text-sm text-neutral-400 pt-2"
+                  >
                     Prefer email? Reach us directly at{' '}
                     <a href="mailto:hello@pixellift.com" className="text-purple-400 hover:text-purple-300 transition-colors">
                       hello@pixellift.com
                     </a>
-                  </p>
+                  </motion.p>
                 </form>
-              </div>
-            </motion.div>
+              </motion.div>
+            </div>
           </div>
         </section>
 

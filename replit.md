@@ -55,6 +55,14 @@ pixel-lift/
   - Logo displays next to brand name with hover animation
   - Consistent logo placement across all pages
 
+- **Contact Section Scroll Effects**:
+  - Enhanced "Get Started" section with staggered animations
+  - Left content slides in from left with sequential delays
+  - Benefits list items animate individually with staggered timing
+  - Form slides in from right with opacity fade
+  - Form fields animate individually from top with sequential delays
+  - Submit button and email text fade in at the end
+
 ### 2025-10-13: Page Reorganization & Pricing Consistency
 - **Content Reorganization**:
   - Moved comparison table from homepage to pricing page (above FAQ)
