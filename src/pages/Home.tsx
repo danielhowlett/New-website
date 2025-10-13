@@ -161,6 +161,102 @@ const Home: React.FC = () => {
             </div>
           </div>
         </section>
+
+        {/* Get Started Section */}
+        <section className="py-24 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="max-w-lg mx-auto"
+            >
+              {/* Heading */}
+              <div className="text-center mb-12">
+                <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+                  Ready to launch your new website?
+                </h2>
+                <p className="text-xl text-neutral-300">
+                  Tell us about your project and we'll reach out within 24 hours.
+                </p>
+              </div>
+
+              {/* Form Container */}
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
+                <form 
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    console.log('Form submitted');
+                  }}
+                  className="relative glass rounded-3xl p-8 md:p-10 space-y-6"
+                >
+                  {/* Name Field */}
+                  <div>
+                    <label htmlFor="name" className="block text-white font-medium mb-2">
+                      Name
+                    </label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all"
+                      placeholder="Your name"
+                    />
+                  </div>
+
+                  {/* Email Field */}
+                  <div>
+                    <label htmlFor="email" className="block text-white font-medium mb-2">
+                      Email
+                    </label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all"
+                      placeholder="your@email.com"
+                    />
+                  </div>
+
+                  {/* Message Field */}
+                  <div>
+                    <label htmlFor="message" className="block text-white font-medium mb-2">
+                      Message
+                    </label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      required
+                      rows={5}
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all resize-none"
+                      placeholder="Tell us about your project..."
+                    />
+                  </div>
+
+                  {/* Submit Button */}
+                  <button
+                    type="submit"
+                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-indigo-600 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30 focus:outline-none focus:ring-2 focus:ring-purple-500/50"
+                  >
+                    Send Message
+                  </button>
+
+                  {/* Reassurance Text */}
+                  <p className="text-center text-sm text-neutral-400 pt-2">
+                    Prefer email? Reach us directly at{' '}
+                    <a href="mailto:hello@pixellift.com" className="text-purple-400 hover:text-purple-300 transition-colors">
+                      hello@pixellift.com
+                    </a>
+                  </p>
+                </form>
+              </div>
+            </motion.div>
+          </div>
+        </section>
       </main>
     </div>
   );
