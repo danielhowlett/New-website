@@ -5,6 +5,12 @@ import Button from "../components/Button";
 import OrganicDivider from "../components/OrganicDivider";
 import { BuildIcon, HostIcon, MaintainIcon } from "../components/icons/AbstractIcons";
 import PixelBlastBackground from "../components/backgrounds/PixelBlastBackground";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "../components/ui/accordion";
 
 const Home: React.FC = () => {
 
@@ -515,64 +521,86 @@ const Home: React.FC = () => {
               </div>
             </motion.div>
 
-            {/* Comparison Table */}
+            {/* FAQ Section */}
             <motion.div
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
               viewport={{ once: true }}
-              className="max-w-4xl mx-auto mb-12"
+              className="max-w-3xl mx-auto mb-12"
             >
-              <h3 className="text-2xl md:text-3xl font-bold text-white text-center mb-8">
-                Pixel Lift vs. Traditional Agency
-              </h3>
-              <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
-                <div className="relative glass rounded-2xl overflow-hidden">
-                  <div className="overflow-x-auto">
-                    <table className="w-full">
-                      <thead>
-                        <tr className="border-b border-purple-400/20">
-                          <th className="px-6 py-4 text-left text-white font-semibold">Feature</th>
-                          <th className="px-6 py-4 text-center text-purple-400 font-semibold">Pixel Lift</th>
-                          <th className="px-6 py-4 text-center text-neutral-400 font-semibold">Typical Agency</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr className="border-b border-purple-400/10">
-                          <td className="px-6 py-4 text-neutral-300">Upfront Cost</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$500 flat</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">$3,000–$8,000+</td>
-                        </tr>
-                        <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
-                          <td className="px-6 py-4 text-neutral-300">Monthly Hosting</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$20/month</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">$100+/month</td>
-                        </tr>
-                        <tr className="border-b border-purple-400/10">
-                          <td className="px-6 py-4 text-neutral-300">Revisions</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">2 per month included</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">Billed hourly</td>
-                        </tr>
-                        <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
-                          <td className="px-6 py-4 text-neutral-300">Delivery Time</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">3–7 days</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">4–6 weeks</td>
-                        </tr>
-                        <tr className="border-b border-purple-400/10">
-                          <td className="px-6 py-4 text-neutral-300">Support</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Direct with your designer</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">Delayed or ticket-based</td>
-                        </tr>
-                        <tr>
-                          <td className="px-6 py-4 text-neutral-300">SEO & SSL</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Included</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">Often extra cost</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
+              <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-12">
+                Frequently Asked Questions
+              </h2>
+              
+              <div className="relative">
+                {/* Large Gradient Radial Background */}
+                <div className="absolute inset-0 -inset-x-20 -inset-y-10 bg-gradient-radial from-purple-500/20 via-transparent to-transparent blur-3xl opacity-40 pointer-events-none" />
+                
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.6, delay: 0.2 }}
+                  viewport={{ once: true }}
+                  className="relative"
+                >
+                  <Accordion type="single" collapsible className="space-y-4">
+                    <AccordionItem value="item-1" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                          What's included in $500?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          The $500 covers the full design and development of your website, including up to three pages, responsive design for all devices, basic SEO setup, and complete launch configuration. It's a one-time setup cost with no hidden fees.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-2" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                          What's the $20/month cover?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          The $20 monthly plan includes hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content update per month. It keeps your site running fast, secure, and fully maintained.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-3" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                          Can I add pages later?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Yes! You can add pages anytime. Each additional page is quoted individually based on the complexity and content requirements. We'll always give you a clear, upfront price before any extra work.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-4" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                          Do you offer flexible payment plans?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Definitely. If paying the full setup cost upfront isn't ideal, we can spread the $500 across 6 to 12 months with zero interest. After the setup is fully paid, your monthly rate automatically drops to $20/month for hosting and maintenance.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-5" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                          How long does it take?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Most websites are completed within 5–10 business days from the project start date. The exact timeline depends on how quickly we receive your content and any custom requests. We'll outline a detailed timeline during your initial consultation.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+                  </Accordion>
+                </motion.div>
               </div>
             </motion.div>
 

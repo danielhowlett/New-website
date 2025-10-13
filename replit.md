@@ -45,14 +45,20 @@ pixel-lift/
 
 ## Recent Changes
 
-### 2025-10-13: FAQ Accordion, Enhanced CTA & Footer, Added Demo Section
+### 2025-10-13: Page Reorganization & FAQ Accordion
+- **Content Reorganization**:
+  - Moved comparison table from homepage to pricing page (above FAQ)
+  - Moved FAQ accordion from pricing page to homepage (in pricing section)
+  - Updated delivery time from "3-7 days" to "5-10 days" in comparison table
+
 - **FAQ Accordion Component**:
-  - Converted FAQ section to interactive accordion/dropdown format
-  - Added large gradient radial background effect (purple-500/20 with blur-3xl)
+  - Interactive accordion/dropdown format with one-at-a-time expansion
+  - Large gradient radial background effect (purple-500/20 with blur-3xl)
   - Glassmorphism styling with backdrop-blur
   - Smooth expand/collapse animations
   - Hover effects: border changes to purple-500/30, text to purple-300
   - Built with Radix UI accordion primitives
+  - Now displayed on both homepage and pricing page for better UX
 
 ### 2025-10-13: Enhanced CTA & Footer, Added Demo Section
 - **CTA Section Enhancements**:

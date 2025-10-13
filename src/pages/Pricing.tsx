@@ -109,6 +109,86 @@ const Pricing: React.FC = () => {
         {/* Organic Divider */}
         <OrganicDivider variant="dots" className="mb-20" />
 
+        {/* Comparison Table */}
+        <section className="py-20 px-4">
+          <div className="container mx-auto max-w-7xl">
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="max-w-4xl mx-auto mb-12"
+            >
+              <h3 className="text-2xl md:text-3xl font-bold text-white text-center mb-8">
+                Pixel Lift vs. Traditional Agency
+              </h3>
+              <div className="relative group">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl overflow-hidden">
+                  <div className="overflow-x-auto">
+                    <table className="w-full">
+                      <thead>
+                        <tr className="border-b border-purple-400/20">
+                          <th className="px-6 py-4 text-left text-white font-semibold">Feature</th>
+                          <th className="px-6 py-4 text-center text-purple-400 font-semibold">Pixel Lift</th>
+                          <th className="px-6 py-4 text-center text-neutral-400 font-semibold">Typical Agency</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr className="border-b border-purple-400/10">
+                          <td className="px-6 py-4 text-neutral-300">Upfront Cost</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$500 flat</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">$3,000–$8,000+</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
+                          <td className="px-6 py-4 text-neutral-300">Monthly Hosting</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$20/month</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">$100+/month</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10">
+                          <td className="px-6 py-4 text-neutral-300">Revisions</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">2 per month included</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">Billed hourly</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
+                          <td className="px-6 py-4 text-neutral-300">Delivery Time</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">5–10 days</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">4–6 weeks</td>
+                        </tr>
+                        <tr className="border-b border-purple-400/10">
+                          <td className="px-6 py-4 text-neutral-300">Support</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Direct with your designer</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">Delayed or ticket-based</td>
+                        </tr>
+                        <tr>
+                          <td className="px-6 py-4 text-neutral-300">SEO & SSL</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Included</td>
+                          <td className="px-6 py-4 text-center text-neutral-400">Often extra cost</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* CTA Button */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="text-center mb-20"
+            >
+              <Button asChild size="lg" variant="primary">
+                <Link to="/contact">
+                  Get Started for $500
+                </Link>
+              </Button>
+            </motion.div>
+          </div>
+        </section>
+
         {/* FAQ Section */}
         <section className="py-20 relative">
           <motion.div
