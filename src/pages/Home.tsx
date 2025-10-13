@@ -295,7 +295,7 @@ const Home: React.FC = () => {
 
             {/* Testimonials Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Testimonial 1 */}
+              {/* Testimonial 1 - Sarah Bennett */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -308,26 +308,26 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=1"
-                      alt="Mary R."
+                      src="https://i.pravatar.cc/150?img=11"
+                      alt="Sarah Bennett"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "Pixel Lift made everything so easy. I just sent them my photos and had a beautiful site in days."
+                    "Pixel Lift made the process simple and stress-free. My new site looks clean, modern, and loads instantly."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Mary R.</div>
-                    <div className="text-purple-400 text-sm">Realtor</div>
+                    <div className="font-semibold text-white text-lg">Sarah Bennett</div>
+                    <div className="text-purple-400 text-sm">Boutique Owner</div>
                   </div>
                 </div>
               </motion.div>
 
-              {/* Testimonial 2 */}
+              {/* Testimonial 2 - Marcus Lee */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -340,26 +340,26 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=2"
-                      alt="Rey L."
+                      src="https://i.pravatar.cc/150?img=12"
+                      alt="Marcus Lee"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "Super professional and fast. My new website looks incredible on mobile."
+                    "I couldn't believe how fast they worked. The entire website was live and optimized within a few days."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Rey L.</div>
-                    <div className="text-purple-400 text-sm">Contractor</div>
+                    <div className="font-semibold text-white text-lg">Marcus Lee</div>
+                    <div className="text-purple-400 text-sm">Real Estate Agent</div>
                   </div>
                 </div>
               </motion.div>
 
-              {/* Testimonial 3 */}
+              {/* Testimonial 3 - Olivia Carter */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -372,21 +372,21 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=3"
-                      alt="Adam O."
+                      src="https://i.pravatar.cc/150?img=13"
+                      alt="Olivia Carter"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "They handled design, hosting, and updates. I didn't have to worry about a thing."
+                    "The team handled everything from design to hosting. I finally have a website I'm proud to share."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Adam O.</div>
-                    <div className="text-purple-400 text-sm">Property Manager</div>
+                    <div className="font-semibold text-white text-lg">Olivia Carter</div>
+                    <div className="text-purple-400 text-sm">Café Manager</div>
                   </div>
                 </div>
               </motion.div>
