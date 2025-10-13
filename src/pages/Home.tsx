@@ -427,8 +427,8 @@ const Home: React.FC = () => {
                   {/* Project Image */}
                   <div className="mb-8">
                     <img
-                      src="https://via.placeholder.com/1000x600/1e1b4b/8b5cf6?text=Evergreen+Realty+Demo"
-                      alt="Evergreen Realty Website"
+                      src="/attached_assets/Screenshot 2025-10-13 at 11.43.49_1760374022259.png"
+                      alt="Luxury Real Estate Website"
                       className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
                     />
                   </div>
@@ -436,7 +436,7 @@ const Home: React.FC = () => {
                   {/* Project Details */}
                   <div className="text-center">
                     <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-                      Evergreen Realty — Modern Real Estate Website
+                      ISO Luxury Real Estate — Modern Property Showcase
                     </h3>
                     <p className="text-neutral-300 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
                       A clean, professional real estate site designed for lead generation, featuring property highlights, agent profiles, and a contact form.
@@ -444,7 +444,7 @@ const Home: React.FC = () => {
                     
                     {/* CTA Button */}
                     <Button asChild size="lg" variant="primary">
-                      <a href="#" target="_blank" rel="noopener noreferrer">
+                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
                         View Live Demo
                       </a>
                     </Button>
@@ -594,42 +594,45 @@ const Home: React.FC = () => {
         </section>
 
         {/* Final CTA Section */}
-        <section className="relative">
-          {/* CTA Section with seamless footer blend */}
-          <div className="relative py-20 px-4 bg-gradient-to-b from-[#1a133d] via-[#100b22] to-[#0a0715]">
-            {/* Animated Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-r from-purple-700/5 via-fuchsia-600/8 to-indigo-700/5 animate-[gradientMove_20s_ease-in-out_infinite] blur-2xl"></div>
-            
-            <div className="container mx-auto max-w-7xl relative">
-              {/* CTA Content */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8 }}
-                viewport={{ once: true }}
-                className="text-center py-20"
-              >
-                <h2 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight mb-6">
-                  Let's build your new website this week.
-                </h2>
-                <p className="text-lg text-gray-300 max-w-2xl mx-auto mt-3 mb-12">
-                  We design, host, and manage everything — so you can focus on your business.
-                </p>
+        <section className="py-20 px-4 relative overflow-hidden">
+          {/* Smooth Gradient Background Blend */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#1a133d] via-[#100b22] to-[#0a0715]"></div>
+          
+          {/* Animated Gradient Overlay (optional enhancement) */}
+          <div className="absolute inset-0 bg-gradient-to-r from-purple-700 via-fuchsia-600 to-indigo-700 opacity-5 blur-2xl"></div>
+          
+          {/* Soft Vertical Fade Transition (~100px blur) */}
+          <div className="absolute inset-x-0 -bottom-32 h-64 bg-gradient-to-b from-transparent to-[#0a0715] blur-3xl"></div>
+          
+          <div className="container mx-auto max-w-3xl relative">
+            {/* CTA Content */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="text-center"
+            >
+              <h2 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                Let's build your new website this week.
+              </h2>
+              <p className="text-lg text-gray-300 max-w-xl mx-auto mt-3 mb-12 text-center">
+                We design, host, and manage everything — so you can focus on your business.
+              </p>
+              
+              {/* CTA Button with Radial Glow */}
+              <div className="relative inline-block">
+                {/* Radial Glow Behind Button */}
+                <div className="absolute inset-0 -m-4 bg-gradient-radial from-purple-500/40 to-transparent blur-md opacity-30 w-[250px] h-[250px] -translate-x-1/2 -translate-y-1/2 left-1/2 top-1/2 pointer-events-none"></div>
                 
-                {/* Enhanced CTA Button with premium effects */}
-                <div className="relative inline-block">
-                  {/* Subtle Radial Glow */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-purple-500/40 to-transparent opacity-30 blur-md rounded-full w-[250px] h-[250px] -translate-x-1/2 -translate-y-1/2 left-1/2 top-1/2"></div>
-                  
-                  <button
-                    onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                    className="relative px-12 py-4 bg-gradient-to-r from-purple-500 via-fuchsia-500 to-indigo-500 text-white font-semibold rounded-full shadow-lg shadow-purple-700/30 hover:scale-105 hover:brightness-110 transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#100b22] animate-[pulse_6s_infinite]"
-                  >
-                    Get a Quote
-                  </button>
-                </div>
-              </motion.div>
-            </div>
+                <button
+                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                  className="relative px-10 py-4 bg-gradient-to-r from-purple-500 via-fuchsia-500 to-indigo-500 text-white font-semibold rounded-full shadow-lg shadow-purple-700/30 hover:scale-105 hover:from-purple-600 hover:via-fuchsia-600 hover:to-indigo-600 transition-all duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] animate-[pulse_6s_infinite]"
+                >
+                  Get a Quote
+                </button>
+              </div>
+            </motion.div>
           </div>
         </section>
       </main>
