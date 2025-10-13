@@ -76,15 +76,15 @@ const Home: React.FC = () => {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-                Everything you need
+                How it works
               </h2>
               <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                From concept to launch, we handle every aspect of your web presence
+                Three simple steps to your new website
               </p>
             </motion.div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Build Card */}
+              {/* Reach Out Card */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -102,15 +102,14 @@ const Home: React.FC = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <BuildIcon className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Build</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">Reach Out</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Custom responsive websites built with modern technologies. 
-                    Clean code, fast performance, and beautiful design.
+                    Tell us what kind of site you need.
                   </p>
                 </div>
               </motion.div>
 
-              {/* Host Card */}
+              {/* Send Your Stuff Card */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -128,15 +127,14 @@ const Home: React.FC = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <HostIcon className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Host</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">Send Your Stuff</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Reliable hosting with SSL certificates included. 
-                    Fast global CDN and 99.9% uptime guarantee.
+                    Email your logo, images, or any text — even screenshots or phone photos work.
                   </p>
                 </div>
               </motion.div>
 
-              {/* Support Card */}
+              {/* We Build It Card */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -154,10 +152,9 @@ const Home: React.FC = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <MaintainIcon className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Support</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">We Build It</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Ongoing maintenance and updates. 
-                    Content changes and technical support when you need it.
+                    We design, host, and launch your site while you focus on your business.
                   </p>
                 </div>
               </motion.div>
