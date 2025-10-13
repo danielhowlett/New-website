@@ -44,3 +44,13 @@ section {
     @apply focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0;
   }
 }
+
+/* Custom animations */
+@keyframes gradientMove {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
