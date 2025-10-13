@@ -42,14 +42,14 @@ const Home: React.FC = () => {
           >
             <div className="space-y-6">
               <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-[0.9] tracking-tight">
-                Launch a modern
+                Premium websites.
                 <br />
                 <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
-                  website—fast.
+                  Startup speed.
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-                One simple plan. Built for speed, clarity, and growth.
+                Modern design meets lightning-fast development. Get a website that works as hard as you do, without the agency timeline or price tag.
               </p>
             </div>
             
