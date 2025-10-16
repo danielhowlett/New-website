@@ -33,8 +33,9 @@ pixel-lift/
 │   ├── pages/
 │   │   ├── Home.tsx         # Homepage with hero, features, testimonials
 │   │   ├── Pricing.tsx      # Pricing page
-│   │   ├── Contact.tsx      # Contact page
-│   │   └── Terms.tsx        # Terms of Service / Website Design Agreement
+│   │   ├── Contact.tsx      # Contact page with privacy consent
+│   │   ├── Terms.tsx        # Terms of Service / Website Design Agreement
+│   │   └── Privacy.tsx      # Privacy Policy
 │   ├── lib/                 # Utility functions
 │   ├── styles/              # Global CSS
 │   ├── App.tsx              # Main app with routing
@@ -46,7 +47,7 @@ pixel-lift/
 
 ## Recent Changes
 
-### 2025-10-16: Terms of Service Page
+### 2025-10-16: Terms & Privacy Pages
 - **Terms Page Added**:
   - Created `/terms` route with full Website Design Agreement
   - All 15 sections from the legal agreement formatted for web display
@@ -54,6 +55,20 @@ pixel-lift/
   - Added "Terms" link to footer navigation
   - Accessible at: `https://pixel-lift.com/terms`
   - Ready to be linked in Stripe checkout flow
+
+- **Privacy Policy Page Added**:
+  - Created `/privacy` route with comprehensive Privacy Policy
+  - All 14 sections covering data collection, usage, sharing, and user rights
+  - Consistent glassmorphism design with site branding
+  - Added "Privacy" link to footer navigation
+  - Accessible at: `https://pixel-lift.com/privacy`
+
+- **Contact Form Privacy Checkbox**:
+  - Added required privacy policy consent checkbox to contact form
+  - Checkbox links to Privacy Policy page
+  - Form validation ensures checkbox is checked before submission
+  - Error message: "Please accept the privacy policy to continue"
+  - Fully accessible with proper aria-labels
 
 ### 2025-10-13: Landing Page Updates & Logo Integration
 - **Landing Page Copy**:

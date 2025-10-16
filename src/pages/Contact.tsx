@@ -1,18 +1,21 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { CheckCircle, AlertCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 
 interface FormData {
   name: string;
   email: string;
   company: string;
   message: string;
+  privacyConsent: boolean;
 }
 
 interface FormErrors {
   name?: string;
   email?: string;
   message?: string;
+  privacyConsent?: string;
 }
 
 const Contact: React.FC = () => {
@@ -21,6 +24,7 @@ const Contact: React.FC = () => {
     email: "",
     company: "",
     message: "",
+    privacyConsent: false,
   });
 
   const [errors, setErrors] = useState<FormErrors>({});
@@ -49,15 +53,21 @@ const Contact: React.FC = () => {
       newErrors.message = "Message must be at least 10 characters long";
     }
 
+    // Privacy consent validation
+    if (!formData.privacyConsent) {
+      newErrors.privacyConsent = "Please accept the privacy policy to continue";
+    }
+
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
+    const { name, value, type } = e.target;
+    const newValue = type === 'checkbox' ? (e.target as HTMLInputElement).checked : value;
+    setFormData(prev => ({ ...prev, [name]: newValue }));
     
-    // Clear error when user starts typing
+    // Clear error when user starts typing or checks checkbox
     if (errors[name as keyof FormErrors]) {
       setErrors(prev => ({ ...prev, [name]: undefined }));
     }
@@ -86,7 +96,7 @@ const Contact: React.FC = () => {
       console.log("Form submitted:", formData);
       
       setIsSuccess(true);
-      setFormData({ name: "", email: "", company: "", message: "" });
+      setFormData({ name: "", email: "", company: "", message: "", privacyConsent: false });
     } catch (error) {
       console.error("Form submission error:", error);
     } finally {
@@ -257,10 +267,32 @@ const Contact: React.FC = () => {
                 )}
               </div>
 
-              {/* Privacy Note */}
-              <p className="text-xs text-neutral-500 mt-2">
-                We'll never share your info.
-              </p>
+              {/* Privacy Consent Checkbox */}
+              <div className="mt-4">
+                <div className="flex items-start gap-3">
+                  <input
+                    type="checkbox"
+                    id="privacyConsent"
+                    name="privacyConsent"
+                    checked={formData.privacyConsent}
+                    onChange={handleInputChange}
+                    className="mt-1 w-4 h-4 rounded border-white/20 bg-black/30 text-purple-500 focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 cursor-pointer accent-purple-500"
+                    aria-label="I agree to the privacy policy"
+                  />
+                  <label htmlFor="privacyConsent" className="text-sm text-gray-300 cursor-pointer">
+                    I agree to the{" "}
+                    <Link to="/privacy" className="text-purple-400 hover:text-purple-300 underline transition-colors">
+                      Privacy Policy
+                    </Link>
+                  </label>
+                </div>
+                {errors.privacyConsent && (
+                  <div className="flex items-center mt-2 text-red-400 text-sm">
+                    <AlertCircle className="w-4 h-4 mr-2" />
+                    {errors.privacyConsent}
+                  </div>
+                )}
+              </div>
 
               {/* Submit Button */}
               <button

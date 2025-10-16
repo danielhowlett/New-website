@@ -1,0 +1,123 @@
+Privacy Policy
+
+Pixel Lift
+2011 Tammy Dr., Springfield, Tennessee
+info@pixel-lift.com
+
+Effective date: October 16, 2025
+
+1) Overview
+
+Pixel Lift (“we,” “us,” “our”) provides website design and managed hosting services. This Privacy Policy explains what personal information we collect, how we use it, and your choices. By using our website or services, you agree to this Policy.
+
+Quick summary: We collect only what we need to deliver your website, process payments securely (via Stripe), and communicate with you about your project. We don’t sell your data.
+
+2) What we collect
+
+We collect information in three ways:
+
+A. You provide it
+
+Contact details (name, email, phone, business name)
+
+Project content (logos, images, copy, brand assets, domain info)
+
+Messages and forms (inquiries, project intake, support requests)
+
+B. Collected automatically (site usage)
+
+Basic technical data such as IP address, device/browser type, pages viewed, timestamps, and referring URLs (typically via standard server logs or analytics).
+
+Cookies or similar technologies to keep the site working and remember preferences.
+
+C. From third parties (only as needed)
+
+Payment information from our processor (Stripe) — we receive confirmation of payment status and limited billing details, not full card numbers.
+
+3) How we use your information
+
+Provide services: deliver design/hosting, create or update your website, and manage your account.
+
+Payments & invoicing: process transactions, send receipts, and manage subscriptions.
+
+Communication: respond to inquiries, share drafts/staging links, and send service updates.
+
+Security & compliance: protect against fraud/abuse and meet legal obligations.
+
+Improve our services: troubleshoot, analytics, and quality assurance.
+
+4) Payment processing (Stripe)
+
+We use Stripe to process payments. When you pay, your payment details are handled by Stripe under their security and privacy practices. We do not store your full card numbers. Learn more at stripe.com/privacy.
+
+5) Cookies & analytics
+
+Cookies: We may use strictly necessary and functional cookies to operate the site.
+
+Analytics (optional): If we enable analytics (e.g., Google Analytics) we use it to understand site usage in aggregate. You can block cookies in your browser or use tools like Google’s opt-out add-on.
+
+We do not use cookies for targeted advertising.
+
+6) Sharing your information
+
+We share data only with service providers that help us run our business, under contracts that limit how they use it. Typical providers include:
+
+Payment processing: Stripe
+
+Forms / file intake: {Google Forms / Tally}
+
+Project docs & links: {Notion / Google Drive}
+
+Hosting & infrastructure: {Replit / Cloudflare / Netlify or your provider}
+
+We don’t sell your personal information. We may disclose information if required by law or to protect our rights, users, or the public.
+
+7) Data retention
+
+Project data: kept while we work together and as needed for records and compliance.
+
+Payment records: kept as required by tax and accounting laws.
+
+Marketing inquiries: retained for a reasonable period to respond and follow up.
+We delete or de-identify information when it’s no longer needed and not legally required to keep.
+
+8) Security
+
+We use reasonable administrative, technical, and physical safeguards to protect personal information. No method of transmission or storage is 100% secure; please use strong passwords and share credentials carefully.
+
+9) Your choices & rights
+
+Access / update: Email info@pixel-lift.com
+ to request access, correction, or deletion (subject to legal retention requirements).
+
+Cookies: Control cookies in your browser settings.
+
+Emails: You can opt out of non-essential emails by replying “unsubscribe.”
+
+Residents of certain regions (e.g., California/EEA/UK)
+
+Depending on where you live, you may have additional rights (e.g., to access, delete, or port personal data, or object/restrict processing). We honor applicable laws. To exercise a right, email info@pixel-lift.com
+ and include your location so we can process the request under the correct rules.
+
+10) Children’s privacy
+
+Our services are for businesses and adults. We do not knowingly collect personal information from children under 13. If you believe a child provided us information, contact us and we’ll delete it.
+
+11) International transfers
+
+If you access our site from outside the U.S., your information may be processed in the U.S. and other locations where our providers operate. We use reputable service providers and implement appropriate safeguards where required.
+
+12) Third-party links
+
+Our site may link to third-party sites (e.g., client sites, resources). We’re not responsible for their content or privacy practices. Review their policies before providing information.
+
+13) Changes to this Policy
+
+We may update this Policy from time to time. We’ll post the new version here and update the Effective date. Material changes may be communicated by email or a notice on our site.
+
+14) Contact us
+
+If you have questions or requests, contact:
+Pixel Lift
+2011 Tammy Dr., Springfield, Tennessee
+Email: info@pixel-lift.com
