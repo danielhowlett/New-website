@@ -33,7 +33,8 @@ pixel-lift/
 │   ├── pages/
 │   │   ├── Home.tsx         # Homepage with hero, features, testimonials
 │   │   ├── Pricing.tsx      # Pricing page
-│   │   └── Contact.tsx      # Contact page
+│   │   ├── Contact.tsx      # Contact page
+│   │   └── Terms.tsx        # Terms of Service / Website Design Agreement
 │   ├── lib/                 # Utility functions
 │   ├── styles/              # Global CSS
 │   ├── App.tsx              # Main app with routing
@@ -44,6 +45,15 @@ pixel-lift/
 ```
 
 ## Recent Changes
+
+### 2025-10-16: Terms of Service Page
+- **Terms Page Added**:
+  - Created `/terms` route with full Website Design Agreement
+  - All 15 sections from the legal agreement formatted for web display
+  - Clean, readable layout with glassmorphism styling
+  - Added "Terms" link to footer navigation
+  - Accessible at: `https://pixel-lift.com/terms`
+  - Ready to be linked in Stripe checkout flow
 
 ### 2025-10-13: Landing Page Updates & Logo Integration
 - **Landing Page Copy**:

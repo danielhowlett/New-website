@@ -33,6 +33,12 @@ const Footer: React.FC = () => {
             >
               Contact
             </Link>
+            <Link
+              to="/terms"
+              className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
+            >
+              Terms
+            </Link>
           </nav>
 
           {/* Tech Stack */}

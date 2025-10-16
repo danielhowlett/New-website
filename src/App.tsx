@@ -5,6 +5,7 @@ import SiteBackground from "./components/SiteBackground";
 import Home from "./pages/Home";
 import Pricing from "./pages/Pricing";
 import Contact from "./pages/Contact";
+import Terms from "./pages/Terms";
 
 const AppLayout: React.FC = () => {
   return (
@@ -26,6 +27,7 @@ export default function App() {
         <Route index element={<Home />} />
         <Route path="pricing" element={<Pricing />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="terms" element={<Terms />} />
       </Route>
     </Routes>
   );
