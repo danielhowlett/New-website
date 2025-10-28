@@ -68,13 +68,10 @@ const Home: React.FC = () => {
               </p>
             </div>
             
-            {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-6 justify-center pt-4">
+            {/* CTA Button */}
+            <div className="flex justify-center pt-4">
               <Button asChild size="lg" variant="primary">
                 <Link to="/contact">Get Your $20/Month Website</Link>
-              </Button>
-              <Button asChild size="lg" variant="secondary">
-                <Link to="/pricing">See What's Included</Link>
               </Button>
             </div>
 
@@ -89,84 +86,18 @@ const Home: React.FC = () => {
         {/* Organic Divider */}
         <OrganicDivider variant="wave" className="text-neutral-900/20" />
 
-        {/* Empathy Bridge Section */}
-        <section className="py-24 px-4 relative">
-          <div className="container mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="text-center mb-12"
-            >
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                You're Losing Money Every Day Without a Professional Website
-              </h2>
-              <p className="text-lg md:text-xl text-neutral-300 max-w-3xl mx-auto leading-relaxed mb-12">
-                Your competitors have websites. Your customers expect to find you online. But building a site yourself? It's overwhelming. And hiring an agency costs thousands.
-              </p>
-            </motion.div>
-
-            <div className="space-y-8 mb-12">
-              <motion.div
-                initial={{ opacity: 0, x: -40 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-6 md:p-8"
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  Losing customers to competitors?
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  Most people Google before they buy. If they can't find you, they'll find someone else.
-                </p>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: -40 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-6 md:p-8"
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  DIY builders eating your time?
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  You started a business to serve customers, not spend hours wrestling with drag and drop editors and confusing hosting dashboards.
-                </p>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: -40 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-6 md:p-8"
-              >
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
-                  Quoted $5,000+ by web designers?
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  Traditional agencies charge huge upfront fees, then hundreds more every month for hosting and updates.
-                </p>
-              </motion.div>
-            </div>
-
+        {/* Problem Statement */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-4xl">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
+              transition={{ duration: 0.6 }}
               viewport={{ once: true }}
               className="text-center"
             >
-              <p className="text-2xl md:text-3xl font-bold text-white">
-                There's a better way. For just{" "}
-                <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
-                  $20/month
-                </span>
-                , we handle everything.
+              <p className="text-2xl md:text-4xl font-bold text-white leading-relaxed">
+                Skip the $5K quotes, complicated builders, and month-long waits.
               </p>
             </motion.div>
           </div>
@@ -175,125 +106,46 @@ const Home: React.FC = () => {
         {/* Organic Divider */}
         <OrganicDivider variant="wave" className="text-neutral-900/20" />
 
-        {/* Feature Cards Section */}
-        <section className="py-24 px-4 relative">
-          <div className="container mx-auto max-w-7xl">
+        {/* How It Works - Simplified */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-5xl">
             <motion.div
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
+              transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="text-center mb-16"
+              className="text-center mb-12"
             >
-              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-                Get Your Professional Website in 4 Simple Steps
-              </h2>
-              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                You focus on your business. We handle your website.
-              </p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">How It Works</h2>
+              
+              <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 max-w-4xl mx-auto">
+                <div className="text-center">
+                  <div className="text-5xl font-bold text-purple-400 mb-2">1</div>
+                  <p className="text-white font-medium">Share what you do</p>
+                </div>
+                
+                <div className="hidden md:block text-purple-400 text-2xl">→</div>
+                
+                <div className="text-center">
+                  <div className="text-5xl font-bold text-purple-400 mb-2">2</div>
+                  <p className="text-white font-medium">We build it</p>
+                </div>
+                
+                <div className="hidden md:block text-purple-400 text-2xl">→</div>
+                
+                <div className="text-center">
+                  <div className="text-5xl font-bold text-purple-400 mb-2">3</div>
+                  <p className="text-white font-medium">Review design</p>
+                </div>
+                
+                <div className="hidden md:block text-purple-400 text-2xl">→</div>
+                
+                <div className="text-center">
+                  <div className="text-5xl font-bold text-purple-400 mb-2">4</div>
+                  <p className="text-white font-medium">Go live</p>
+                </div>
+              </div>
             </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {/* Step 1 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative h-full"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-purple-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                    <BuildIcon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Tell Us About Your Business</h3>
-                  <p className="text-neutral-300 leading-relaxed">
-                    Share what you do, who you serve, and how you want to look online. Just a quick conversation. No technical knowledge required.
-                  </p>
-                </div>
-              </motion.div>
-
-              {/* Step 2 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative h-full"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-purple-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-purple-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                    <HostIcon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">We Design Your Custom Site</h3>
-                  <p className="text-neutral-300 leading-relaxed">
-                    Our team builds a professional website tailored to your brand, your industry, and your goals. You don't lift a finger.
-                  </p>
-                </div>
-              </motion.div>
-
-              {/* Step 3 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative h-full"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 to-indigo-500/10 rounded-3xl blur-xl group-hover:from-violet-500/20 group-hover:to-indigo-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-violet-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                    <MaintainIcon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Review & Approve</h3>
-                  <p className="text-neutral-300 leading-relaxed">
-                    We show you the design. Love it? We launch. Want changes? We'll refine it until it's perfect at no extra cost.
-                  </p>
-                </div>
-              </motion.div>
-
-              {/* Step 4 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative h-full"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                    <BuildIcon className="w-8 h-8 text-white" />
-                  </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">We Launch & Manage Everything</h3>
-                  <p className="text-neutral-300 leading-relaxed">
-                    Your site goes live with fast hosting, SSL security, and ongoing support. We handle updates, backups, and tech issues. Forever.
-                  </p>
-                </div>
-              </motion.div>
-            </div>
           </div>
         </section>
 
@@ -496,129 +348,61 @@ const Home: React.FC = () => {
           </div>
         </section>
 
-        {/* Feature-to-Benefit Showcase */}
-        <section className="py-24 px-4 relative">
-          <div className="container mx-auto max-w-7xl">
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="text-center mb-16"
-            >
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                Everything You Need to Win Online. All Included for $20/Month.
-              </h2>
-            </motion.div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {/* Feature 1 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-8"
-              >
-                <h3 className="text-2xl font-bold text-white mb-3">
-                  Custom Design & Build
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  <span className="text-purple-300 font-medium">What it means:</span> No cookie cutter templates. Your website looks professional and reflects your unique brand, making you stand out from competitors.
-                </p>
-              </motion.div>
-
-              {/* Feature 2 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-8"
-              >
-                <h3 className="text-2xl font-bold text-white mb-3">
-                  Fast, Reliable Hosting Included
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  <span className="text-purple-300 font-medium">What it means:</span> Your site loads in seconds and stays online 24/7. Slow sites lose customers. Yours keeps them engaged.
-                </p>
-              </motion.div>
-
-              {/* Feature 3 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-8"
-              >
-                <h3 className="text-2xl font-bold text-white mb-3">
-                  SSL Security Certificate
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  <span className="text-purple-300 font-medium">What it means:</span> That padlock icon in the browser bar? It tells customers their information is safe, building instant trust and credibility.
-                </p>
-              </motion.div>
-
-              {/* Feature 4 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-8"
-              >
-                <h3 className="text-2xl font-bold text-white mb-3">
-                  Mobile Responsive Design
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  <span className="text-purple-300 font-medium">What it means:</span> 60% of web traffic is mobile. Your site looks perfect on every device, so you never lose a potential customer.
-                </p>
-              </motion.div>
-
-              {/* Feature 5 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.5 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-8"
-              >
-                <h3 className="text-2xl font-bold text-white mb-3">
-                  Basic SEO Setup
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  <span className="text-purple-300 font-medium">What it means:</span> We optimize your site so local customers can find you on Google. You get traffic without paying for ads.
-                </p>
-              </motion.div>
-
-              {/* Feature 6 */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.6 }}
-                viewport={{ once: true }}
-                className="glass rounded-2xl p-8"
-              >
-                <h3 className="text-2xl font-bold text-white mb-3">
-                  Ongoing Support & Updates
-                </h3>
-                <p className="text-neutral-300 leading-relaxed">
-                  <span className="text-purple-300 font-medium">What it means:</span> Need a text change? New service to add? We handle it. No calling a developer or figuring it out yourself.
-                </p>
-              </motion.div>
-            </div>
-
+        {/* Features - Simplified */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-5xl">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.7 }}
+              transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="text-center mt-12"
+              className="text-center mb-12"
             >
-              <p className="text-xl md:text-2xl text-neutral-300">
-                Most web designers charge $3,000 to $10,000 upfront plus $50 to $200/month for hosting. <span className="text-white font-bold">You get it all for $20.</span>
-              </p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-12">What's Included</h2>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-3xl mx-auto">
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">📱</span>
+                  </div>
+                  <h3 className="text-white font-semibold">Mobile-Responsive</h3>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">🔍</span>
+                  </div>
+                  <h3 className="text-white font-semibold">SEO-Optimized</h3>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">⚡</span>
+                  </div>
+                  <h3 className="text-white font-semibold">Fast Loading</h3>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">🔒</span>
+                  </div>
+                  <h3 className="text-white font-semibold">Secure Hosting</h3>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">✏️</span>
+                  </div>
+                  <h3 className="text-white font-semibold">Easy Updates</h3>
+                </div>
+                
+                <div className="text-center">
+                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
+                    <span className="text-2xl">📊</span>
+                  </div>
+                  <h3 className="text-white font-semibold">Analytics</h3>
+                </div>
+              </div>
             </motion.div>
           </div>
         </section>

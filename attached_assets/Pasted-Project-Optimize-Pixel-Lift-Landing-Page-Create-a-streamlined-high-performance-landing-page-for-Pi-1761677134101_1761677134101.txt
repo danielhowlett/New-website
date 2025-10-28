@@ -1,0 +1,81 @@
+Project: Optimize Pixel Lift Landing Page
+Create a streamlined, high-performance landing page for Pixel Lift (a $20/month website service) that keeps the signature pixelated background but removes all other sources of noise and slowness.
+Core Requirements:
+
+Single CTA Strategy
+
+Use only ONE call-to-action throughout: "Get Your $20/Month Website"
+This button should appear in the hero and repeat 2-3 times down the page
+Remove all other competing CTAs like "Get a Quote" or "See What's Included"
+
+
+Simplified Hero Section
+
+One clear headline (e.g., "Professional Websites. Just $20/Month.")
+One short sub-headline (1 sentence about no upfront fees)
+Primary CTA button
+Keep the pixelated background effect
+
+
+Problem Statement (Replace 3-card section)
+
+Replace the three gradient cards ("Losing customers?", "DIY builders?", "$5K quotes?") with a single, punchy statement
+Example: "Skip the $5K quotes, complicated builders, and month-long waits"
+No cards, just clean text on the background
+
+
+Condensed Process Section
+
+Show the 4-step process as a horizontal strip with icons or simple numbered list
+Steps: "Share what you do" → "We build it" → "Review design" → "Go live"
+Minimal styling, no large cards
+
+
+Simplified Features
+
+List 6 key features as bullet points or simple icons with titles only
+Remove the "What it means" explanatory paragraphs
+Features: Mobile-Responsive, SEO-Optimized, Fast Loading, Secure Hosting, Easy Updates, Analytics
+
+
+Streamlined Testimonials
+
+Show only ONE testimonial at a time in a simple card or slider
+Include name, business, and short quote (2-3 sentences max)
+
+
+Minimal FAQ Section
+
+Keep 4-5 most important questions only
+Short answers (2-3 sentences each)
+Clean accordion style
+
+
+Single Contact Form
+
+One form at the bottom of the page with fields: Name, Email, Business Type, Message
+Final CTA button above form
+
+
+
+Design Guidelines:
+
+Keep: Pixelated/dotted background (optimize it for performance)
+Remove: All gradient overlays on cards, heavy animations, decorative SVGs
+Style: Clean, modern, minimal - think Vercel or Linear's aesthetic but with the pixel background
+Colors: Use a simple 2-3 color palette (primary brand color + neutral grays)
+Typography: Clear hierarchy with 2-3 font sizes maximum
+Spacing: Generous white space between sections
+
+Performance Requirements:
+
+Compress all images
+Optimize the pixelated background (use CSS or lightweight SVG, not heavy JS)
+Minimize HTTP requests
+Target: Fast page load (<3 seconds)
+
+Tech Stack:
+
+HTML/CSS/JavaScript (vanilla or your preferred framework)
+Responsive design (mobile-first)
+No heavy animation libraries
