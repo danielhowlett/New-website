@@ -89,38 +89,21 @@ const Home: React.FC = () => {
         {/* Feature Cards Section */}
         <section className="py-24 px-4 relative">
           <div className="container mx-auto max-w-7xl">
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="text-center mb-16"
-            >
+            <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
                 How it works
               </h2>
               <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
                 Three simple steps to your new website
               </p>
-            </motion.div>
+            </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {/* Reach Out Card */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-purple-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-xl" />
+                <div className="relative glass rounded-3xl p-8">
+                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
                     <BuildIcon className="w-8 h-8 text-white" />
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-4">Reach Out</h3>
@@ -128,24 +111,13 @@ const Home: React.FC = () => {
                     Tell us what kind of website you're looking for and what your goals are. We'll guide you through the simple next steps.
                   </p>
                 </div>
-              </motion.div>
+              </div>
 
               {/* Send Your Stuff Card */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-purple-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-purple-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-violet-500/10 rounded-3xl blur-xl" />
+                <div className="relative glass rounded-3xl p-8">
+                  <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6">
                     <HostIcon className="w-8 h-8 text-white" />
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-4">Send Your Stuff</h3>
@@ -153,24 +125,13 @@ const Home: React.FC = () => {
                     Email your logo, photos, and any text you have — even screenshots or phone pictures are totally fine to start with.
                   </p>
                 </div>
-              </motion.div>
+              </div>
 
               {/* We Build It Card */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
-                whileHover={{ 
-                  scale: 1.02,
-                  y: -4,
-                  transition: { type: "spring", stiffness: 200 }
-                }}
-                className="group relative"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 to-indigo-500/10 rounded-3xl blur-xl group-hover:from-violet-500/20 group-hover:to-indigo-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-violet-500/10 transition-all duration-300">
-                  <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 to-indigo-500/10 rounded-3xl blur-xl" />
+                <div className="relative glass rounded-3xl p-8">
+                  <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6">
                     <MaintainIcon className="w-8 h-8 text-white" />
                   </div>
                   <h3 className="text-2xl font-bold text-white mb-4">We Build It</h3>
@@ -178,7 +139,7 @@ const Home: React.FC = () => {
                     We design, host, and launch your new website quickly and professionally while you focus on running your business.
                   </p>
                 </div>
-              </motion.div>
+              </div>
             </div>
           </div>
         </section>
@@ -189,80 +150,39 @@ const Home: React.FC = () => {
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               {/* Content Side */}
               <div className="text-center lg:text-left">
-                <motion.h2
-                  initial={{ opacity: 0, x: -40 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.6 }}
-                  viewport={{ once: true }}
-                  className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6"
-                >
+                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
                   Ready to launch your new website?
-                </motion.h2>
-                <motion.p
-                  initial={{ opacity: 0, x: -40 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.6, delay: 0.1 }}
-                  viewport={{ once: true }}
-                  className="text-xl text-neutral-300 mb-8"
-                >
+                </h2>
+                <p className="text-xl text-neutral-300 mb-8">
                   Tell us about your project and we'll reach out within 24 hours.
-                </motion.p>
+                </p>
                 
                 {/* Additional benefits or features */}
                 <div className="space-y-4 text-left max-w-md mx-auto lg:mx-0">
-                  <motion.div
-                    initial={{ opacity: 0, x: -30 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 0.5, delay: 0.2 }}
-                    viewport={{ once: true }}
-                    className="flex items-center space-x-3"
-                  >
+                  <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
                     <span className="text-neutral-300">Free consultation & quote</span>
-                  </motion.div>
-                  <motion.div
-                    initial={{ opacity: 0, x: -30 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 0.5, delay: 0.3 }}
-                    viewport={{ once: true }}
-                    className="flex items-center space-x-3"
-                  >
+                  </div>
+                  <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
                     <span className="text-neutral-300">Quick 5-10 day turnaround</span>
-                  </motion.div>
-                  <motion.div
-                    initial={{ opacity: 0, x: -30 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    transition={{ duration: 0.5, delay: 0.4 }}
-                    viewport={{ once: true }}
-                    className="flex items-center space-x-3"
-                  >
+                  </div>
+                  <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
                     <span className="text-neutral-300">No hidden fees or surprises</span>
-                  </motion.div>
+                  </div>
                 </div>
               </div>
 
               {/* Form Side */}
-              <motion.div
-                initial={{ opacity: 0, x: 40 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.7 }}
-                viewport={{ once: true }}
-                className="relative"
-              >
+              <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <form 
                   onSubmit={handleFormSubmit}
                   className="relative glass rounded-3xl p-8 md:p-10 space-y-6"
                 >
                   {/* Name Field */}
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.1 }}
-                    viewport={{ once: true }}
-                  >
+                  <div>
                     <label htmlFor="name" className="block text-white font-medium mb-2">
                       Name
                     </label>
@@ -271,18 +191,13 @@ const Home: React.FC = () => {
                       id="name"
                       name="name"
                       required
-                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all"
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50"
                       placeholder="Your name"
                     />
-                  </motion.div>
+                  </div>
 
                   {/* Email Field */}
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.2 }}
-                    viewport={{ once: true }}
-                  >
+                  <div>
                     <label htmlFor="email" className="block text-white font-medium mb-2">
                       Email
                     </label>
@@ -291,18 +206,13 @@ const Home: React.FC = () => {
                       id="email"
                       name="email"
                       required
-                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all"
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50"
                       placeholder="your@email.com"
                     />
-                  </motion.div>
+                  </div>
 
                   {/* Message Field */}
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.3 }}
-                    viewport={{ once: true }}
-                  >
+                  <div>
                     <label htmlFor="message" className="block text-white font-medium mb-2">
                       Message
                     </label>
@@ -311,19 +221,13 @@ const Home: React.FC = () => {
                       name="message"
                       required
                       rows={5}
-                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 transition-all resize-none"
+                      className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/50 resize-none"
                       placeholder="Tell us about your project..."
                     />
-                  </motion.div>
+                  </div>
 
                   {/* Consent Checkbox */}
-                  <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.4 }}
-                    viewport={{ once: true }}
-                    className="mt-4"
-                  >
+                  <div className="mt-4">
                     <div className="flex items-center gap-2">
                       <input
                         type="checkbox"
@@ -335,7 +239,7 @@ const Home: React.FC = () => {
                           if (e.target.checked) setShowConsentError(false);
                         }}
                         aria-label="I agree to be contacted about my website project"
-                        className="w-4 h-4 rounded border-white/20 bg-white/5 text-purple-500 focus:ring-2 focus:ring-purple-500 focus:ring-offset-0 focus:ring-offset-transparent transition-all cursor-pointer accent-purple-500"
+                        className="w-4 h-4 rounded border-white/20 bg-white/5 text-purple-500 focus:ring-2 focus:ring-purple-500 focus:ring-offset-0 focus:ring-offset-transparent cursor-pointer accent-purple-500"
                       />
                       <label htmlFor="consent" className="text-gray-300 text-sm cursor-pointer">
                         I agree to be contacted about my website project.
@@ -349,35 +253,25 @@ const Home: React.FC = () => {
                     <p className="text-gray-400 text-xs mt-2 ml-6">
                       We'll only use your info to reply about your project. No spam, ever.
                     </p>
-                  </motion.div>
+                  </div>
 
                   {/* Submit Button */}
-                  <motion.button
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.4, delay: 0.5 }}
-                    viewport={{ once: true }}
+                  <button
                     type="submit"
-                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-indigo-600 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/30 focus:outline-none focus:ring-2 focus:ring-purple-500/50 mt-6"
+                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500/50 mt-6"
                   >
                     Send Message
-                  </motion.button>
+                  </button>
 
                   {/* Reassurance Text */}
-                  <motion.p
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    transition={{ duration: 0.4, delay: 0.6 }}
-                    viewport={{ once: true }}
-                    className="text-center text-sm text-neutral-400 pt-2"
-                  >
+                  <p className="text-center text-sm text-neutral-400 pt-2">
                     Prefer email? Reach us directly at{' '}
-                    <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">
+                    <a href="mailto:info@pixel-lift.com" className="text-purple-400">
                       info@pixel-lift.com
                     </a>
-                  </motion.p>
+                  </p>
                 </form>
-              </motion.div>
+              </div>
             </div>
           </div>
         </section>
@@ -386,38 +280,26 @@ const Home: React.FC = () => {
         <section className="py-20 px-4 relative">
           <div className="container mx-auto max-w-7xl">
             {/* Section Header */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="text-center mb-16"
-            >
+            <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
                 What Our Clients Say
               </h2>
               <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
                 Here's what people are saying about working with Pixel Lift.
               </p>
-            </motion.div>
+            </div>
 
             {/* Testimonials Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {/* Testimonial 1 - Sarah Bennett */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                viewport={{ once: true }}
-                className="relative group"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg group-hover:blur-xl transition-all duration-300" />
-                <div className="relative glass rounded-2xl p-8 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8">
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
                       src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
-                      alt="Sarah Bennett"
+                      alt="Sarah Bennett, boutique owner testimonial"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
@@ -433,23 +315,17 @@ const Home: React.FC = () => {
                     <div className="text-purple-400 text-sm">Boutique Owner</div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
 
               {/* Testimonial 2 - Marcus Lee */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                viewport={{ once: true }}
-                className="relative group"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg group-hover:blur-xl transition-all duration-300" />
-                <div className="relative glass rounded-2xl p-8 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8">
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
                       src="https://i.pravatar.cc/150?img=12"
-                      alt="Marcus Lee"
+                      alt="Marcus Lee, real estate agent testimonial"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
@@ -465,23 +341,17 @@ const Home: React.FC = () => {
                     <div className="text-purple-400 text-sm">Real Estate Agent</div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
 
               {/* Testimonial 3 - Olivia Carter */}
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.3 }}
-                viewport={{ once: true }}
-                className="relative group"
-              >
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg group-hover:blur-xl transition-all duration-300" />
-                <div className="relative glass rounded-2xl p-8 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8">
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
                       src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
-                      alt="Olivia Carter"
+                      alt="Olivia Carter, café manager testimonial"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
@@ -497,7 +367,7 @@ const Home: React.FC = () => {
                     <div className="text-purple-400 text-sm">Café Manager</div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             </div>
           </div>
         </section>
@@ -506,37 +376,25 @@ const Home: React.FC = () => {
         <section className="py-20 px-4 relative">
           <div className="container mx-auto max-w-7xl">
             {/* Section Header */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="text-center mb-16"
-            >
+            <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
                 Recent Work
               </h2>
               <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
                 See one of our latest projects — designed, built, and launched by Pixel Lift.
               </p>
-            </motion.div>
+            </div>
 
             {/* Featured Project */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              viewport={{ once: true }}
-              className="max-w-4xl mx-auto"
-            >
-              <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
-                <div className="relative glass rounded-3xl p-8 md:p-10 hover:shadow-lg hover:shadow-purple-500/20 transition-all duration-300">
+            <div className="max-w-4xl mx-auto">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
+                <div className="relative glass rounded-3xl p-8 md:p-10">
                   {/* Project Image */}
                   <div className="mb-8">
                     <img
                       src="/demo-screenshot.png"
-                      alt="Luxury Real Estate Website"
+                      alt="ISO Luxury Real Estate website - modern property showcase built for $20/month"
                       className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
                     />
                   </div>
@@ -559,7 +417,7 @@ const Home: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
           </div>
         </section>
 
@@ -567,31 +425,19 @@ const Home: React.FC = () => {
         <section className="py-20 px-4 relative">
           <div className="container mx-auto max-w-7xl">
             {/* Section Header */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className="text-center mb-16"
-            >
+            <div className="text-center mb-16">
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
                 Simple, Transparent Pricing
               </h2>
               <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
                 No hidden fees. Every site includes hosting, SSL, and ongoing support.
               </p>
-            </motion.div>
+            </div>
 
             {/* Pricing Summary */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.1 }}
-              viewport={{ once: true }}
-              className="max-w-4xl mx-auto mb-16"
-            >
-              <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
+            <div className="max-w-4xl mx-auto mb-16">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <div className="relative glass rounded-3xl p-8 md:p-10">
                   <div className="grid md:grid-cols-2 gap-8 items-center">
                     <div>
@@ -621,16 +467,10 @@ const Home: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </motion.div>
+            </div>
 
             {/* FAQ Section */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.4 }}
-              viewport={{ once: true }}
-              className="max-w-3xl mx-auto mb-12"
-            >
+            <div className="max-w-3xl mx-auto mb-12">
               <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-12">
                 Frequently Asked Questions
               </h2>
@@ -639,17 +479,11 @@ const Home: React.FC = () => {
                 {/* Large Gradient Radial Background */}
                 <div className="absolute inset-0 -inset-x-20 -inset-y-10 bg-gradient-radial from-purple-500/20 via-transparent to-transparent blur-3xl opacity-40 pointer-events-none" />
                 
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.6, delay: 0.2 }}
-                  viewport={{ once: true }}
-                  className="relative"
-                >
+                <div className="relative">
                   <Accordion type="single" collapsible className="space-y-4">
                     <AccordionItem value="item-1" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
                           What does the $20/month cover?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
@@ -659,8 +493,8 @@ const Home: React.FC = () => {
                     </AccordionItem>
 
                     <AccordionItem value="item-2" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
                           Can I add pages later?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
@@ -670,8 +504,8 @@ const Home: React.FC = () => {
                     </AccordionItem>
 
                     <AccordionItem value="item-3" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
                           How long does it take to build my site?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
@@ -681,8 +515,8 @@ const Home: React.FC = () => {
                     </AccordionItem>
 
                     <AccordionItem value="item-4" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
                           Can I cancel anytime?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
@@ -692,8 +526,8 @@ const Home: React.FC = () => {
                     </AccordionItem>
 
                     <AccordionItem value="item-5" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
                           Do you offer discounts for annual plans?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
@@ -702,24 +536,18 @@ const Home: React.FC = () => {
                       </div>
                     </AccordionItem>
                   </Accordion>
-                </motion.div>
+                </div>
               </div>
-            </motion.div>
+            </div>
 
             {/* CTA Button */}
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.3 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
+            <div className="text-center">
               <Button asChild size="lg" variant="primary">
                 <Link to="/contact">
                   Start for $20/month
                 </Link>
               </Button>
-            </motion.div>
+            </div>
           </div>
         </section>
       </main>
