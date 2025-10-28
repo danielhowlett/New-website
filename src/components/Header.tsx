@@ -60,7 +60,7 @@ const Header: React.FC = () => {
           to="/contact"
           className="ml-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
         >
-          Get Your $20 Website →
+          Get a Quote
         </Link>
       </nav>
 
@@ -110,7 +110,7 @@ const Header: React.FC = () => {
               className="mt-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
               onClick={handleMobileMenuClose}
             >
-              Get Your $20 Website →
+              Get a Quote
             </Link>
           </nav>
         </motion.div>
