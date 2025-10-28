@@ -417,7 +417,7 @@ const Home: React.FC = () => {
                   <div className="flex justify-center mb-6">
                     <img
                       src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
-                      alt="Sarah Bennett"
+                      alt="Sarah Bennett, boutique owner testimonial photo"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
@@ -449,7 +449,7 @@ const Home: React.FC = () => {
                   <div className="flex justify-center mb-6">
                     <img
                       src="https://i.pravatar.cc/150?img=12"
-                      alt="Marcus Lee"
+                      alt="Marcus Lee, real estate agent testimonial photo"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
@@ -481,7 +481,7 @@ const Home: React.FC = () => {
                   <div className="flex justify-center mb-6">
                     <img
                       src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
-                      alt="Olivia Carter"
+                      alt="Olivia Carter, café manager testimonial photo"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
@@ -536,7 +536,7 @@ const Home: React.FC = () => {
                   <div className="mb-8">
                     <img
                       src="/demo-screenshot.png"
-                      alt="Luxury Real Estate Website"
+                      alt="ISO Luxury Real Estate website demo - modern property showcase with clean design, property highlights, and lead generation contact form built for $20/month by Pixel Lift"
                       className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
                     />
                   </div>
