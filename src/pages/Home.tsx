@@ -621,13 +621,67 @@ const Home: React.FC = () => {
               </p>
             </motion.div>
 
-            {/* Pricing Summary */}
+            {/* Value Comparison Box */}
             <motion.div
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.1 }}
               viewport={{ once: true }}
-              className="max-w-4xl mx-auto mb-16"
+              className="max-w-5xl mx-auto mb-12"
+            >
+              <div className="grid md:grid-cols-2 gap-8">
+                {/* What Others Charge */}
+                <div className="relative">
+                  <div className="absolute inset-0 bg-gradient-to-br from-red-500/10 to-orange-500/10 rounded-2xl blur-xl" />
+                  <div className="relative glass rounded-2xl p-8 border border-red-500/20">
+                    <h3 className="text-2xl font-bold text-white mb-6">What Others Charge:</h3>
+                    <div className="space-y-4 text-neutral-300">
+                      <div className="flex justify-between items-center">
+                        <span>Upfront design:</span>
+                        <span className="font-semibold text-red-300">$3,000 to $10,000</span>
+                      </div>
+                      <div className="flex justify-between items-center">
+                        <span>Monthly hosting:</span>
+                        <span className="font-semibold text-red-300">$50 to $200</span>
+                      </div>
+                      <div className="flex justify-between items-center">
+                        <span>Updates & support:</span>
+                        <span className="font-semibold text-red-300">$100+/hour</span>
+                      </div>
+                      <div className="border-t border-white/10 pt-4 mt-4">
+                        <div className="flex justify-between items-center">
+                          <span className="font-bold text-white">TOTAL:</span>
+                          <span className="font-bold text-red-400 text-xl">$3,000+ upfront + $150+/month</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* What You Pay */}
+                <div className="relative">
+                  <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-2xl blur-xl" />
+                  <div className="relative glass rounded-2xl p-8 border border-purple-500/30">
+                    <h3 className="text-2xl font-bold text-white mb-6">What You Pay:</h3>
+                    <div className="text-center py-8">
+                      <div className="text-6xl md:text-7xl font-bold text-white mb-4">$20</div>
+                      <div className="text-2xl text-purple-300 font-semibold mb-2">/month</div>
+                      <div className="text-xl text-neutral-300 leading-relaxed">
+                        Everything included.<br />Forever.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Pricing Summary with Guarantee */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="max-w-4xl mx-auto mb-12"
             >
               <div className="relative group">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
@@ -660,6 +714,43 @@ const Home: React.FC = () => {
                   </div>
                 </div>
               </div>
+            </motion.div>
+
+            {/* 30-Day Money Back Guarantee */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="max-w-3xl mx-auto mb-12"
+            >
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-green-500/10 to-emerald-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8 text-center border border-green-500/20">
+                  <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full mb-4">
+                    <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-3">30 Day Money Back Guarantee</h3>
+                  <p className="text-lg text-neutral-300 leading-relaxed">
+                    Not happy with your website? Get every penny back within 30 days. No questions asked. No risk to you.
+                  </p>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Savings Callout */}
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="text-center mb-16"
+            >
+              <p className="text-2xl md:text-3xl font-bold text-white">
+                You save over <span className="text-purple-400">$1,600</span> in year one alone.
+              </p>
             </motion.div>
 
             {/* FAQ Section */}
