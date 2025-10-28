@@ -713,7 +713,7 @@ const Home: React.FC = () => {
                           What does the $20/month cover?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
+                          <strong>Absolutely. We streamlined our process to deliver premium design and hosting at scale.</strong> You get fully custom design & development (up to 5 pages), fast secure hosting with SSL, 99.9% uptime, unlimited updates, real-time analytics, ongoing support & maintenance. You get agency-quality work without the agency price tag. No setup fees, no hidden costs.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -721,10 +721,10 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-2" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          Can I add pages later?
+                          What if I need changes or updates later?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes! You can add pages anytime. Each additional page is quoted individually based on the complexity and content requirements. We'll always give you a clear, upfront price before any extra work.
+                          <strong>Unlimited updates are included.</strong> Need to change a price, add a testimonial, update photos, or tweak copy? Just send us an email and we'll handle it. Most updates are completed within 24-48 hours. Additional pages can be added starting at $50 per page.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -732,10 +732,10 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-3" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          How long does it take to build my site?
+                          What if I'm not tech-savvy?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Most sites are designed, built, and launched within 5–10 business days after you provide your content (text, images, branding). Rush projects may be available for an additional fee.
+                          <strong>Perfect—you don't need to be.</strong> You don't need to know anything technical. We handle everything: design, development, hosting, security, updates, and support. Just send us your business info, photos, and any content you have. We'll take care of the rest and walk you through each step.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -754,10 +754,21 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-5" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          Do you offer discounts for annual plans?
+                          How long does it take to build my site?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
+                          <strong>Most sites go live in 5-10 business days</strong> once we receive your materials (logo, photos, content). We prioritize speed without sacrificing quality, so you can start attracting customers fast.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-6" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                          Do I own my website? Can I migrate if I cancel?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          <strong>You own your content and branding.</strong> If you cancel, you can request a copy of your site files and migrate to another hosting provider if you wish. There's no lock-in or cancellation fees.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -774,11 +785,14 @@ const Home: React.FC = () => {
               viewport={{ once: true }}
               className="text-center"
             >
-              <Button asChild size="lg" variant="primary">
+              <Button asChild size="lg" variant="primary" className="text-lg px-8 py-6">
                 <Link to="/contact">
-                  Start for $20/month
+                  Get Started for $20/Month — Limited Spots Available →
                 </Link>
               </Button>
+              <p className="text-sm text-neutral-400 mt-6">
+                Join hundreds of small business owners who upgraded their online presence for $20/month
+              </p>
             </motion.div>
           </div>
         </section>
