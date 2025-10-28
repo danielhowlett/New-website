@@ -1,0 +1,248 @@
+Context: Pixel Lift sells web design & hosting services. The current offer is $20/month – there is no initial fee. The site must clearly communicate this value proposition, fix outdated pricing references, and improve accessibility/UX for ad readiness.
+
+Critical Pricing Update
+
+OLD (incorrect): $500 initial + $20/month.
+
+NEW (correct): $20/month for design, build, hosting, support and maintenance.
+
+Remove all mentions of a one‑time setup fee, flexible payment plans related to that fee, and any instalment plans.
+
+Issues Found & Required Fixes
+
+Homepage – Hero Section
+
+Problem: The hero headline “Premium websites. Startup speed.” doesn’t state the offer. The sub‑heading promises lightning‑fast development but doesn’t mention the price.
+
+Location: <Home> page hero section above the fold.
+
+Fix: Rewrite the hero headline and sub‑heading to emphasize the offer: e.g., “Professional websites built & hosted for $20/month” with supporting copy about fast turnaround. Add a prominent CTA button labeled “Start for $20/month” linking to the signup/contact form.
+
+Code snippet location: src/pages/Home.jsx (Hero component).
+
+Homepage – Call‑to‑Action Buttons
+
+Problem: Buttons like “See Pricing”, “Contact Us”, and “Get Started for $500” don’t reflect the new pricing.
+
+Location: Hero section and bottom of homepage
+pixel-lift.com
+.
+
+Fix: Update all primary CTAs to say “Get Started for $20/month” or “Start for $20/month”. Ensure they scroll or link to the signup/contact section. Remove any reference to $500.
+
+Homepage – FAQ Section
+
+Problem: FAQs reference a $500 setup cost. “What’s included in $500?” explains a one‑time setup; “Do you offer flexible payment plans?” describes splitting $500 over 6–12 months
+pixel-lift.com
+.
+
+Location: FAQ accordion on the homepage.
+
+Fix: Rewrite or remove questions referencing $500. Suggested replacements:
+
+“What does the $20/month cover?” → answer: design, hosting, SSL, updates, and one content revision per month
+pixel-lift.com
+.
+
+“Can I add pages later?” – keep but ensure it clearly states that additional pages will be quoted separately.
+
+“Do you offer discounts for annual plans?” – optional; provide clarity if offering yearly billing.
+
+Remove the flexible payment plan question entirely (since there is no upfront fee).
+
+Code snippet location: FAQ component in src/components/Faq.jsx.
+
+Homepage – Get Started Button
+
+Problem: The CTA at the end of the FAQ reads “Get Started for $500”
+pixel-lift.com
+.
+
+Location: Bottom of the FAQ section.
+
+Fix: Change the button text to “Get Started for $20/month” and ensure it links to the contact/signup page or triggers the signup modal.
+
+Code snippet location: CTA component or end‑of‑page section.
+
+Homepage – Value Proposition Section
+
+Problem: There is a demo section (“ISO Luxury Real Estate – Modern Property Showcase”) that doesn’t explain how Pixel Lift works.
+
+Location: Mid‑page after hero.
+
+Fix: Either replace this with a gallery of template demos or move it to a separate template showcase page. Ensure each template preview includes alt text and a clear caption explaining that the website is built & hosted for $20/month.
+
+Pricing Page – Plan Description
+
+Problem: The pricing page describes “One simple plan” with $500 one‑time setup and $20/month
+pixel-lift.com
+.
+
+Location: /pricing page hero and plan card.
+
+Fix: Change to a single monthly subscription, e.g., “One simple plan – $20/month”. List what’s included: custom design (up to 3 pages), responsive layout, basic SEO, hosting, SSL, uptime monitoring, one content update per month. Remove the one‑time setup cost entirely.
+
+Code snippet location: src/pages/Pricing.jsx.
+
+Pricing Page – Comparison Table
+
+Problem: The table lists an upfront cost of $500 flat and calls to action referencing $500
+pixel-lift.com
+.
+
+Location: Pricing page, “Pixel Lift vs. Traditional Agency” table.
+
+Fix: Update “Upfront Cost” under Pixel Lift to “$0 upfront”. Ensure monthly hosting remains $20/month. Revise any other rows if needed (e.g., specify unlimited revisions or define revision policy). Update the CTA below the table to “Start for $20/month”.
+
+Pricing Page – FAQ Section
+
+Problem: Same outdated questions/answers referencing $500 appear here.
+
+Location: Bottom of the pricing page.
+
+Fix: Mirror the updated FAQ content from the homepage (see item 3) or import the corrected FAQ component.
+
+Terms Page – Pricing & Payment
+
+Problem: Section 4 of the Terms states “One‑time Setup: $500” with instalment options
+pixel-lift.com
+. It also mentions refunding the setup fee if cancelled.
+
+Location: /terms page, Section 4 and Section 6.
+
+Fix: Replace Section 4 with language that reflects the subscription model:
+
+“Subscription: $20 per month – covers design, hosting, maintenance, and support.”
+
+Remove any mention of a one‑time fee or payment plans.
+
+Adjust refund/cancellation policy to cover monthly subscriptions (e.g., “You may cancel at any time; service continues through the paid billing period; no refunds for partially used months”).
+
+Code snippet location: src/pages/Terms.jsx.
+
+Terms Page – Other References
+
+Problem: Section 6 (“Cancellation & Refunds”) talks about refunding the setup fee; Section 3 (Timeline) references content submission but is fine; Section 8 already lists $20/month hosting.
+
+Fix: Remove sentences referring to refunding the setup fee. Ensure all policies align with a subscription‑only model.
+
+Footer Navigation
+
+Problem: The footer still links “Get Started for $500” on some pages (Pricing/home).
+
+Location: Footer component across the site.
+
+Fix: Change link text to “Start for $20/month” or remove pricing from the link entirely.
+
+Alt Text & Accessibility
+
+Problem: Client photos in testimonials, icons in “How it works”, and template demo images likely lack descriptive alt text (important for screen readers). Color contrast may be borderline (white text on purple gradient).
+
+Location: Throughout the site.
+
+Fix:
+
+Add alt attributes to all images/icons with descriptive text (e.g., alt="Sarah Bennett, boutique owner testimonial").
+
+Test the color contrast (e.g., using WCAG 2.1 AA guidelines). If necessary, adjust text color or background brightness to meet contrast requirements.
+
+Ensure form labels are correctly associated with inputs (already mostly done) and ARIA attributes are used appropriately.
+
+Priority: Medium; improves accessibility and ad approval.
+
+Performance & Ad Readiness
+
+Problem: Large background graphics and gradients may slow load times.
+
+Fix:
+
+Optimize images and SVG patterns; ensure they are compressed and lazy‑loaded.
+
+Use proper <meta> tags for viewport and SEO.
+
+Test site with lighthouse to ensure high performance scores on mobile (a major ad platform requirement).
+
+Remove any unused CSS/JS to reduce bundle size.
+
+Responsive Design
+
+Problem: The current layout appears desktop‑focused; ensure mobile/tablet breakpoints display sections correctly (e.g., testimonial cards should stack vertically; pricing table should scroll or stack).
+
+Fix:
+
+Review and adjust CSS flexbox/grid for smaller screens.
+
+Test contact form input sizes on mobile (increase tap targets).
+
+Ensure buttons remain prominent and that the navigation collapses into a hamburger menu if necessary.
+
+Clear Conversion Path
+
+Problem: Users must scroll past a template demo before seeing how to sign up; CTAs sometimes lead to contact forms rather than a dedicated signup page.
+
+Fix:
+
+Add a persistent CTA in the header (“Start for $20/month”).
+
+Provide a simple, frictionless signup flow—collect the basics (name, email, business type) and set expectations (5‑10 day turnaround).
+
+Use consistent CTA styling across pages.
+
+Priority Order
+
+🔴 CRITICAL
+
+Remove all $500 pricing references (Hero, FAQ, Pricing page, comparison table, CTA buttons, Terms)
+pixel-lift.com
+pixel-lift.com
+.
+
+Update plan description and CTAs to reflect $20/month only.
+
+Rewrite Terms & Pricing sections to align with the new model.
+
+🟡 HIGH
+
+Clarify the value proposition in the hero section (“Professional websites built & hosted for only $20/month”).
+
+Strengthen and unify CTAs (“Start for $20/month”).
+
+Adjust FAQs to answer questions relevant to the subscription model.
+
+Ensure the comparison table and plan benefits reflect the updated offer.
+
+🟢 MEDIUM
+
+Improve accessibility: alt text for images and icons, check color contrast, confirm labels/ARIA.
+
+Optimize assets for faster loading (important for ad campaigns).
+
+Enhance responsiveness and ensure mobile experience is excellent.
+
+Streamline navigation and conversion paths.
+
+Testing Checklist After Fixes
+
+ All pricing references show $20/month only (no setup fee).
+
+ The hero clearly states the offer and value proposition.
+
+ All CTAs read “Start for $20/month” (or similar) and lead to the signup/contact process.
+
+ FAQs reflect the subscription model and remove outdated payment plans.
+
+ Pricing page and comparison table have been updated.
+
+ Terms page accurately reflects the pricing & cancellation policy.
+
+ Images and icons include alt text; contrast meets accessibility guidelines.
+
+ Mobile responsiveness works across all pages (test on various devices).
+
+ All links and buttons function correctly (no broken links).
+
+ Page load times are optimized for ads (compressed assets, good Lighthouse scores).
+
+ Typography and spacing are consistent and professional.
+
+By following this plan, Pixel Lift will present a clear, compelling offer that aligns with the new pricing model and provides a polished user experience suitable for paid advertising.

@@ -52,9 +52,9 @@ const Terms: React.FC = () => {
           <section className="mb-8">
             <h2 className="text-2xl font-bold text-white mb-4">4) Pricing & Payment</h2>
             <ul className="list-disc list-inside text-neutral-300 mb-4 space-y-2">
-              <li><strong className="text-white">One-time Setup:</strong> $500 (can be split into 6 monthly payments if selected at checkout).</li>
-              <li><strong className="text-white">Ongoing Hosting & Maintenance:</strong> $20/month (see Section 8).</li>
-              <li><strong className="text-white">When Charged:</strong> The one-time setup is charged at project start; the monthly plan begins at launch unless otherwise agreed.</li>
+              <li><strong className="text-white">Subscription:</strong> $20 per month — covers design, build, hosting, maintenance, and support.</li>
+              <li><strong className="text-white">No Setup Fee:</strong> There is no upfront cost or one-time setup fee.</li>
+              <li><strong className="text-white">When Charged:</strong> The monthly subscription begins when you sign up; your first payment is processed immediately, then recurs monthly.</li>
             </ul>
             <p className="text-neutral-300">
               Invoices/Receipts are provided automatically via our payment processor. Work may pause if payment fails or is overdue.
@@ -75,10 +75,10 @@ const Terms: React.FC = () => {
           <section className="mb-8">
             <h2 className="text-2xl font-bold text-white mb-4">6) Cancellation & Refunds</h2>
             <p className="text-neutral-300 mb-2">
-              <strong className="text-white">Before Work Begins:</strong> If you cancel before we start design work, we will refund the one-time setup fee minus payment processing charges.
+              <strong className="text-white">Subscription Cancellation:</strong> You may cancel your subscription at any time. Your service will continue through the end of your paid billing period.
             </p>
             <p className="text-neutral-300 mb-2">
-              <strong className="text-white">After Work Begins:</strong> Once design work has started, the setup fee is non-refundable due to time and resources committed.
+              <strong className="text-white">Refunds:</strong> No refunds for partially used months. There are no cancellation fees.
             </p>
             <p className="text-neutral-300">
               <strong className="text-white">Non-Payment:</strong> We may pause or terminate work for non-payment; hosting may be suspended after notice.

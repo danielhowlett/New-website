@@ -47,27 +47,27 @@ const Pricing: React.FC = () => {
             <div className="relative glass rounded-3xl p-8 md:p-10">
               <div className="grid md:grid-cols-2 gap-8 items-center">
                 <div>
-                  <div className="text-4xl md:text-5xl font-bold text-white mb-2">$500</div>
-                  <div className="text-xl text-neutral-300 mb-6">one-time setup</div>
-                  <div className="text-2xl font-semibold text-purple-400">$20/month</div>
-                  <div className="text-lg text-neutral-300">hosting & support</div>
+                  <div className="text-5xl md:text-6xl font-bold text-white mb-2">$20</div>
+                  <div className="text-xl text-neutral-300 mb-6">per month — everything included</div>
+                  <div className="text-2xl font-semibold text-purple-400">$0 upfront</div>
+                  <div className="text-lg text-neutral-300">no setup fees or hidden costs</div>
                 </div>
                 <div className="space-y-4">
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">Custom design & development</span>
+                    <span className="text-neutral-300">Custom design & development (up to 3 pages)</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">2 revisions per month included</span>
+                    <span className="text-neutral-300">Hosting, SSL & uptime monitoring</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">SEO setup & SSL included</span>
+                    <span className="text-neutral-300">1 content update per month</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">Direct support with your designer</span>
+                    <span className="text-neutral-300">Direct support & maintenance</span>
                   </div>
                 </div>
               </div>
@@ -106,17 +106,17 @@ const Pricing: React.FC = () => {
                       <tbody>
                         <tr className="border-b border-purple-400/10">
                           <td className="px-6 py-4 text-neutral-300">Upfront Cost</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$500 flat</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$0 upfront</td>
                           <td className="px-6 py-4 text-center text-neutral-400">$3,000–$8,000+</td>
                         </tr>
                         <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
-                          <td className="px-6 py-4 text-neutral-300">Monthly Hosting</td>
+                          <td className="px-6 py-4 text-neutral-300">Monthly Cost (All-Inclusive)</td>
                           <td className="px-6 py-4 text-center text-purple-400 font-semibold">$20/month</td>
                           <td className="px-6 py-4 text-center text-neutral-400">$100+/month</td>
                         </tr>
                         <tr className="border-b border-purple-400/10">
-                          <td className="px-6 py-4 text-neutral-300">Revisions</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">2 per month included</td>
+                          <td className="px-6 py-4 text-neutral-300">Content Updates</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">1 per month included</td>
                           <td className="px-6 py-4 text-center text-neutral-400">Billed hourly</td>
                         </tr>
                         <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
@@ -151,7 +151,7 @@ const Pricing: React.FC = () => {
             >
               <Button asChild size="lg" variant="primary">
                 <Link to="/contact">
-                  Get Started for $500
+                  Start for $20/month
                 </Link>
               </Button>
             </motion.div>
@@ -186,26 +186,15 @@ const Pricing: React.FC = () => {
                   <AccordionItem value="item-1" className="border-none">
                     <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                       <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                        What's included in $500?
+                        What does the $20/month cover?
                       </AccordionTrigger>
                       <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                        The $500 covers the full design and development of your website, including up to three pages, responsive design for all devices, basic SEO setup, and complete launch configuration. It's a one-time setup cost with no hidden fees.
+                        Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
                       </AccordionContent>
                     </div>
                   </AccordionItem>
 
                   <AccordionItem value="item-2" className="border-none">
-                    <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                      <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                        What's the $20/month cover?
-                      </AccordionTrigger>
-                      <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                        The $20 monthly plan includes hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content update per month. It keeps your site running fast, secure, and fully maintained.
-                      </AccordionContent>
-                    </div>
-                  </AccordionItem>
-
-                  <AccordionItem value="item-3" className="border-none">
                     <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                       <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
                         Can I add pages later?
@@ -216,13 +205,24 @@ const Pricing: React.FC = () => {
                     </div>
                   </AccordionItem>
 
+                  <AccordionItem value="item-3" className="border-none">
+                    <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
+                      <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
+                        How long does it take to build my site?
+                      </AccordionTrigger>
+                      <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                        Most sites are designed, built, and launched within 5–10 business days after you provide your content (text, images, branding). Rush projects may be available for an additional fee.
+                      </AccordionContent>
+                    </div>
+                  </AccordionItem>
+
                   <AccordionItem value="item-4" className="border-none">
                     <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                       <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                        Do you offer flexible payment plans?
+                        Can I cancel anytime?
                       </AccordionTrigger>
                       <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                        Definitely. If paying the full setup cost upfront isn't ideal, we can spread the $500 across 6 to 12 months with zero interest. After the setup is fully paid, your monthly rate automatically drops to $20/month for hosting and maintenance.
+                        Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used months, but there are no cancellation fees.
                       </AccordionContent>
                     </div>
                   </AccordionItem>
@@ -230,10 +230,10 @@ const Pricing: React.FC = () => {
                   <AccordionItem value="item-5" className="border-none">
                     <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                       <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                        How long does it take?
+                        Do you offer discounts for annual plans?
                       </AccordionTrigger>
                       <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                        Most websites are completed within 5–10 business days from the project start date. The exact timeline depends on how quickly we receive your content and any custom requests. We'll outline a detailed timeline during your initial consultation.
+                        Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
                       </AccordionContent>
                     </div>
                   </AccordionItem>
