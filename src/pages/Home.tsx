@@ -64,24 +64,113 @@ const Home: React.FC = () => {
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-                Design, build, hosting, and support — all included. Get a modern website delivered in 5–10 days with no setup fees or hidden costs.
+                No $3,000 upfront fees. No tech headaches. We build your custom website, host it, and handle everything so you can focus on running your business.
               </p>
             </div>
             
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-6 justify-center pt-4">
               <Button asChild size="lg" variant="primary">
-                <Link to="/contact">Start for $20/month</Link>
+                <Link to="/contact">Get Your $20/Month Website</Link>
               </Button>
               <Button asChild size="lg" variant="secondary">
                 <Link to="/pricing">See What's Included</Link>
               </Button>
             </div>
 
-            {/* Value Bullets */}
+            {/* Trust Line */}
+            <p className="text-sm md:text-base text-neutral-400 pt-2">
+              30 day money back guarantee • No setup fees • Cancel anytime
+            </p>
           </motion.div>
         </section>
 
+
+        {/* Organic Divider */}
+        <OrganicDivider variant="wave" className="text-neutral-900/20" />
+
+        {/* Empathy Bridge Section */}
+        <section className="py-24 px-4 relative">
+          <div className="container mx-auto max-w-5xl">
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="text-center mb-12"
+            >
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                You're Losing Money Every Day Without a Professional Website
+              </h2>
+              <p className="text-lg md:text-xl text-neutral-300 max-w-3xl mx-auto leading-relaxed mb-12">
+                Your competitors have websites. Your customers expect to find you online. But building a site yourself? It's overwhelming. And hiring an agency costs thousands.
+              </p>
+            </motion.div>
+
+            <div className="space-y-8 mb-12">
+              <motion.div
+                initial={{ opacity: 0, x: -40 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.6 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-6 md:p-8"
+              >
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                  Losing customers to competitors?
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  Most people Google before they buy. If they can't find you, they'll find someone else.
+                </p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, x: -40 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-6 md:p-8"
+              >
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                  DIY builders eating your time?
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  You started a business to serve customers, not spend hours wrestling with drag and drop editors and confusing hosting dashboards.
+                </p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, x: -40 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-6 md:p-8"
+              >
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                  Quoted $5,000+ by web designers?
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  Traditional agencies charge huge upfront fees, then hundreds more every month for hosting and updates.
+                </p>
+              </motion.div>
+            </div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="text-center"
+            >
+              <p className="text-2xl md:text-3xl font-bold text-white">
+                There's a better way. For just{" "}
+                <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
+                  $20/month
+                </span>
+                , we handle everything.
+              </p>
+            </motion.div>
+          </div>
+        </section>
 
         {/* Organic Divider */}
         <OrganicDivider variant="wave" className="text-neutral-900/20" />
@@ -97,15 +186,15 @@ const Home: React.FC = () => {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-                How it works
+                Get Your Professional Website in 4 Simple Steps
               </h2>
               <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                Three simple steps to your new website
+                You focus on your business. We handle your website.
               </p>
             </motion.div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Reach Out Card */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {/* Step 1 */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -123,14 +212,14 @@ const Home: React.FC = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <BuildIcon className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Reach Out</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">Tell Us About Your Business</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Tell us what kind of website you're looking for and what your goals are. We'll guide you through the simple next steps.
+                    Share what you do, who you serve, and how you want to look online. Just a quick conversation. No technical knowledge required.
                   </p>
                 </div>
               </motion.div>
 
-              {/* Send Your Stuff Card */}
+              {/* Step 2 */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -148,14 +237,14 @@ const Home: React.FC = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <HostIcon className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">Send Your Stuff</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">We Design Your Custom Site</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    Email your logo, photos, and any text you have — even screenshots or phone pictures are totally fine to start with.
+                    Our team builds a professional website tailored to your brand, your industry, and your goals. You don't lift a finger.
                   </p>
                 </div>
               </motion.div>
 
-              {/* We Build It Card */}
+              {/* Step 3 */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -173,9 +262,34 @@ const Home: React.FC = () => {
                   <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <MaintainIcon className="w-8 h-8 text-white" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white mb-4">We Build It</h3>
+                  <h3 className="text-2xl font-bold text-white mb-4">Review & Approve</h3>
                   <p className="text-neutral-300 leading-relaxed">
-                    We design, host, and launch your new website quickly and professionally while you focus on running your business.
+                    We show you the design. Love it? We launch. Want changes? We'll refine it until it's perfect at no extra cost.
+                  </p>
+                </div>
+              </motion.div>
+
+              {/* Step 4 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                viewport={{ once: true }}
+                whileHover={{ 
+                  scale: 1.02,
+                  y: -4,
+                  transition: { type: "spring", stiffness: 200 }
+                }}
+                className="group relative"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
+                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
+                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <BuildIcon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-4">We Launch & Manage Everything</h3>
+                  <p className="text-neutral-300 leading-relaxed">
+                    Your site goes live with fast hosting, SSL security, and ongoing support. We handle updates, backups, and tech issues. Forever.
                   </p>
                 </div>
               </motion.div>
