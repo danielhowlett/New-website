@@ -47,6 +47,36 @@ pixel-lift/
 
 ## Recent Changes
 
+### 2025-10-28: Complete Pricing Model Overhaul
+- **Pricing Changed to Subscription-Only Model**:
+  - NEW PRICING: $20/month all-inclusive subscription (no setup fees)
+  - OLD PRICING (removed): $500 setup + $20/month hosting
+  - Updated hero headline: "Professional websites. Just $20/month."
+  - Clear value proposition: "Design, build, hosting, and support — all included. Get a modern website delivered in 5–10 days with no setup fees or hidden costs."
+
+- **Homepage Updates**:
+  - Hero section emphasizes $20/month pricing with $0 upfront
+  - Pricing card updated: "$20 per month — everything included" with "$0 upfront, no setup fees or hidden costs"
+  - FAQ section completely rewritten to remove all $500 references
+  - New FAQs: "What does the $20/month cover?", "Can I cancel anytime?", "Do you offer discounts for annual plans?"
+  - All CTA buttons updated to "Start for $20/month"
+
+- **Pricing Page Updates**:
+  - Plan description changed to subscription model
+  - Comparison table: "Upfront Cost" shows "$0 upfront" (vs. $3,000-$8,000+ for agencies)
+  - "Monthly Cost (All-Inclusive)" replaces separate setup/hosting rows
+  - FAQ section mirrors homepage updates
+  - All CTAs updated to "Start for $20/month"
+
+- **Terms Page Updates**:
+  - Section 4 (Pricing & Payment): Removed one-time $500 fee, replaced with "$20 per month subscription"
+  - Section 6 (Cancellation & Refunds): Removed setup fee refund language, added subscription cancellation policy
+  - Clear language: "No refunds for partially used months. There are no cancellation fees."
+
+- **Accessibility Improvements**:
+  - Enhanced alt text for all images (testimonials, demo screenshots)
+  - Descriptive alt text includes context (e.g., "boutique owner testimonial photo", "real estate website demo built for $20/month")
+
 ### 2025-10-16: Terms & Privacy Pages
 - **Terms Page Added**:
   - Created `/terms` route with full Website Design Agreement
