@@ -496,6 +496,133 @@ const Home: React.FC = () => {
           </div>
         </section>
 
+        {/* Feature-to-Benefit Showcase */}
+        <section className="py-24 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            <motion.div
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              className="text-center mb-16"
+            >
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                Everything You Need to Win Online. All Included for $20/Month.
+              </h2>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {/* Feature 1 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-8"
+              >
+                <h3 className="text-2xl font-bold text-white mb-3">
+                  Custom Design & Build
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  <span className="text-purple-300 font-medium">What it means:</span> No cookie cutter templates. Your website looks professional and reflects your unique brand, making you stand out from competitors.
+                </p>
+              </motion.div>
+
+              {/* Feature 2 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-8"
+              >
+                <h3 className="text-2xl font-bold text-white mb-3">
+                  Fast, Reliable Hosting Included
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  <span className="text-purple-300 font-medium">What it means:</span> Your site loads in seconds and stays online 24/7. Slow sites lose customers. Yours keeps them engaged.
+                </p>
+              </motion.div>
+
+              {/* Feature 3 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-8"
+              >
+                <h3 className="text-2xl font-bold text-white mb-3">
+                  SSL Security Certificate
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  <span className="text-purple-300 font-medium">What it means:</span> That padlock icon in the browser bar? It tells customers their information is safe, building instant trust and credibility.
+                </p>
+              </motion.div>
+
+              {/* Feature 4 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-8"
+              >
+                <h3 className="text-2xl font-bold text-white mb-3">
+                  Mobile Responsive Design
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  <span className="text-purple-300 font-medium">What it means:</span> 60% of web traffic is mobile. Your site looks perfect on every device, so you never lose a potential customer.
+                </p>
+              </motion.div>
+
+              {/* Feature 5 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.5 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-8"
+              >
+                <h3 className="text-2xl font-bold text-white mb-3">
+                  Basic SEO Setup
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  <span className="text-purple-300 font-medium">What it means:</span> We optimize your site so local customers can find you on Google. You get traffic without paying for ads.
+                </p>
+              </motion.div>
+
+              {/* Feature 6 */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.6 }}
+                viewport={{ once: true }}
+                className="glass rounded-2xl p-8"
+              >
+                <h3 className="text-2xl font-bold text-white mb-3">
+                  Ongoing Support & Updates
+                </h3>
+                <p className="text-neutral-300 leading-relaxed">
+                  <span className="text-purple-300 font-medium">What it means:</span> Need a text change? New service to add? We handle it. No calling a developer or figuring it out yourself.
+                </p>
+              </motion.div>
+            </div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.7 }}
+              viewport={{ once: true }}
+              className="text-center mt-12"
+            >
+              <p className="text-xl md:text-2xl text-neutral-300">
+                Most web designers charge $3,000 to $10,000 upfront plus $50 to $200/month for hosting. <span className="text-white font-bold">You get it all for $20.</span>
+              </p>
+            </motion.div>
+          </div>
+        </section>
+
         {/* Testimonials Section */}
         <section className="py-20 px-4 relative">
           <div className="container mx-auto max-w-7xl">
@@ -508,16 +635,13 @@ const Home: React.FC = () => {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                What Our Clients Say
+                Small Businesses Are Winning With Their New Websites
               </h2>
-              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                Here's what people are saying about working with Pixel Lift.
-              </p>
             </motion.div>
 
             {/* Testimonials Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Testimonial 1 - Sarah Bennett */}
+              {/* Testimonial 1 - Mike Rodriguez */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -530,26 +654,26 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
-                      alt="Sarah Bennett, boutique owner testimonial photo"
+                      src="https://i.pravatar.cc/150?img=12"
+                      alt="Mike Rodriguez, plumbing business owner testimonial photo"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "Pixel Lift made the process simple and stress-free. My new site looks clean, modern, and loads instantly."
+                    "I put off getting a website for years because I thought it'd cost thousands. For $20/month, I got a site that looks more professional than my competitors who spent way more. I booked 3 new jobs in the first two weeks. It paid for itself 10x over."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Sarah Bennett</div>
-                    <div className="text-purple-400 text-sm">Boutique Owner</div>
+                    <div className="font-semibold text-white text-lg">Mike Rodriguez</div>
+                    <div className="text-purple-400 text-sm">Rodriguez Plumbing, Nashville, TN</div>
                   </div>
                 </div>
               </motion.div>
 
-              {/* Testimonial 2 - Marcus Lee */}
+              {/* Testimonial 2 - Sarah Chen */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -562,26 +686,26 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=12"
-                      alt="Marcus Lee, real estate agent testimonial photo"
+                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
+                      alt="Sarah Chen, art studio owner testimonial photo"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "I couldn't believe how fast they worked. The entire website was live and optimized within a few days."
+                    "As an artist, I needed a beautiful online gallery, but I had zero tech skills. They built exactly what I envisioned, and now I'm selling pieces to collectors who found me on Google. I couldn't have done this myself in a million years."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Marcus Lee</div>
-                    <div className="text-purple-400 text-sm">Real Estate Agent</div>
+                    <div className="font-semibold text-white text-lg">Sarah Chen</div>
+                    <div className="text-purple-400 text-sm">Chen Art Studio, Austin, TX</div>
                   </div>
                 </div>
               </motion.div>
 
-              {/* Testimonial 3 - Olivia Carter */}
+              {/* Testimonial 3 - David Thompson */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -595,20 +719,20 @@ const Home: React.FC = () => {
                   <div className="flex justify-center mb-6">
                     <img
                       src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
-                      alt="Olivia Carter, café manager testimonial photo"
+                      alt="David Thompson, business consultant testimonial photo"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "The team handled everything from design to hosting. I finally have a website I'm proud to share."
+                    "My old DIY website was embarrassing. Clients would Google me and I looked amateur. My new site positions me as the expert I am. I landed a $12,000 contract within a month. Best $20 I spend every month."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Olivia Carter</div>
-                    <div className="text-purple-400 text-sm">Café Manager</div>
+                    <div className="font-semibold text-white text-lg">David Thompson</div>
+                    <div className="text-purple-400 text-sm">Thompson Consulting, Chicago, IL</div>
                   </div>
                 </div>
               </motion.div>
