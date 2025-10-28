@@ -15,8 +15,9 @@ import {
 const Home: React.FC = () => {
   const [isConsentChecked, setIsConsentChecked] = useState(false);
   const [showConsentError, setShowConsentError] = useState(false);
+  const [formStatus, setFormStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
 
-  const handleFormSubmit = (e: React.FormEvent) => {
+  const handleFormSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     
     if (!isConsentChecked) {
@@ -25,8 +26,35 @@ const Home: React.FC = () => {
     }
     
     setShowConsentError(false);
-    console.log('Form submitted');
-    // Handle form submission logic here
+    setFormStatus('sending');
+
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const data = Object.fromEntries(formData.entries());
+
+    const scriptURL = "https://script.google.com/macros/s/AKfycbwS_ix7mescljlFxwO8tbPjOntL0JzYMfVaOtaPvg0XnoXr0CLNVd3n3-K0Ka4h_8J5zw/exec";
+
+    try {
+      await fetch(scriptURL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      });
+      
+      setFormStatus('success');
+      form.reset();
+      setIsConsentChecked(false);
+      
+      // Reset status after 5 seconds
+      setTimeout(() => setFormStatus('idle'), 5000);
+    } catch (err) {
+      console.error('Form submission error:', err);
+      setFormStatus('error');
+      
+      // Reset status after 5 seconds
+      setTimeout(() => setFormStatus('idle'), 5000);
+    }
   };
 
   return (
@@ -258,10 +286,23 @@ const Home: React.FC = () => {
                   {/* Submit Button */}
                   <button
                     type="submit"
-                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500/50 mt-6"
+                    disabled={formStatus === 'sending'}
+                    className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-indigo-500 text-white font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500/50 mt-6 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
-                    Send Message
+                    {formStatus === 'sending' ? 'Sending...' : 'Send Message'}
                   </button>
+
+                  {/* Status Message */}
+                  {formStatus === 'success' && (
+                    <p className="text-center text-green-400 text-sm font-medium">
+                      ✅ Message sent! We'll get back to you within 24 hours.
+                    </p>
+                  )}
+                  {formStatus === 'error' && (
+                    <p className="text-center text-red-400 text-sm font-medium">
+                      ❌ Error sending message. Please try again or email us directly.
+                    </p>
+                  )}
 
                   {/* Reassurance Text */}
                   <p className="text-center text-sm text-neutral-400 pt-2">

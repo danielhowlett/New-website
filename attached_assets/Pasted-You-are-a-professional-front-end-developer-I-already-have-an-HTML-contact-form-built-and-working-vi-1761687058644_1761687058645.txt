@@ -1,0 +1,65 @@
+You are a professional front-end developer.
+I already have an HTML contact form built and working visually — I just need it connected to my Google Apps Script Web App endpoint so submissions are saved to my Google Sheet and emailed through my Workspace account.
+
+TASK:
+Modify my existing form so that:
+
+It sends a POST request (in JSON format) to my endpoint:
+
+https://script.google.com/macros/s/AKfycbwS_ix7mescljlFxwO8tbPjOntL0JzYMfVaOtaPvg0XnoXr0CLNVd3n3-K0Ka4h_8J5zw/exec
+
+
+It prevents page reload on submit.
+
+It shows a small <p id="status"> element below the form that says:
+
+“Sending…” while waiting
+
+“✅ Message sent!” on success
+
+“❌ Error sending message.” if fetch fails
+
+It clears the form fields after a successful send.
+
+IMPLEMENTATION REQUIREMENTS:
+
+Use fetch() with method: "POST" and mode: "no-cors".
+
+Gather data with new FormData(form) and convert to JSON using Object.fromEntries().
+
+Insert the <script> block after the form (near the bottom of the HTML file).
+
+Don’t remove any existing form styling or layout.
+
+If there’s already JS attached, integrate cleanly without breaking existing logic.
+
+EXAMPLE CODE SNIPPET FOR REFERENCE:
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbwS_ix7mescljlFxwO8tbPjOntL0JzYMfVaOtaPvg0XnoXr0CLNVd3n3-K0Ka4h_8J5zw/exec";
+
+document.getElementById("contact-form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const form = e.target;
+  const data = Object.fromEntries(new FormData(form).entries());
+  const status = document.getElementById("status");
+  status.textContent = "Sending...";
+
+  try {
+    await fetch(scriptURL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    });
+    status.textContent = "✅ Message sent!";
+    form.reset();
+  } catch (err) {
+    console.error(err);
+    status.textContent = "❌ Error sending message.";
+  }
+});
+
+
+DELIVERABLE:
+Update my existing code so the form is connected and working with Google Sheets.
+Keep my current layout and style intact — only add the necessary logic.
