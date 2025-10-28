@@ -205,10 +205,10 @@ const Home: React.FC = () => {
                   y: -4,
                   transition: { type: "spring", stiffness: 200 }
                 }}
-                className="group relative"
+                className="group relative h-full"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-purple-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
+                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
                   <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <BuildIcon className="w-8 h-8 text-white" />
                   </div>
@@ -230,10 +230,10 @@ const Home: React.FC = () => {
                   y: -4,
                   transition: { type: "spring", stiffness: 200 }
                 }}
-                className="group relative"
+                className="group relative h-full"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-purple-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-purple-500/10 transition-all duration-300">
+                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-purple-500/10 transition-all duration-300">
                   <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <HostIcon className="w-8 h-8 text-white" />
                   </div>
@@ -255,10 +255,10 @@ const Home: React.FC = () => {
                   y: -4,
                   transition: { type: "spring", stiffness: 200 }
                 }}
-                className="group relative"
+                className="group relative h-full"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 to-indigo-500/10 rounded-3xl blur-xl group-hover:from-violet-500/20 group-hover:to-indigo-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-violet-500/10 transition-all duration-300">
+                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-violet-500/10 transition-all duration-300">
                   <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <MaintainIcon className="w-8 h-8 text-white" />
                   </div>
@@ -280,10 +280,10 @@ const Home: React.FC = () => {
                   y: -4,
                   transition: { type: "spring", stiffness: 200 }
                 }}
-                className="group relative"
+                className="group relative h-full"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
-                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
+                <div className="relative glass rounded-3xl p-8 h-full flex flex-col hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
                   <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                     <BuildIcon className="w-8 h-8 text-white" />
                   </div>
