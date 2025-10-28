@@ -888,10 +888,10 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-1" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          Is this really only $20/month? What's the catch?
+                          What does the $20/month cover?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          No catch. Just $20/month, period. No setup fees, no hidden costs, no surprise charges. We make money through volume, not by overcharging. You get everything listed above for $20/month. Guaranteed.
+                          Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -899,10 +899,10 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-2" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          What's included in the $20/month?
+                          Can I add pages later?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Everything you need. Custom design and build, premium hosting, SSL security, basic SEO setup, and unlimited support for updates and changes. No nickel and diming.
+                          Yes! You can add pages anytime. Each additional page is quoted individually based on the complexity and content requirements. We'll always give you a clear, upfront price before any extra work.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -910,10 +910,10 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-3" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          How long does it take to launch my website?
+                          How long does it take to build my site?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Most sites launch within 2 to 3 weeks. We'll give you a specific timeline after our initial conversation.
+                          Most sites are designed, built, and launched within 5–10 business days after you provide your content (text, images, branding). Rush projects may be available for an additional fee.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -936,61 +936,6 @@ const Home: React.FC = () => {
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
                           Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-6" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          How is this so much cheaper than other web designers?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Traditional agencies have huge overhead, work with one client at a time, and charge premium rates. We've streamlined our process, use efficient systems, and serve multiple clients. We pass the savings to you. You get the same quality for a fraction of the cost.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-7" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          Can I make changes after the site is built?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Absolutely. Need to update text, add a service, or change a photo? Just email us and we'll handle it. It's included in your $20/month. No hourly fees.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-8" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          What if I don't like the design?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          We'll revise it until you love it. And if you're still not satisfied within 30 days, we'll give you a full refund. Zero risk.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-9" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          Do I own my website and domain?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes, you own everything. We just manage and host it for you. If you ever want to leave (we hope you won't!), we'll transfer everything to you.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-10" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                          Can you handle e-commerce or booking systems?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Basic booking forms and product showcases are included. Advanced e-commerce may require a higher tier plan. Let's discuss your needs.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
