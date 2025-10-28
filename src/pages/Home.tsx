@@ -64,21 +64,21 @@ const Home: React.FC = () => {
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-                No $3,000 upfront fees. No tech headaches. We build your custom website, host it, and handle everything so you can focus on running your business.
+                Design, build, hosting, and support — all included. Get a modern website delivered in 5–10 days with no setup fees or hidden costs.
               </p>
             </div>
             
-            {/* CTA Button */}
-            <div className="flex justify-center pt-4">
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-6 justify-center pt-4">
               <Button asChild size="lg" variant="primary">
-                <Link to="/contact">Get Your $20/Month Website</Link>
+                <Link to="/contact">Start for $20/month</Link>
+              </Button>
+              <Button asChild size="lg" variant="secondary">
+                <Link to="/pricing">See What's Included</Link>
               </Button>
             </div>
 
-            {/* Trust Line */}
-            <p className="text-sm md:text-base text-neutral-400 pt-2">
-              30 day money back guarantee • No setup fees • Cancel anytime
-            </p>
+            {/* Value Bullets */}
           </motion.div>
         </section>
 
@@ -86,66 +86,100 @@ const Home: React.FC = () => {
         {/* Organic Divider */}
         <OrganicDivider variant="wave" className="text-neutral-900/20" />
 
-        {/* Problem Statement */}
-        <section className="py-20 px-4 relative">
-          <div className="container mx-auto max-w-4xl">
+        {/* Feature Cards Section */}
+        <section className="py-24 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
+              transition={{ duration: 0.8 }}
               viewport={{ once: true }}
-              className="text-center"
+              className="text-center mb-16"
             >
-              <p className="text-2xl md:text-4xl font-bold text-white leading-relaxed">
-                Skip the $5K quotes, complicated builders, and month-long waits.
+              <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+                How it works
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                Three simple steps to your new website
               </p>
             </motion.div>
-          </div>
-        </section>
 
-        {/* Organic Divider */}
-        <OrganicDivider variant="wave" className="text-neutral-900/20" />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Reach Out Card */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.1 }}
+                viewport={{ once: true }}
+                whileHover={{ 
+                  scale: 1.02,
+                  y: -4,
+                  transition: { type: "spring", stiffness: 200 }
+                }}
+                className="group relative"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-xl group-hover:from-indigo-500/20 group-hover:to-purple-500/20 transition-all duration-500" />
+                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300">
+                  <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <BuildIcon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-4">Reach Out</h3>
+                  <p className="text-neutral-300 leading-relaxed">
+                    Tell us what kind of website you're looking for and what your goals are. We'll guide you through the simple next steps.
+                  </p>
+                </div>
+              </motion.div>
 
-        {/* How It Works - Simplified */}
-        <section className="py-20 px-4 relative">
-          <div className="container mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
-              className="text-center mb-12"
-            >
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">How It Works</h2>
-              
-              <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8 max-w-4xl mx-auto">
-                <div className="text-center">
-                  <div className="text-5xl font-bold text-purple-400 mb-2">1</div>
-                  <p className="text-white font-medium">Share what you do</p>
+              {/* Send Your Stuff Card */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+                viewport={{ once: true }}
+                whileHover={{ 
+                  scale: 1.02,
+                  y: -4,
+                  transition: { type: "spring", stiffness: 200 }
+                }}
+                className="group relative"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-violet-500/10 rounded-3xl blur-xl group-hover:from-purple-500/20 group-hover:to-violet-500/20 transition-all duration-500" />
+                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-purple-500/10 transition-all duration-300">
+                  <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <HostIcon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-4">Send Your Stuff</h3>
+                  <p className="text-neutral-300 leading-relaxed">
+                    Email your logo, photos, and any text you have — even screenshots or phone pictures are totally fine to start with.
+                  </p>
                 </div>
-                
-                <div className="hidden md:block text-purple-400 text-2xl">→</div>
-                
-                <div className="text-center">
-                  <div className="text-5xl font-bold text-purple-400 mb-2">2</div>
-                  <p className="text-white font-medium">We build it</p>
+              </motion.div>
+
+              {/* We Build It Card */}
+              <motion.div
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.3 }}
+                viewport={{ once: true }}
+                whileHover={{ 
+                  scale: 1.02,
+                  y: -4,
+                  transition: { type: "spring", stiffness: 200 }
+                }}
+                className="group relative"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-violet-500/10 to-indigo-500/10 rounded-3xl blur-xl group-hover:from-violet-500/20 group-hover:to-indigo-500/20 transition-all duration-500" />
+                <div className="relative glass rounded-3xl p-8 hover:shadow-2xl hover:shadow-violet-500/10 transition-all duration-300">
+                  <div className="w-16 h-16 bg-gradient-to-br from-violet-500 to-indigo-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                    <MaintainIcon className="w-8 h-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-white mb-4">We Build It</h3>
+                  <p className="text-neutral-300 leading-relaxed">
+                    We design, host, and launch your new website quickly and professionally while you focus on running your business.
+                  </p>
                 </div>
-                
-                <div className="hidden md:block text-purple-400 text-2xl">→</div>
-                
-                <div className="text-center">
-                  <div className="text-5xl font-bold text-purple-400 mb-2">3</div>
-                  <p className="text-white font-medium">Review design</p>
-                </div>
-                
-                <div className="hidden md:block text-purple-400 text-2xl">→</div>
-                
-                <div className="text-center">
-                  <div className="text-5xl font-bold text-purple-400 mb-2">4</div>
-                  <p className="text-white font-medium">Go live</p>
-                </div>
-              </div>
-            </motion.div>
+              </motion.div>
+            </div>
           </div>
         </section>
 
@@ -348,65 +382,6 @@ const Home: React.FC = () => {
           </div>
         </section>
 
-        {/* Features - Simplified */}
-        <section className="py-20 px-4 relative">
-          <div className="container mx-auto max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              viewport={{ once: true }}
-              className="text-center mb-12"
-            >
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-12">What's Included</h2>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-3xl mx-auto">
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">📱</span>
-                  </div>
-                  <h3 className="text-white font-semibold">Mobile-Responsive</h3>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">🔍</span>
-                  </div>
-                  <h3 className="text-white font-semibold">SEO-Optimized</h3>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">⚡</span>
-                  </div>
-                  <h3 className="text-white font-semibold">Fast Loading</h3>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">🔒</span>
-                  </div>
-                  <h3 className="text-white font-semibold">Secure Hosting</h3>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">✏️</span>
-                  </div>
-                  <h3 className="text-white font-semibold">Easy Updates</h3>
-                </div>
-                
-                <div className="text-center">
-                  <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mx-auto mb-3">
-                    <span className="text-2xl">📊</span>
-                  </div>
-                  <h3 className="text-white font-semibold">Analytics</h3>
-                </div>
-              </div>
-            </motion.div>
-          </div>
-        </section>
-
         {/* Testimonials Section */}
         <section className="py-20 px-4 relative">
           <div className="container mx-auto max-w-7xl">
@@ -419,13 +394,16 @@ const Home: React.FC = () => {
               className="text-center mb-16"
             >
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                Small Businesses Are Winning With Their New Websites
+                What Our Clients Say
               </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                Here's what people are saying about working with Pixel Lift.
+              </p>
             </motion.div>
 
             {/* Testimonials Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Testimonial 1 - Mike Rodriguez */}
+              {/* Testimonial 1 - Sarah Bennett */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -438,26 +416,26 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="https://i.pravatar.cc/150?img=12"
-                      alt="Mike Rodriguez, plumbing business owner testimonial photo"
+                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
+                      alt="Sarah Bennett"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "I put off getting a website for years because I thought it'd cost thousands. For $20/month, I got a site that looks more professional than my competitors who spent way more. I booked 3 new jobs in the first two weeks. It paid for itself 10x over."
+                    "Pixel Lift made the process simple and stress-free. My new site looks clean, modern, and loads instantly."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Mike Rodriguez</div>
-                    <div className="text-purple-400 text-sm">Rodriguez Plumbing, Nashville, TN</div>
+                    <div className="font-semibold text-white text-lg">Sarah Bennett</div>
+                    <div className="text-purple-400 text-sm">Boutique Owner</div>
                   </div>
                 </div>
               </motion.div>
 
-              {/* Testimonial 2 - Sarah Chen */}
+              {/* Testimonial 2 - Marcus Lee */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -470,26 +448,26 @@ const Home: React.FC = () => {
                   {/* Profile Image */}
                   <div className="flex justify-center mb-6">
                     <img
-                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
-                      alt="Sarah Chen, art studio owner testimonial photo"
+                      src="https://i.pravatar.cc/150?img=12"
+                      alt="Marcus Lee"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "As an artist, I needed a beautiful online gallery, but I had zero tech skills. They built exactly what I envisioned, and now I'm selling pieces to collectors who found me on Google. I couldn't have done this myself in a million years."
+                    "I couldn't believe how fast they worked. The entire website was live and optimized within a few days."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Sarah Chen</div>
-                    <div className="text-purple-400 text-sm">Chen Art Studio, Austin, TX</div>
+                    <div className="font-semibold text-white text-lg">Marcus Lee</div>
+                    <div className="text-purple-400 text-sm">Real Estate Agent</div>
                   </div>
                 </div>
               </motion.div>
 
-              {/* Testimonial 3 - David Thompson */}
+              {/* Testimonial 3 - Olivia Carter */}
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -503,20 +481,20 @@ const Home: React.FC = () => {
                   <div className="flex justify-center mb-6">
                     <img
                       src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
-                      alt="David Thompson, business consultant testimonial photo"
+                      alt="Olivia Carter"
                       className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
                     />
                   </div>
                   
                   {/* Review Text */}
                   <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "My old DIY website was embarrassing. Clients would Google me and I looked amateur. My new site positions me as the expert I am. I landed a $12,000 contract within a month. Best $20 I spend every month."
+                    "The team handled everything from design to hosting. I finally have a website I'm proud to share."
                   </blockquote>
                   
                   {/* Author Info */}
                   <div className="text-center">
-                    <div className="font-semibold text-white text-lg">David Thompson</div>
-                    <div className="text-purple-400 text-sm">Thompson Consulting, Chicago, IL</div>
+                    <div className="font-semibold text-white text-lg">Olivia Carter</div>
+                    <div className="text-purple-400 text-sm">Café Manager</div>
                   </div>
                 </div>
               </motion.div>
@@ -558,7 +536,7 @@ const Home: React.FC = () => {
                   <div className="mb-8">
                     <img
                       src="/demo-screenshot.png"
-                      alt="ISO Luxury Real Estate website demo - modern property showcase with clean design, property highlights, and lead generation contact form built for $20/month by Pixel Lift"
+                      alt="Luxury Real Estate Website"
                       className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
                     />
                   </div>
@@ -741,39 +719,6 @@ const Home: React.FC = () => {
                   Start for $20/month
                 </Link>
               </Button>
-            </motion.div>
-          </div>
-        </section>
-
-        {/* Final CTA Section */}
-        <section className="py-24 px-4 relative bg-gradient-to-b from-[#1a133d] via-[#100b22] to-[#0a0715]">
-          <div className="container mx-auto max-w-4xl text-center">
-            <motion.div
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-            >
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                Stop Losing Customers. Get Your Website Today.
-              </h2>
-              <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto mb-12 leading-relaxed">
-                Every day without a professional website is money left on the table. For less than a tank of gas per month, you can have a website that attracts customers, builds credibility, and works for you 24/7.
-              </p>
-              
-              {/* CTA Button with Glow */}
-              <div className="relative inline-block">
-                <div className="absolute inset-0 bg-gradient-radial from-purple-500/40 to-transparent blur-2xl" />
-                <Button asChild size="lg" variant="primary" className="relative">
-                  <Link to="/contact">
-                    Get Started for $20/Month
-                  </Link>
-                </Button>
-              </div>
-
-              <p className="text-neutral-400 mt-8 text-lg">
-                Join hundreds of small businesses who stopped overpaying for websites. No risk. No regrets.
-              </p>
             </motion.div>
           </div>
         </section>
