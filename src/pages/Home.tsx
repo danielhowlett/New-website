@@ -141,31 +141,64 @@ const Home: React.FC = () => {
               </p>
             </div>
 
-            {/* Featured Project */}
-            <div className="max-w-4xl mx-auto">
+            {/* Featured Projects Grid */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+              {/* Project 1 - HC Construction */}
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-                <div className="relative glass rounded-3xl p-8 md:p-10">
+                <div className="relative glass rounded-3xl p-8">
                   {/* Project Image */}
-                  <div className="mb-8">
+                  <div className="mb-6">
                     <img
                       src="/hc-construction-demo.png"
                       alt="HC Construction website - premium home remodeling and roofing built for $20/month"
-                      className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
+                      className="w-full h-64 object-cover rounded-2xl border border-purple-400/20"
                     />
                   </div>
                   
                   {/* Project Details */}
                   <div className="text-center">
-                    <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
                       HC Construction — Premium Home Remodeling & Roofing
                     </h3>
-                    <p className="text-neutral-300 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+                    <p className="text-neutral-300 leading-relaxed mb-6">
                       A trusted Tennessee contractor specializing in roofing, siding, framing, and full-scale renovations. The site highlights craftsmanship, local expertise, and easy quote requests to convert visitors into clients.
                     </p>
                     
                     {/* CTA Button */}
-                    <Button asChild size="lg" variant="primary">
+                    <Button asChild size="md" variant="primary">
+                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
+                        View Live Demo
+                      </a>
+                    </Button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Project 2 - Cut Off DJ */}
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
+                <div className="relative glass rounded-3xl p-8">
+                  {/* Project Image */}
+                  <div className="mb-6">
+                    <img
+                      src="/cutoff-dj-demo.png"
+                      alt="Cut Off Nashville DJ portfolio website built for $20/month"
+                      className="w-full h-64 object-cover rounded-2xl border border-purple-400/20"
+                    />
+                  </div>
+                  
+                  {/* Project Details */}
+                  <div className="text-center">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                      Cut Off — Nashville DJ Portfolio Site
+                    </h3>
+                    <p className="text-neutral-300 leading-relaxed mb-6">
+                      A bold, minimalistic showcase for an emerging Nashville DJ.
+                    </p>
+                    
+                    {/* CTA Button */}
+                    <Button asChild size="md" variant="primary">
                       <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
                         View Live Demo
                       </a>
