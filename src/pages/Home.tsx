@@ -142,7 +142,7 @@ const Home: React.FC = () => {
             </div>
 
             {/* Featured Projects Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* Project 1 - HC Construction */}
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
@@ -200,6 +200,38 @@ const Home: React.FC = () => {
                     {/* CTA Button */}
                     <Button asChild size="md" variant="primary">
                       <a href="https://cutoffmusic.com/" target="_blank" rel="noopener noreferrer">
+                        View Live Demo
+                      </a>
+                    </Button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Project 3 - Stay Ready */}
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
+                <div className="relative glass rounded-3xl p-8">
+                  {/* Project Image */}
+                  <div className="mb-6">
+                    <img
+                      src="/stay-ready-demo.png"
+                      alt="Stay Ready short-term rental management website built for $20/month"
+                      className="w-full h-64 object-cover rounded-2xl border border-purple-400/20"
+                    />
+                  </div>
+                  
+                  {/* Project Details */}
+                  <div className="text-center">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                      Stay Ready — Short-Term Rental Management Site
+                    </h3>
+                    <p className="text-neutral-300 leading-relaxed mb-6">
+                      A specialized property management brand for multi-unit short-term rentals. The site highlights seamless turnovers, professional cleaning, and rapid maintenance coordination to keep every apartment guest-ready. Built to showcase reliability, scale, and 5-star quality standards that attract property owners and investors.
+                    </p>
+                    
+                    {/* CTA Button */}
+                    <Button asChild size="md" variant="primary">
+                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
                         View Live Demo
                       </a>
                     </Button>
