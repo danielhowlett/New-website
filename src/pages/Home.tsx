@@ -194,12 +194,12 @@ const Home: React.FC = () => {
                       Cut Off — Nashville DJ Portfolio Site
                     </h3>
                     <p className="text-neutral-300 leading-relaxed mb-6">
-                      A bold, minimalistic showcase for an emerging Nashville DJ.
+                      An emerging Nashville DJ known for high-energy performances that blend house, hip-hop, and electronic beats. The site features live sets, upcoming releases, and social links to engage fans and grow his audience.
                     </p>
                     
                     {/* CTA Button */}
                     <Button asChild size="md" variant="primary">
-                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
+                      <a href="https://cutoffmusic.com/" target="_blank" rel="noopener noreferrer">
                         View Live Demo
                       </a>
                     </Button>
