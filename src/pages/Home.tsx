@@ -172,6 +172,281 @@ const Home: React.FC = () => {
           </div>
         </section>
 
+        {/* Portfolio / Demo Section */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            {/* Section Header */}
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                Recent Work
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                See one of our latest projects — designed, built, and launched by Pixel Lift.
+              </p>
+            </div>
+
+            {/* Featured Project */}
+            <div className="max-w-4xl mx-auto">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
+                <div className="relative glass rounded-3xl p-8 md:p-10">
+                  {/* Project Image */}
+                  <div className="mb-8">
+                    <img
+                      src="/hc-construction-demo.png"
+                      alt="HC Construction website - premium home remodeling and roofing built for $20/month"
+                      className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
+                    />
+                  </div>
+                  
+                  {/* Project Details */}
+                  <div className="text-center">
+                    <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
+                      HC Construction — Premium Home Remodeling & Roofing
+                    </h3>
+                    <p className="text-neutral-300 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
+                      A trusted Tennessee contractor specializing in roofing, siding, framing, and full-scale renovations. The site highlights craftsmanship, local expertise, and easy quote requests to convert visitors into clients.
+                    </p>
+                    
+                    {/* CTA Button */}
+                    <Button asChild size="lg" variant="primary">
+                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
+                        View Live Demo
+                      </a>
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Testimonials Section */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            {/* Section Header */}
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                What Our Clients Say
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                Here's what people are saying about working with Pixel Lift.
+              </p>
+            </div>
+
+            {/* Testimonials Grid */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              {/* Testimonial 1 - Sarah Bennett */}
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8">
+                  {/* Profile Image */}
+                  <div className="flex justify-center mb-6">
+                    <img
+                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
+                      alt="Sarah Bennett, boutique owner testimonial"
+                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
+                    />
+                  </div>
+                  
+                  {/* Review Text */}
+                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
+                    "Pixel Lift made the process simple and stress-free. My new site looks clean, modern, and loads instantly."
+                  </blockquote>
+                  
+                  {/* Author Info */}
+                  <div className="text-center">
+                    <div className="font-semibold text-white text-lg">Sarah Bennett</div>
+                    <div className="text-purple-400 text-sm">Boutique Owner</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Testimonial 2 - Marcus Lee */}
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8">
+                  {/* Profile Image */}
+                  <div className="flex justify-center mb-6">
+                    <img
+                      src="https://i.pravatar.cc/150?img=12"
+                      alt="Marcus Lee, real estate agent testimonial"
+                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
+                    />
+                  </div>
+                  
+                  {/* Review Text */}
+                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
+                    "I couldn't believe how fast they worked. The entire website was live and optimized within a few days."
+                  </blockquote>
+                  
+                  {/* Author Info */}
+                  <div className="text-center">
+                    <div className="font-semibold text-white text-lg">Marcus Lee</div>
+                    <div className="text-purple-400 text-sm">Real Estate Agent</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Testimonial 3 - Olivia Carter */}
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
+                <div className="relative glass rounded-2xl p-8">
+                  {/* Profile Image */}
+                  <div className="flex justify-center mb-6">
+                    <img
+                      src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
+                      alt="Olivia Carter, café manager testimonial"
+                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
+                    />
+                  </div>
+                  
+                  {/* Review Text */}
+                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
+                    "The team handled everything from design to hosting. I finally have a website I'm proud to share."
+                  </blockquote>
+                  
+                  {/* Author Info */}
+                  <div className="text-center">
+                    <div className="font-semibold text-white text-lg">Olivia Carter</div>
+                    <div className="text-purple-400 text-sm">Café Manager</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Pricing Preview Section */}
+        <section className="py-20 px-4 relative">
+          <div className="container mx-auto max-w-7xl">
+            {/* Section Header */}
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+                Simple, Transparent Pricing
+              </h2>
+              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
+                No hidden fees. Every site includes hosting, SSL, and ongoing support.
+              </p>
+            </div>
+
+            {/* Pricing Summary */}
+            <div className="max-w-4xl mx-auto mb-16">
+              <div className="relative">
+                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
+                <div className="relative glass rounded-3xl p-8 md:p-10">
+                  <div className="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                      <div className="text-5xl md:text-6xl font-bold text-white mb-2">$20</div>
+                      <div className="text-xl text-neutral-300 mb-6">per month — everything included</div>
+                      <div className="text-2xl font-semibold text-purple-400">$0 upfront</div>
+                      <div className="text-lg text-neutral-300">no setup fees or hidden costs</div>
+                    </div>
+                    <div className="space-y-4">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">Custom design & development</span>
+                      </div>
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">Hosting, SSL & uptime monitoring</span>
+                      </div>
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">1 content update per month</span>
+                      </div>
+                      <div className="flex items-center space-x-3">
+                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
+                        <span className="text-neutral-300">Direct support & maintenance</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* FAQ Section */}
+            <div className="max-w-3xl mx-auto mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-12">
+                Frequently Asked Questions
+              </h2>
+              
+              <div className="relative">
+                {/* Large Gradient Radial Background */}
+                <div className="absolute inset-0 -inset-x-20 -inset-y-10 bg-gradient-radial from-purple-500/20 via-transparent to-transparent blur-3xl opacity-40 pointer-events-none" />
+                
+                <div className="relative">
+                  <Accordion type="single" collapsible className="space-y-4">
+                    <AccordionItem value="item-1" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
+                          What does the $20/month cover?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-2" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
+                          Can I add pages later?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Yes! You can add pages anytime. Each additional page is quoted individually based on the complexity and content requirements. We'll always give you a clear, upfront price before any extra work.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-3" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
+                          How long does it take to build my site?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Most sites are designed, built, and launched within 5–10 business days after you provide your content (text, images, branding). Rush projects may be available for an additional fee.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-4" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
+                          Can I cancel anytime?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used months, but there are no cancellation fees.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+
+                    <AccordionItem value="item-5" className="border-none">
+                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
+                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
+                          Do you offer discounts for annual plans?
+                        </AccordionTrigger>
+                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
+                          Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
+                        </AccordionContent>
+                      </div>
+                    </AccordionItem>
+                  </Accordion>
+                </div>
+              </div>
+            </div>
+
+            {/* CTA Button */}
+            <div className="text-center">
+              <Button asChild size="lg" variant="primary">
+                <Link to="/contact">
+                  Start for $20/month
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </section>
+
         {/* Get Started Section */}
         <section className="py-24 px-4 relative">
           <div className="container mx-auto max-w-7xl">
@@ -313,281 +588,6 @@ const Home: React.FC = () => {
                   </p>
                 </form>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Testimonials Section */}
-        <section className="py-20 px-4 relative">
-          <div className="container mx-auto max-w-7xl">
-            {/* Section Header */}
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                What Our Clients Say
-              </h2>
-              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                Here's what people are saying about working with Pixel Lift.
-              </p>
-            </div>
-
-            {/* Testimonials Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {/* Testimonial 1 - Sarah Bennett */}
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
-                <div className="relative glass rounded-2xl p-8">
-                  {/* Profile Image */}
-                  <div className="flex justify-center mb-6">
-                    <img
-                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
-                      alt="Sarah Bennett, boutique owner testimonial"
-                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
-                    />
-                  </div>
-                  
-                  {/* Review Text */}
-                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "Pixel Lift made the process simple and stress-free. My new site looks clean, modern, and loads instantly."
-                  </blockquote>
-                  
-                  {/* Author Info */}
-                  <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Sarah Bennett</div>
-                    <div className="text-purple-400 text-sm">Boutique Owner</div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Testimonial 2 - Marcus Lee */}
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
-                <div className="relative glass rounded-2xl p-8">
-                  {/* Profile Image */}
-                  <div className="flex justify-center mb-6">
-                    <img
-                      src="https://i.pravatar.cc/150?img=12"
-                      alt="Marcus Lee, real estate agent testimonial"
-                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
-                    />
-                  </div>
-                  
-                  {/* Review Text */}
-                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "I couldn't believe how fast they worked. The entire website was live and optimized within a few days."
-                  </blockquote>
-                  
-                  {/* Author Info */}
-                  <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Marcus Lee</div>
-                    <div className="text-purple-400 text-sm">Real Estate Agent</div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Testimonial 3 - Olivia Carter */}
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
-                <div className="relative glass rounded-2xl p-8">
-                  {/* Profile Image */}
-                  <div className="flex justify-center mb-6">
-                    <img
-                      src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
-                      alt="Olivia Carter, café manager testimonial"
-                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
-                    />
-                  </div>
-                  
-                  {/* Review Text */}
-                  <blockquote className="text-neutral-300 text-center mb-6 leading-relaxed">
-                    "The team handled everything from design to hosting. I finally have a website I'm proud to share."
-                  </blockquote>
-                  
-                  {/* Author Info */}
-                  <div className="text-center">
-                    <div className="font-semibold text-white text-lg">Olivia Carter</div>
-                    <div className="text-purple-400 text-sm">Café Manager</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Portfolio / Demo Section */}
-        <section className="py-20 px-4 relative">
-          <div className="container mx-auto max-w-7xl">
-            {/* Section Header */}
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                Recent Work
-              </h2>
-              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                See one of our latest projects — designed, built, and launched by Pixel Lift.
-              </p>
-            </div>
-
-            {/* Featured Project */}
-            <div className="max-w-4xl mx-auto">
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-                <div className="relative glass rounded-3xl p-8 md:p-10">
-                  {/* Project Image */}
-                  <div className="mb-8">
-                    <img
-                      src="/demo-screenshot.png"
-                      alt="ISO Luxury Real Estate website - modern property showcase built for $20/month"
-                      className="w-full h-64 md:h-80 object-cover rounded-2xl border border-purple-400/20"
-                    />
-                  </div>
-                  
-                  {/* Project Details */}
-                  <div className="text-center">
-                    <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-                      ISO Luxury Real Estate — Modern Property Showcase
-                    </h3>
-                    <p className="text-neutral-300 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-                      A clean, professional real estate site designed for lead generation, featuring property highlights, agent profiles, and a contact form.
-                    </p>
-                    
-                    {/* CTA Button */}
-                    <Button asChild size="lg" variant="primary">
-                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
-                        View Live Demo
-                      </a>
-                    </Button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Pricing Preview Section */}
-        <section className="py-20 px-4 relative">
-          <div className="container mx-auto max-w-7xl">
-            {/* Section Header */}
-            <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-                Simple, Transparent Pricing
-              </h2>
-              <p className="text-xl text-neutral-300 max-w-3xl mx-auto">
-                No hidden fees. Every site includes hosting, SSL, and ongoing support.
-              </p>
-            </div>
-
-            {/* Pricing Summary */}
-            <div className="max-w-4xl mx-auto mb-16">
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-                <div className="relative glass rounded-3xl p-8 md:p-10">
-                  <div className="grid md:grid-cols-2 gap-8 items-center">
-                    <div>
-                      <div className="text-5xl md:text-6xl font-bold text-white mb-2">$20</div>
-                      <div className="text-xl text-neutral-300 mb-6">per month — everything included</div>
-                      <div className="text-2xl font-semibold text-purple-400">$0 upfront</div>
-                      <div className="text-lg text-neutral-300">no setup fees or hidden costs</div>
-                    </div>
-                    <div className="space-y-4">
-                      <div className="flex items-center space-x-3">
-                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                        <span className="text-neutral-300">Custom design & development</span>
-                      </div>
-                      <div className="flex items-center space-x-3">
-                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                        <span className="text-neutral-300">Hosting, SSL & uptime monitoring</span>
-                      </div>
-                      <div className="flex items-center space-x-3">
-                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                        <span className="text-neutral-300">1 content update per month</span>
-                      </div>
-                      <div className="flex items-center space-x-3">
-                        <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                        <span className="text-neutral-300">Direct support & maintenance</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* FAQ Section */}
-            <div className="max-w-3xl mx-auto mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-12">
-                Frequently Asked Questions
-              </h2>
-              
-              <div className="relative">
-                {/* Large Gradient Radial Background */}
-                <div className="absolute inset-0 -inset-x-20 -inset-y-10 bg-gradient-radial from-purple-500/20 via-transparent to-transparent blur-3xl opacity-40 pointer-events-none" />
-                
-                <div className="relative">
-                  <Accordion type="single" collapsible className="space-y-4">
-                    <AccordionItem value="item-1" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                          What does the $20/month cover?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-2" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                          Can I add pages later?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes! You can add pages anytime. Each additional page is quoted individually based on the complexity and content requirements. We'll always give you a clear, upfront price before any extra work.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-3" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                          How long does it take to build my site?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Most sites are designed, built, and launched within 5–10 business days after you provide your content (text, images, branding). Rush projects may be available for an additional fee.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-4" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                          Can I cancel anytime?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used months, but there are no cancellation fees.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-
-                    <AccordionItem value="item-5" className="border-none">
-                      <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
-                        <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                          Do you offer discounts for annual plans?
-                        </AccordionTrigger>
-                        <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
-                        </AccordionContent>
-                      </div>
-                    </AccordionItem>
-                  </Accordion>
-                </div>
-              </div>
-            </div>
-
-            {/* CTA Button */}
-            <div className="text-center">
-              <Button asChild size="lg" variant="primary">
-                <Link to="/contact">
-                  Start for $20/month
-                </Link>
-              </Button>
             </div>
           </div>
         </section>
