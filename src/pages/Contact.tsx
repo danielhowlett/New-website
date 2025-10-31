@@ -143,7 +143,7 @@ const Contact: React.FC = () => {
               whileTap={{ scale: 0.95 }}
               transition={{ type: "spring", stiffness: 200 }}
               onClick={() => setIsSuccess(false)}
-              className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
+              className="px-6 py-3 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md transition focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
             >
               Send Another Message
             </motion.button>

@@ -37,31 +37,25 @@ const Header: React.FC = () => {
       </motion.div>
 
       {/* Desktop Navigation */}
-      <nav className="hidden md:flex items-center gap-x-6">
+      <nav className="hidden md:flex items-center gap-x-4">
         <NavLink
           to="/"
-          className="text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
+          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
         >
           Home
         </NavLink>
         <NavLink
           to="/pricing"
-          className="text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
+          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
         >
           Pricing
         </NavLink>
         <NavLink
           to="/contact"
-          className="text-white hover:text-purple-400 transition-colors focus:outline-none rounded-md px-2 py-1"
+          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
         >
           Contact
         </NavLink>
-        <Link
-          to="/contact"
-          className="ml-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
-        >
-          Get a Quote
-        </Link>
       </nav>
 
       {/* Mobile Menu Button */}
@@ -86,32 +80,25 @@ const Header: React.FC = () => {
           <nav className="flex flex-col items-center space-y-4">
             <NavLink
               to="/"
-              className="text-neutral-300 hover:text-white transition-colors focus:outline-none rounded-md px-3 py-2"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Home
             </NavLink>
             <NavLink
               to="/pricing"
-              className="text-neutral-300 hover:text-white transition-colors focus:outline-none rounded-md px-3 py-2"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Pricing
             </NavLink>
             <NavLink
               to="/contact"
-              className="text-neutral-300 hover:text-white transition-colors focus:outline-none rounded-md px-3 py-2"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Contact
             </NavLink>
-            <Link
-              to="/contact"
-              className="mt-4 px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
-              onClick={handleMobileMenuClose}
-            >
-              Get a Quote
-            </Link>
           </nav>
         </motion.div>
       )}
