@@ -148,22 +148,19 @@ const Home: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <div className="relative glass rounded-3xl p-8">
                   {/* Project Image */}
-                  <div className="mb-6">
+                  <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
                     <img
                       src="/hc-construction-demo.png"
                       alt="HC Construction website - premium home remodeling and roofing built for $20/month"
-                      className="w-full h-64 object-cover rounded-2xl border border-purple-400/20"
+                      className="w-full h-64 object-contain border border-purple-400/20"
                     />
                   </div>
                   
                   {/* Project Details */}
                   <div className="text-center">
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
                       HC Construction — Premium Home Remodeling & Roofing
                     </h3>
-                    <p className="text-neutral-300 leading-relaxed mb-6">
-                      A trusted Tennessee contractor specializing in roofing, siding, framing, and full-scale renovations. The site highlights craftsmanship, local expertise, and easy quote requests to convert visitors into clients.
-                    </p>
                     
                     {/* CTA Button */}
                     <Button asChild size="md" variant="primary">
@@ -180,22 +177,19 @@ const Home: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <div className="relative glass rounded-3xl p-8">
                   {/* Project Image */}
-                  <div className="mb-6">
+                  <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
                     <img
                       src="/cutoff-dj-demo.png"
                       alt="Cut Off Nashville DJ portfolio website built for $20/month"
-                      className="w-full h-64 object-cover rounded-2xl border border-purple-400/20"
+                      className="w-full h-64 object-contain border border-purple-400/20"
                     />
                   </div>
                   
                   {/* Project Details */}
                   <div className="text-center">
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
                       Cut Off — Nashville DJ Portfolio Site
                     </h3>
-                    <p className="text-neutral-300 leading-relaxed mb-6">
-                      An emerging Nashville DJ known for high-energy performances that blend house, hip-hop, and electronic beats. The site features live sets, upcoming releases, and social links to engage fans and grow his audience.
-                    </p>
                     
                     {/* CTA Button */}
                     <Button asChild size="md" variant="primary">
@@ -212,22 +206,19 @@ const Home: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
                 <div className="relative glass rounded-3xl p-8">
                   {/* Project Image */}
-                  <div className="mb-6">
+                  <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
                     <img
                       src="/stay-ready-demo.png"
                       alt="Stay Ready short-term rental management website built for $20/month"
-                      className="w-full h-64 object-cover rounded-2xl border border-purple-400/20"
+                      className="w-full h-64 object-contain border border-purple-400/20"
                     />
                   </div>
                   
                   {/* Project Details */}
                   <div className="text-center">
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-3">
+                    <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
                       Stay Ready — Short-Term Rental Management Site
                     </h3>
-                    <p className="text-neutral-300 leading-relaxed mb-6">
-                      A specialized property management brand for multi-unit short-term rentals. The site highlights seamless turnovers, professional cleaning, and rapid maintenance coordination to keep every apartment guest-ready. Built to showcase reliability, scale, and 5-star quality standards that attract property owners and investors.
-                    </p>
                     
                     {/* CTA Button */}
                     <Button asChild size="md" variant="primary">
