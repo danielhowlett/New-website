@@ -222,7 +222,7 @@ const Home: React.FC = () => {
                     
                     {/* CTA Button */}
                     <Button asChild size="md" variant="primary">
-                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
+                      <a href="https://stayready.cloud" target="_blank" rel="noopener noreferrer">
                         View Live Demo
                       </a>
                     </Button>
