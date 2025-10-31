@@ -88,7 +88,7 @@ const Contact: React.FC = () => {
 
     setIsSubmitting(true);
 
-    const scriptURL = "https://script.google.com/macros/s/AKfycbxF79PC06VWy39VgdDKKud-ayifiM_30NgubKfwm1m8X4w6SJkR7RxB8fu_wbWC-jipLQ/exec";
+    const scriptURL = "https://script.google.com/macros/s/AKfycbxiPwmNf21hXp66BP5LCbcw_tam9oG-rYqU7qF3sw1up9yavYYrXWSo6C9y3Hxf-fUAnA/exec";
 
     try {
       await fetch(scriptURL, {
