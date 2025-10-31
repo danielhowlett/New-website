@@ -40,19 +40,19 @@ const Header: React.FC = () => {
       <nav className="hidden md:flex items-center gap-x-4">
         <NavLink
           to="/"
-          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
+          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
         >
           Home
         </NavLink>
         <NavLink
           to="/pricing"
-          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
+          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
         >
           Pricing
         </NavLink>
         <NavLink
           to="/contact"
-          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
+          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
         >
           Contact
         </NavLink>
@@ -80,21 +80,21 @@ const Header: React.FC = () => {
           <nav className="flex flex-col items-center space-y-4">
             <NavLink
               to="/"
-              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Home
             </NavLink>
             <NavLink
               to="/pricing"
-              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Pricing
             </NavLink>
             <NavLink
               to="/contact"
-              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 transition focus:outline-none"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
               onClick={handleMobileMenuClose}
             >
               Contact
