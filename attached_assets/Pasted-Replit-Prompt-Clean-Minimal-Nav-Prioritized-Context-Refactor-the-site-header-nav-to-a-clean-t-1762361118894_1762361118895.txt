@@ -1,0 +1,245 @@
+Replit Prompt — Clean Minimal Nav (Prioritized)
+
+Context: Refactor the site header/nav to a clean, text-first style. Prioritize Home, Pricing, Portfolio, Contact as top-level links. Move Features, FAQ, Compare into a “More ▾” dropdown. Use Tailwind. Keep dark theme.
+
+Stack assumption: React + Vite + Tailwind. If not React, adapt to plain HTML with the same classes/behavior.
+
+Requirements
+
+Replace current pill/gradient nav with a minimal underline pattern:
+
+Top-level links: Home · Pricing · Portfolio · Contact
+
+“More ▾” dropdown contains: Features, FAQ, Compare
+
+Active page has bold text + subtle underline indicator
+
+Hover/focus are subtle (opacity/underline), no heavy shadows/glows
+
+Sticky header with blur on scroll: sticky top-0 z-50 bg-[#0b0b15]/70 backdrop-blur border-b border-white/5
+
+Mobile: hamburger opens a sheet/menu that lists all links (top 4 first, then More items).
+
+Accessibility:
+
+Keyboard focus ring visible
+
+aria-expanded/aria-controls on the More button
+
+Escape key closes menus
+
+Active-state logic:
+
+If React Router exists, use <NavLink>’s isActive.
+
+If not, use data-active="true" based on current pathname/hash/query (?section=).
+
+Keep existing logo. Keep URLs:
+
+/, /pricing, /portfolio, /contact
+
+/features, /faq, /compare
+
+Delete old gradient/pill styles tied to nav.
+
+Files to add/update
+
+src/components/Header.jsx (or components/Header.jsx)
+
+update imports in App.jsx / layout
+
+Optional: src/lib/activeLink.js for non-router active logic
+
+Code
+
+Header.jsx
+
+import { useEffect, useRef, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom"; // if not using router, we’ll gracefully fallback
+const hasRouter = !!NavLink;
+
+function cx(...classes){ return classes.filter(Boolean).join(" "); }
+
+export default function Header() {
+  const [open, setOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreRef = useRef(null);
+  const location = typeof useLocation === "function" ? useLocation() : { pathname: window.location.pathname, search: window.location.search, hash: window.location.hash };
+
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === "Escape"){ setOpen(false); setMoreOpen(false); } };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  useEffect(() => {
+    setOpen(false); setMoreOpen(false);
+  }, [location.pathname, location.search, location.hash]);
+
+  // Non-router active detection
+  const isActiveHref = (href) => {
+    const url = new URL(href, window.location.origin);
+    const here = window.location;
+    return (here.pathname === url.pathname) ||
+      (url.search.includes("section=") && here.search.includes(url.search.split("section=")[1]));
+  };
+
+  const LinkCmp = hasRouter ? NavLink : "a";
+
+  const topLinks = [
+    { to: "/", label: "Home" },
+    { to: "/pricing", label: "Pricing" },
+    { to: "/portfolio", label: "Portfolio" },
+    { to: "/contact", label: "Contact", cta: true },
+  ];
+
+  const moreLinks = [
+    { to: "/features", label: "Features" },
+    { to: "/faq", label: "FAQ" },
+    { to: "/compare", label: "Compare" },
+  ];
+
+  return (
+    <header className="sticky top-0 z-50 bg-[#0b0b15]/70 backdrop-blur supports-[backdrop-filter]:bg-[#0b0b15]/50 border-b border-white/5">
+      <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between">
+        <a href="/" className="flex items-center gap-2">
+          <img src="/logo.svg" alt="Pixel Lift" className="h-6 w-6" />
+          <span className="text-white font-semibold tracking-tight">Pixel Lift</span>
+        </a>
+
+        {/* Desktop */}
+        <div className="hidden md:flex items-center gap-6">
+          {topLinks.slice(0,3).map((l) => (
+            <LinkCmp
+              key={l.to}
+              to={l.to}
+              href={l.to}
+              className={({ isActive }) => cx(
+                "nav-link",
+                (hasRouter ? isActive : isActiveHref(l.to)) && "data-[active=true]:text-white"
+              )}
+              data-active={(hasRouter ? undefined : isActiveHref(l.to)) || undefined}
+            >
+              {l.label}
+            </LinkCmp>
+          ))}
+
+          {/* Contact as CTA */}
+          <LinkCmp
+            to="/contact"
+            href="/contact"
+            className={({ isActive }) => cx(
+              "nav-cta",
+              (hasRouter ? isActive : isActiveHref("/contact")) && "ring-1 ring-white/20"
+            )}
+          >
+            Contact
+          </LinkCmp>
+
+          {/* More dropdown */}
+          <div className="relative">
+            <button
+              ref={moreRef}
+              onClick={() => setMoreOpen(v => !v)}
+              aria-expanded={moreOpen}
+              aria-controls="more-menu"
+              className="nav-link"
+            >
+              More ▾
+            </button>
+            {moreOpen && (
+              <div
+                id="more-menu"
+                role="menu"
+                className="absolute right-0 mt-2 w-44 rounded-md border border-white/10 bg-[#0b0b15] shadow-lg p-1"
+              >
+                {moreLinks.map(m => (
+                  <a key={m.to} href={m.to} className="block px-3 py-2 text-sm text-white/80 hover:text-white hover:bg-white/5 rounded">
+                    {m.label}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Mobile */}
+        <button
+          className="md:hidden inline-flex items-center justify-center h-9 w-9 rounded-md border border-white/10 text-white/80 hover:text-white hover:border-white/20"
+          aria-label="Open menu"
+          aria-expanded={open}
+          onClick={() => setOpen(v => !v)}
+        >
+          ☰
+        </button>
+      </nav>
+
+      {/* Mobile sheet */}
+      {open && (
+        <div className="md:hidden border-t border-white/10 bg-[#0b0b15]/95 backdrop-blur">
+          <div className="mx-auto max-w-7xl px-4 py-3 space-y-1">
+            {topLinks.map(l => (
+              <a key={l.to} href={l.to}
+                 className={cx("block px-3 py-2 rounded-md text-white/80 hover:text-white hover:bg-white/5",
+                               l.cta && "bg-white text-[#0b0b15] hover:bg-white/90")}>
+                {l.label}
+              </a>
+            ))}
+            <div className="pt-2 border-t border-white/10">
+              {moreLinks.map(m => (
+                <a key={m.to} href={m.to} className="block px-3 py-2 rounded-md text-white/70 hover:text-white hover:bg-white/5">{m.label}</a>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+    </header>
+  );
+}
+
+
+Tailwind utility combos (add once, e.g., src/index.css)
+
+.nav-link {
+  @apply text-white/70 hover:text-white transition relative pb-1 text-sm;
+}
+.nav-link[data-active="true"],
+.nav-link[aria-current="page"] {
+  @apply text-white font-medium;
+}
+.nav-link[data-active="true"]::after,
+.nav-link[aria-current="page"]::after {
+  content: "";
+  @apply absolute left-0 right-0 -bottom-0.5 h-0.5 bg-white/80 rounded;
+}
+.nav-cta {
+  @apply inline-flex items-center rounded-md bg-white/10 hover:bg-white/15 px-3 py-1.5 text-white text-sm transition border border-white/10;
+}
+/* Focus ring for a11y */
+.nav-link:focus-visible,
+.nav-cta:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid rgb(99 102 241); /* indigo-500 */
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+
+Wire it up
+
+Import <Header /> at the top of your main layout/App and render it once.
+
+Remove old nav HTML/CSS.
+
+Acceptance Criteria
+
+Desktop shows Home, Pricing, Portfolio, Contact + More ▾ (with Features, FAQ, Compare inside the dropdown).
+
+Active link has bold + underline (route-aware with React Router or data-active fallback).
+
+No gradients/heavy shadows in nav; dark, subtle look.
+
+Sticky, blurred header; mobile menu accessible with keyboard and Escape.
+
+Old pill/gradient styles removed.

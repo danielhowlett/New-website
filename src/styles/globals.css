@@ -45,6 +45,34 @@ section {
   }
 }
 
+/* Navigation link styles */
+.nav-link {
+  @apply text-white/70 hover:text-white transition-colors relative pb-1 text-sm font-normal;
+}
+
+.nav-link.data-active {
+  @apply text-white font-medium;
+}
+
+.nav-link.data-active::after {
+  content: "";
+  @apply absolute left-0 right-0 -bottom-0.5 h-0.5 bg-white/80 rounded;
+}
+
+.nav-cta {
+  @apply inline-flex items-center rounded-md bg-white/10 hover:bg-white/15 px-3 py-1.5 text-white text-sm transition-colors border border-white/10;
+}
+
+/* Focus ring for accessibility */
+.nav-link:focus-visible,
+.nav-cta:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid rgb(99 102 241);
+  outline-offset: 2px;
+  border-radius: 0.375rem;
+}
+
 /* Custom animations */
 @keyframes gradientMove {
   0%, 100% {

@@ -51,6 +51,26 @@ pixel-lift/
 
 ## Recent Changes
 
+### 2025-11-05: Clean Minimal Navigation Refactor
+- **Navigation Redesign**:
+  - Replaced gradient pill buttons with clean, text-first minimal design
+  - Top-level links: Home, Pricing, Portfolio, Contact (as CTA button)
+  - "More ▾" dropdown contains: Features, FAQ, Compare
+  - Active page has bold text + subtle underline indicator
+  - Sticky header with blur on scroll: `bg-[#0b0b15]/70 backdrop-blur`
+  - Mobile: hamburger menu with all links organized (top 4 first, then More items)
+
+- **Accessibility Features**:
+  - Keyboard focus ring visible (indigo-500 outline)
+  - `aria-expanded` and `aria-controls` on More dropdown
+  - Escape key closes menus
+  - Active state logic using React Router's `isActive`
+
+- **CSS Utilities Added** (`src/styles/globals.css`):
+  - `.nav-link` - Text link with underline on active state
+  - `.nav-cta` - Contact button styling
+  - Focus ring for all interactive elements
+
 ### 2025-11-05: Multi-Route Architecture for Google Ads Sitelinks
 - **Converted from Single-Page to Multi-Route**:
   - Transformed single-page site into multiple unique routes for Google Ads sitelink compatibility
