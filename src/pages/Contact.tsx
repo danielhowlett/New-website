@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import { CheckCircle, AlertCircle } from "lucide-react";
+import { AlertCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 
 interface FormData {
@@ -153,8 +153,24 @@ const Contact: React.FC = () => {
               initial={{ scale: 0 }}
               animate={{ scale: 1 }}
               transition={{ delay: 0.2, type: "spring", stiffness: 200 }}
+              className="mx-auto mb-6"
             >
-              <CheckCircle className="w-16 h-16 text-green-400 mx-auto mb-6" />
+              <svg
+                className="w-16 h-16 mx-auto"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="checkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style={{ stopColor: '#818cf8', stopOpacity: 1 }} />
+                    <stop offset="50%" style={{ stopColor: '#a78bfa', stopOpacity: 1 }} />
+                    <stop offset="100%" style={{ stopColor: '#c084fc', stopOpacity: 1 }} />
+                  </linearGradient>
+                </defs>
+                <circle cx="12" cy="12" r="10" stroke="url(#checkGradient)" strokeWidth="2" fill="none" />
+                <path d="M9 12l2 2 4-4" stroke="url(#checkGradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
             </motion.div>
             <h1 className="text-3xl font-bold text-white mb-4">
               Thank you!
@@ -171,6 +187,21 @@ const Contact: React.FC = () => {
             >
               Send Another Message
             </motion.button>
+
+            {/* Google Ads Conversion Tracking */}
+            <img
+              src="https://www.googleadservices.com/pagead/conversion/17694251110/?label=CONVERSION_LABEL&guid=ON&script=0"
+              alt=""
+              style={{ display: 'none' }}
+              onLoad={() => {
+                // Track conversion event
+                if (window.gtag) {
+                  window.gtag('event', 'conversion', {
+                    'send_to': 'AW-17694251110/CONVERSION_LABEL'
+                  });
+                }
+              }}
+            />
           </motion.div>
         </div>
       </div>

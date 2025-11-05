@@ -51,6 +51,30 @@ pixel-lift/
 
 ## Recent Changes
 
+### 2025-11-05: Contact Form Enhancements - reCAPTCHA & Conversion Tracking
+- **Google reCAPTCHA v3 Integration**:
+  - Added invisible reCAPTCHA v3 spam protection to contact form
+  - reCAPTCHA script loaded in index.html
+  - Token generated on form submission and sent with form data
+  - Required Google privacy/terms notice added to form
+  - TypeScript definitions for reCAPTCHA API (`src/types/recaptcha.d.ts`)
+  - Secret keys stored in Replit Secrets: `RECAPTCHA_SITE_KEY`, `RECAPTCHA_SECRET_KEY`
+
+- **Success Page Updates**:
+  - Replaced green checkmark with purple gradient SVG (indigo → purple → violet)
+  - Added Google Ads conversion tracking pixel/link on success page
+  - Fires gtag conversion event when form is successfully submitted
+  - Conversion tracking uses Google Ads ID: AW-17694251110
+
+- **Page Header Standardization**:
+  - All pages now use consistent header format: white text + purple gradient keyword
+  - Portfolio: "Real websites." / "Real results."
+  - Features: "Everything you need." / "One price."
+  - FAQ: "Questions answered." / "Simply."
+  - Compare: "We're different." / "Here's how."
+  - Contact: "Let's build your" / "site"
+  - Pricing: "One simple" / "plan"
+
 ### 2025-11-05: Clean Minimal Navigation Refactor
 - **Navigation Redesign**:
   - Replaced gradient pill buttons with clean, text-first minimal design
