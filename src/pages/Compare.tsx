@@ -24,13 +24,14 @@ const Compare: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            Compare Your Options
+            We're different.
+            <br />
+            <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
+              Here's how.
+            </span>
           </h1>
-          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed mb-8">
+          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
             See how Pixel Lift's subscription model compares to traditional web design agencies, freelance developers, and DIY website builders.
-          </p>
-          <p className="text-lg text-neutral-400 max-w-3xl mx-auto leading-relaxed">
-            When you're ready to launch a professional website for your business, you have several options: hire a traditional agency, work with a freelance web developer, build it yourself with a website builder, or choose a subscription service like Pixel Lift. Each approach has pros and cons depending on your budget, timeline, and technical expertise. We've created this honest comparison to help you make the right decision for your business needs.
           </p>
         </div>
 

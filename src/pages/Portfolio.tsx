@@ -24,10 +24,14 @@ const Portfolio: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            Our Portfolio
+            Real websites.
+            <br />
+            <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
+              Real results.
+            </span>
           </h1>
           <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            Real websites we've built for real businesses. Every site you see here was designed, developed, and launched for just $20/month with no setup fees or hidden costs.
+            Every site you see here was designed, developed, and launched for just $20/month with no setup fees or hidden costs.
           </p>
         </div>
 

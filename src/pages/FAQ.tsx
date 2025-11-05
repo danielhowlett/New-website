@@ -30,13 +30,14 @@ const FAQ: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            Frequently Asked Questions
+            Questions answered.
+            <br />
+            <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
+              Simply.
+            </span>
           </h1>
-          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed mb-8">
+          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
             Everything you need to know about getting a professional website for just $20/month. Can't find your answer? Contact us anytime.
-          </p>
-          <p className="text-lg text-neutral-400 max-w-3xl mx-auto leading-relaxed">
-            We understand that choosing a web design service is an important decision for your business. Below you'll find honest, straightforward answers to the most common questions we receive from small business owners, freelancers, and entrepreneurs across Nashville and Tennessee. Our goal is complete transparency about what's included, how the process works, and what you can expect when you choose Pixel Lift for your website needs.
           </p>
         </div>
 
