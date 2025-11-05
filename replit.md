@@ -32,8 +32,12 @@ pixel-lift/
 │   │   └── ...
 │   ├── pages/
 │   │   ├── Home.tsx         # Homepage with hero, features, testimonials
-│   │   ├── Pricing.tsx      # Pricing page
-│   │   ├── Contact.tsx      # Contact page with privacy consent
+│   │   ├── Pricing.tsx      # Pricing page with unique meta & gtag
+│   │   ├── Portfolio.tsx    # Portfolio/work showcase page
+│   │   ├── Features.tsx     # Feature list page
+│   │   ├── FAQ.tsx          # Frequently asked questions page
+│   │   ├── Compare.tsx      # Comparison with agencies/freelancers
+│   │   ├── Contact.tsx      # Contact page with privacy consent & gtag
 │   │   ├── Terms.tsx        # Terms of Service / Website Design Agreement
 │   │   └── Privacy.tsx      # Privacy Policy
 │   ├── lib/                 # Utility functions
@@ -46,6 +50,35 @@ pixel-lift/
 ```
 
 ## Recent Changes
+
+### 2025-11-05: Multi-Route Architecture for Google Ads Sitelinks
+- **Converted from Single-Page to Multi-Route**:
+  - Transformed single-page site into multiple unique routes for Google Ads sitelink compatibility
+  - Each route has unique content, H1, meta title, and meta description (300-500 words each)
+  - Google Analytics pageview tracking fires on every route change
+  - UTM parameter preservation utility created (`src/lib/urlUtils.ts`)
+
+- **New Routes Added**:
+  - `/portfolio` - Portfolio page showcasing 3 demo sites (HC Construction, Cut Off DJ, Stay Ready)
+  - `/features` - Comprehensive feature list organized by category (Design, Hosting, SEO, Support)
+  - `/faq` - Frequently Asked Questions with interactive Radix UI accordion
+  - `/compare` - Comparison table: Pixel Lift vs Agencies vs Freelancers vs DIY Builders
+  
+- **Navigation Updates**:
+  - Header now includes all 7 routes: Home, Pricing, Portfolio, Features, FAQ, Compare, Contact
+  - Footer updated with all new navigation links (flex-wrap for mobile)
+  - Changed breakpoint from `md:` to `lg:` for header navigation to accommodate more links
+  - Mobile menu includes all routes with proper close-on-click behavior
+
+- **SEO & Analytics**:
+  - Each page sets unique `document.title` and meta description via useEffect
+  - Google Analytics `gtag` pageview events fire with full path + search params
+  - All pages include primary CTA button and secondary "Back to Homepage" link
+  - Meta descriptions optimized for search with $20/month pricing emphasis
+
+- **TypeScript Types**:
+  - Added `src/types/gtag.d.ts` for window.gtag type definitions
+  - All new pages use proper TypeScript with React.FC and useEffect typing
 
 ### 2025-10-16: Terms & Privacy Pages
 - **Terms Page Added**:

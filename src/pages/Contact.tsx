@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { CheckCircle, AlertCircle } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -19,6 +19,21 @@ interface FormErrors {
 }
 
 const Contact: React.FC = () => {
+  useEffect(() => {
+    document.title = "Contact Us - Get Your Website Quote Today | Pixel Lift";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute('content', 'Contact Pixel Lift to get started on your professional website. Fill out our quick form and we\'ll respond within 24 hours. $20/month, no setup fees, no long-term contracts.');
+    }
+
+    // Fire pageview to Google Analytics
+    if (window.gtag) {
+      window.gtag('config', 'AW-17694251110', {
+        page_path: window.location.pathname + window.location.search,
+      });
+    }
+  }, []);
+
   const [formData, setFormData] = useState<FormData>({
     name: "",
     email: "",

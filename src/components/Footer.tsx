@@ -14,7 +14,7 @@ const Footer: React.FC = () => {
           </div>
 
           {/* Navigation */}
-          <nav className="flex space-x-6 md:space-x-8">
+          <nav className="flex flex-wrap justify-center gap-x-4 md:gap-x-6">
             <Link
               to="/"
               className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
@@ -26,6 +26,30 @@ const Footer: React.FC = () => {
               className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
             >
               Pricing
+            </Link>
+            <Link
+              to="/portfolio"
+              className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
+            >
+              Portfolio
+            </Link>
+            <Link
+              to="/features"
+              className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
+            >
+              Features
+            </Link>
+            <Link
+              to="/faq"
+              className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
+            >
+              FAQ
+            </Link>
+            <Link
+              to="/compare"
+              className="text-gray-400 hover:text-gray-100 transition-all duration-300 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-2 focus:ring-offset-[#0a0715] rounded-md px-2 py-1"
+            >
+              Compare
             </Link>
             <Link
               to="/contact"

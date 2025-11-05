@@ -37,22 +37,46 @@ const Header: React.FC = () => {
       </motion.div>
 
       {/* Desktop Navigation */}
-      <nav className="hidden md:flex items-center gap-x-4">
+      <nav className="hidden lg:flex items-center gap-x-3">
         <NavLink
           to="/"
-          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
         >
           Home
         </NavLink>
         <NavLink
           to="/pricing"
-          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
         >
           Pricing
         </NavLink>
         <NavLink
+          to="/portfolio"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+        >
+          Portfolio
+        </NavLink>
+        <NavLink
+          to="/features"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+        >
+          Features
+        </NavLink>
+        <NavLink
+          to="/faq"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+        >
+          FAQ
+        </NavLink>
+        <NavLink
+          to="/compare"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+        >
+          Compare
+        </NavLink>
+        <NavLink
           to="/contact"
-          className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+          className="px-4 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
         >
           Contact
         </NavLink>
@@ -61,7 +85,7 @@ const Header: React.FC = () => {
       {/* Mobile Menu Button */}
       <button
         onClick={handleMobileMenuToggle}
-        className="md:hidden text-white focus:outline-none rounded-md p-2"
+        className="lg:hidden text-white focus:outline-none rounded-md p-2"
         aria-label="Toggle mobile menu"
         aria-expanded={isMobileMenuOpen}
       >
@@ -75,9 +99,9 @@ const Header: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
           transition={{ duration: 0.2 }}
-          className="md:hidden absolute top-16 left-0 w-full bg-neutral-900/90 backdrop-blur-lg border-b border-white/10 py-4 rounded-lg"
+          className="lg:hidden absolute top-16 left-0 w-full bg-neutral-900/90 backdrop-blur-lg border-b border-white/10 py-4 rounded-lg"
         >
-          <nav className="flex flex-col items-center space-y-4">
+          <nav className="flex flex-col items-center space-y-3">
             <NavLink
               to="/"
               className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
@@ -91,6 +115,34 @@ const Header: React.FC = () => {
               onClick={handleMobileMenuClose}
             >
               Pricing
+            </NavLink>
+            <NavLink
+              to="/portfolio"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+              onClick={handleMobileMenuClose}
+            >
+              Portfolio
+            </NavLink>
+            <NavLink
+              to="/features"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+              onClick={handleMobileMenuClose}
+            >
+              Features
+            </NavLink>
+            <NavLink
+              to="/faq"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+              onClick={handleMobileMenuClose}
+            >
+              FAQ
+            </NavLink>
+            <NavLink
+              to="/compare"
+              className="px-5 py-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:scale-105 hover:shadow-purple-500/50 hover:shadow-2xl transition-all duration-300 focus:outline-none"
+              onClick={handleMobileMenuClose}
+            >
+              Compare
             </NavLink>
             <NavLink
               to="/contact"

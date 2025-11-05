@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import Button from "../components/Button";
@@ -11,6 +11,21 @@ import {
 } from "../components/ui/accordion";
 
 const Pricing: React.FC = () => {
+  useEffect(() => {
+    document.title = "Pricing - Just $20/Month for Professional Websites | Pixel Lift";
+    const metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute('content', 'Get a professional website for just $20/month with no setup fees or hidden costs. Includes custom design, hosting, SSL, monthly updates, and unlimited support. Cancel anytime.');
+    }
+
+    // Fire pageview to Google Analytics
+    if (window.gtag) {
+      window.gtag('config', 'AW-17694251110', {
+        page_path: window.location.pathname + window.location.search,
+      });
+    }
+  }, []);
+
   return (
     <div className="min-h-screen pt-32 pb-16">
       <div className="container mx-auto px-4 max-w-4xl">
