@@ -26,39 +26,9 @@ const Portfolio: React.FC = () => {
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
             Our Portfolio
           </h1>
-          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed mb-8">
+          <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
             Real websites we've built for real businesses. Every site you see here was designed, developed, and launched for just $20/month with no setup fees or hidden costs.
           </p>
-          <p className="text-lg text-neutral-400 max-w-3xl mx-auto leading-relaxed">
-            From construction companies to creative professionals and property managers, our clients represent diverse industries across Nashville and Tennessee. Each website showcases our commitment to clean design, fast loading speeds, mobile responsiveness, and conversion-focused layouts that help businesses grow. Whether you need a simple landing page or a multi-page site with contact forms and portfolio galleries, we deliver professional results without the agency price tag or lengthy timelines.
-          </p>
-        </div>
-
-        {/* Benefits */}
-        <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
-          <h2 className="text-3xl font-bold text-white mb-6">Why Our Portfolio Stands Out</h2>
-          <ul className="space-y-4 text-neutral-300 text-lg">
-            <li className="flex items-start gap-3">
-              <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Industry Diversity:</strong> We've successfully built websites for contractors, musicians, property managers, retailers, and service providers</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Real Results:</strong> Each site is live and actively helping our clients generate leads, bookings, and sales</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Fast Turnaround:</strong> All portfolio sites were completed within 5-10 business days from project kickoff</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Mobile-First Design:</strong> Every website looks perfect on phones, tablets, and desktop computers</span>
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Conversion Optimized:</strong> Built with clear calls-to-action, contact forms, and user-friendly navigation</span>
-            </li>
-          </ul>
         </div>
 
         {/* Featured Projects Grid */}
@@ -134,6 +104,33 @@ const Portfolio: React.FC = () => {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* Benefits */}
+        <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
+          <h2 className="text-3xl font-bold text-white mb-6">Why Our Portfolio Stands Out</h2>
+          <ul className="space-y-4 text-neutral-300 text-lg">
+            <li className="flex items-start gap-3">
+              <span className="text-purple-400 text-2xl">•</span>
+              <span><strong className="text-white">Industry Diversity:</strong> We've successfully built websites for contractors, musicians, property managers, retailers, and service providers</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-purple-400 text-2xl">•</span>
+              <span><strong className="text-white">Real Results:</strong> Each site is live and actively helping our clients generate leads, bookings, and sales</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-purple-400 text-2xl">•</span>
+              <span><strong className="text-white">Fast Turnaround:</strong> All portfolio sites were completed within 5-10 business days from project kickoff</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-purple-400 text-2xl">•</span>
+              <span><strong className="text-white">Mobile-First Design:</strong> Every website looks perfect on phones, tablets, and desktop computers</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="text-purple-400 text-2xl">•</span>
+              <span><strong className="text-white">Conversion Optimized:</strong> Built with clear calls-to-action, contact forms, and user-friendly navigation</span>
+            </li>
+          </ul>
         </div>
 
         {/* Primary CTA */}
