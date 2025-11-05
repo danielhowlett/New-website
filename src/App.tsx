@@ -5,6 +5,7 @@ import SiteBackground from "./components/SiteBackground";
 import Home from "./pages/Home";
 import Pricing from "./pages/Pricing";
 import Contact from "./pages/Contact";
+import ContactSuccess from "./pages/ContactSuccess";
 import Portfolio from "./pages/Portfolio";
 import Features from "./pages/Features";
 import FAQ from "./pages/FAQ";
@@ -36,6 +37,7 @@ export default function App() {
         <Route path="faq" element={<FAQ />} />
         <Route path="compare" element={<Compare />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="contact/success" element={<ContactSuccess />} />
         <Route path="terms" element={<Terms />} />
         <Route path="privacy" element={<Privacy />} />
       </Route>
