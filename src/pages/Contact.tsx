@@ -106,6 +106,14 @@ const Contact: React.FC = () => {
     const scriptURL = "https://script.google.com/macros/s/AKfycbxiPwmNf21hXp66BP5LCbcw_tam9oG-rYqU7qF3sw1up9yavYYrXWSo6C9y3Hxf-fUAnA/exec";
 
     try {
+      // Generate reCAPTCHA token
+      let recaptchaToken = '';
+      if (window.grecaptcha) {
+        await window.grecaptcha.ready(async () => {
+          recaptchaToken = await window.grecaptcha.execute('6LcnjwMsAAAAAPssG3xkw34mOltLYslpQi_fW06q', { action: 'submit' });
+        });
+      }
+
       await fetch(scriptURL, {
         method: "POST",
         mode: "no-cors",
@@ -114,7 +122,8 @@ const Contact: React.FC = () => {
           name: formData.name,
           email: formData.email,
           company: formData.company,
-          message: formData.message
+          message: formData.message,
+          recaptchaToken: recaptchaToken
         })
       });
       
@@ -318,6 +327,19 @@ const Contact: React.FC = () => {
                     {errors.privacyConsent}
                   </div>
                 )}
+              </div>
+
+              {/* reCAPTCHA Notice */}
+              <div className="text-xs text-gray-400 text-center">
+                This site is protected by reCAPTCHA and the Google{" "}
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-300 underline">
+                  Privacy Policy
+                </a>{" "}
+                and{" "}
+                <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-300 underline">
+                  Terms of Service
+                </a>{" "}
+                apply.
               </div>
 
               {/* Submit Button */}
