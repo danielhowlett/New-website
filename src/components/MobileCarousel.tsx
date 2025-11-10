@@ -48,11 +48,11 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
   }
 
   return (
-    <div className="relative">
+    <div className="relative px-12">
       {/* Scrollable Container */}
       <div
         ref={scrollContainerRef}
-        className="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-4 pb-4"
+        className="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-4"
         style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
       >
         {children.map((child, index) => (
@@ -65,39 +65,38 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
         ))}
       </div>
 
-      {/* Navigation Arrows */}
-      <div className="flex items-center justify-center gap-4 mt-6">
-        <button
-          onClick={handlePrevious}
-          className="w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
-          aria-label="Previous slide"
-        >
-          <ChevronLeft className="w-5 h-5" />
-        </button>
+      {/* Left Arrow - Positioned outside content */}
+      <button
+        onClick={handlePrevious}
+        className="absolute left-0 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors z-10"
+        aria-label="Previous slide"
+      >
+        <ChevronLeft className="w-5 h-5" />
+      </button>
 
-        {/* Dots Indicator */}
-        <div className="flex gap-2">
-          {children.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => scrollToIndex(index)}
-              className={`w-2 h-2 rounded-full transition-all ${
-                index === currentIndex
-                  ? 'bg-purple-400 w-6'
-                  : 'bg-white/30'
-              }`}
-              aria-label={`Go to slide ${index + 1}`}
-            />
-          ))}
-        </div>
+      {/* Right Arrow - Positioned outside content */}
+      <button
+        onClick={handleNext}
+        className="absolute right-0 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors z-10"
+        aria-label="Next slide"
+      >
+        <ChevronRight className="w-5 h-5" />
+      </button>
 
-        <button
-          onClick={handleNext}
-          className="w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
-          aria-label="Next slide"
-        >
-          <ChevronRight className="w-5 h-5" />
-        </button>
+      {/* Dots Indicator - Below content */}
+      <div className="flex gap-2 justify-center mt-6">
+        {children.map((_, index) => (
+          <button
+            key={index}
+            onClick={() => scrollToIndex(index)}
+            className={`w-2 h-2 rounded-full transition-all ${
+              index === currentIndex
+                ? 'bg-purple-400 w-6'
+                : 'bg-white/30'
+            }`}
+            aria-label={`Go to slide ${index + 1}`}
+          />
+        ))}
       </div>
     </div>
   );
