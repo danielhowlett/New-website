@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Button from "../components/Button";
+import MobileCarousel from "../components/MobileCarousel";
 
 const Portfolio: React.FC = () => {
   useEffect(() => {
@@ -36,7 +37,7 @@ const Portfolio: React.FC = () => {
         </div>
 
         {/* Featured Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <MobileCarousel className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {/* Project 1 - HC Construction */}
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
@@ -108,7 +109,7 @@ const Portfolio: React.FC = () => {
               </div>
             </div>
           </div>
-        </div>
+        </MobileCarousel>
 
         {/* Benefits */}
         <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12 mb-12">

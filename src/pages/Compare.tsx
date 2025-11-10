@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Button from "../components/Button";
+import MobileCarousel from "../components/MobileCarousel";
 
 const Compare: React.FC = () => {
   useEffect(() => {
@@ -136,7 +137,7 @@ const Compare: React.FC = () => {
         </div>
 
         {/* Additional Context */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12">
+        <MobileCarousel className="grid md:grid-cols-2 gap-8 mb-12">
           <div className="glass rounded-3xl p-8">
             <h3 className="text-2xl font-bold text-white mb-4">Best For Small Businesses</h3>
             <p className="text-neutral-300 leading-relaxed mb-4">
@@ -156,7 +157,7 @@ const Compare: React.FC = () => {
               Compare that to paying thousands upfront to an agency and then being stuck with outdated content because updates cost extra. Our model keeps your site fresh, secure, and supported—all included.
             </p>
           </div>
-        </div>
+        </MobileCarousel>
 
         {/* Primary CTA */}
         <div className="text-center mb-8">

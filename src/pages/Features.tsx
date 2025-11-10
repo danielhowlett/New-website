@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Button from "../components/Button";
+import MobileCarousel from "../components/MobileCarousel";
 
 const Features: React.FC = () => {
   useEffect(() => {
@@ -36,7 +37,7 @@ const Features: React.FC = () => {
         </div>
 
         {/* Core Features */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12">
+        <MobileCarousel className="grid md:grid-cols-2 gap-8 mb-12">
           <div className="glass rounded-3xl p-8">
             <h2 className="text-2xl font-bold text-white mb-4">Design & Development</h2>
             <ul className="space-y-3 text-neutral-300">
@@ -140,7 +141,7 @@ const Features: React.FC = () => {
               </li>
             </ul>
           </div>
-        </div>
+        </MobileCarousel>
 
         {/* Key Benefits */}
         <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
