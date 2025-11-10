@@ -47,7 +47,7 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
   }
 
   return (
-    <div className="relative">
+    <div className="relative mb-8">
       {/* Scrollable Container */}
       <div
         ref={scrollContainerRef}
