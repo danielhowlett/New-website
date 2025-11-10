@@ -1,5 +1,4 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface MobileCarouselProps {
   children: React.ReactNode[];
@@ -52,7 +51,7 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
       {/* Scrollable Container */}
       <div
         ref={scrollContainerRef}
-        className="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-4 pb-4"
+        className="flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-4"
         style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
       >
         {children.map((child, index) => (
@@ -65,26 +64,26 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
         ))}
       </div>
 
-      {/* Navigation Arrows */}
-      <div className="flex items-center justify-center gap-4 mt-6">
+      {/* Carousel Navigation */}
+      <div className="carousel-nav flex items-center justify-center gap-3 mt-5 sm:mt-4">
         <button
           onClick={handlePrevious}
-          className="w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+          className="carousel-arrow prev flex items-center justify-center bg-white/[0.08] hover:bg-white/[0.15] rounded-full px-2.5 py-1.5 border-none cursor-pointer transition-colors text-white text-base"
           aria-label="Previous slide"
         >
-          <ChevronLeft className="w-5 h-5" />
+          ‹
         </button>
 
         {/* Dots Indicator */}
-        <div className="flex gap-2">
+        <div className="carousel-dots flex gap-1.5 items-center">
           {children.map((_, index) => (
             <button
               key={index}
               onClick={() => scrollToIndex(index)}
-              className={`w-2 h-2 rounded-full transition-all ${
+              className={`carousel-dot rounded-full transition-all border-none cursor-pointer ${
                 index === currentIndex
-                  ? 'bg-purple-400 w-6'
-                  : 'bg-white/30'
+                  ? 'active w-[18px] h-1.5 bg-purple-400'
+                  : 'w-1.5 h-1.5 bg-white/25'
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />
@@ -93,10 +92,10 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
 
         <button
           onClick={handleNext}
-          className="w-10 h-10 rounded-full bg-white/10 backdrop-blur border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors"
+          className="carousel-arrow next flex items-center justify-center bg-white/[0.08] hover:bg-white/[0.15] rounded-full px-2.5 py-1.5 border-none cursor-pointer transition-colors text-white text-base"
           aria-label="Next slide"
         >
-          <ChevronRight className="w-5 h-5" />
+          ›
         </button>
       </div>
     </div>
