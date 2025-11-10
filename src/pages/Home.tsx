@@ -1,8 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
+import { Star } from "lucide-react";
 import Button from "../components/Button";
 import OrganicDivider from "../components/OrganicDivider";
+import MobileCarousel from "../components/MobileCarousel";
 import { BuildIcon, HostIcon, MaintainIcon } from "../components/icons/AbstractIcons";
 import PixelBlastBackground from "../components/backgrounds/PixelBlastBackground";
 import {
@@ -82,7 +84,7 @@ const Home: React.FC = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <MobileCarousel className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {/* Reach Out Card */}
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-xl" />
@@ -124,7 +126,7 @@ const Home: React.FC = () => {
                   </p>
                 </div>
               </div>
-            </div>
+            </MobileCarousel>
           </div>
         </section>
 
@@ -142,7 +144,7 @@ const Home: React.FC = () => {
             </div>
 
             {/* Featured Projects Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <MobileCarousel className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* Project 1 - HC Construction */}
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
@@ -229,7 +231,7 @@ const Home: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </MobileCarousel>
           </div>
         </section>
 
@@ -247,18 +249,16 @@ const Home: React.FC = () => {
             </div>
 
             {/* Testimonials Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <MobileCarousel className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {/* Testimonial 1 - Sarah Bennett */}
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
                 <div className="relative glass rounded-2xl p-8">
-                  {/* Profile Image */}
-                  <div className="flex justify-center mb-6">
-                    <img
-                      src="/jake-nackos-IF9TK5Uy-KI-unsplash_1760370998678.jpg"
-                      alt="Sarah Bennett, boutique owner testimonial"
-                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
-                    />
+                  {/* 5 Stars */}
+                  <div className="flex justify-center gap-1 mb-6">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-5 h-5 fill-purple-400 text-purple-400" />
+                    ))}
                   </div>
                   
                   {/* Review Text */}
@@ -278,13 +278,11 @@ const Home: React.FC = () => {
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
                 <div className="relative glass rounded-2xl p-8">
-                  {/* Profile Image */}
-                  <div className="flex justify-center mb-6">
-                    <img
-                      src="https://i.pravatar.cc/150?img=12"
-                      alt="Marcus Lee, real estate agent testimonial"
-                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
-                    />
+                  {/* 5 Stars */}
+                  <div className="flex justify-center gap-1 mb-6">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-5 h-5 fill-purple-400 text-purple-400" />
+                    ))}
                   </div>
                   
                   {/* Review Text */}
@@ -304,13 +302,11 @@ const Home: React.FC = () => {
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
                 <div className="relative glass rounded-2xl p-8">
-                  {/* Profile Image */}
-                  <div className="flex justify-center mb-6">
-                    <img
-                      src="/christina-wocintechchat-com-SJvDxw0azqw-unsplash_1760371099497.jpg"
-                      alt="Olivia Carter, café manager testimonial"
-                      className="w-16 h-16 rounded-full object-cover border-2 border-purple-400/30"
-                    />
+                  {/* 5 Stars */}
+                  <div className="flex justify-center gap-1 mb-6">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-5 h-5 fill-purple-400 text-purple-400" />
+                    ))}
                   </div>
                   
                   {/* Review Text */}
@@ -325,7 +321,7 @@ const Home: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </MobileCarousel>
           </div>
         </section>
 
