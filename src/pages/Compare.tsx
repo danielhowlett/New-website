@@ -8,7 +8,7 @@ const Compare: React.FC = () => {
     document.title = "Compare Pixel Lift vs Agencies & Freelancers | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Compare Pixel Lift\'s $20/month website service to traditional agencies ($5,000+), freelancers ($2,000+), and DIY builders. See why subscription-based web design offers better value, faster delivery, and ongoing support without the high upfront costs.');
+      metaDescription.setAttribute('content', 'Compare Pixel Lift\'s $50/month website service to traditional agencies ($5,000+), freelancers ($2,000+), and DIY builders. See why subscription-based web design offers better value, faster delivery, and ongoing support without the high upfront costs.');
     }
 
     // Fire pageview to Google Analytics
@@ -42,11 +42,11 @@ const Compare: React.FC = () => {
           <ul className="space-y-4 text-neutral-300 text-lg">
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">No Upfront Investment:</strong> Start for just $20/month with zero setup fees—agencies typically charge $3,000-$10,000 upfront</span>
+              <span><strong className="text-white">No Upfront Investment:</strong> Start for just $50/month with zero setup fees—agencies typically charge $3,000-$10,000 upfront</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Fast Delivery:</strong> Launch in 5-10 business days versus 6-12 weeks with traditional agencies</span>
+              <span><strong className="text-white">Fast Delivery:</strong> Launch in 5–10 business days after we receive your content for most standard sites</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
@@ -85,14 +85,14 @@ const Compare: React.FC = () => {
               </tr>
               <tr>
                 <td className="px-6 py-4 text-neutral-300">Monthly Cost</td>
-                <td className="px-6 py-4 text-center text-green-400 font-semibold">$20</td>
+                <td className="px-6 py-4 text-center text-green-400 font-semibold">$50</td>
                 <td className="px-6 py-4 text-center text-neutral-400">$100 - $500</td>
-                <td className="px-6 py-4 text-center text-neutral-400">$50 - $200</td>
+                <td className="px-6 py-4 text-center text-neutral-400">$50 - $500</td>
                 <td className="px-6 py-4 text-center text-neutral-400">$10 - $50</td>
               </tr>
               <tr>
                 <td className="px-6 py-4 text-neutral-300">Delivery Time</td>
-                <td className="px-6 py-4 text-center text-green-400 font-semibold">5-10 days</td>
+                <td className="px-6 py-4 text-center text-green-400 font-semibold">5–10 business days</td>
                 <td className="px-6 py-4 text-center text-neutral-400">6-12 weeks</td>
                 <td className="px-6 py-4 text-center text-neutral-400">3-8 weeks</td>
                 <td className="px-6 py-4 text-center text-neutral-400">1-4 weeks</td>
@@ -151,7 +151,7 @@ const Compare: React.FC = () => {
           <div className="glass rounded-3xl p-8">
             <h3 className="text-2xl font-bold text-white mb-4">Risk-Free Decision</h3>
             <p className="text-neutral-300 leading-relaxed mb-4">
-              With zero upfront costs and no long-term contracts, there's no risk in trying Pixel Lift. Cancel anytime if you're not satisfied. Most clients stay because $20/month for a professionally managed website is an incredible value.
+              The monthly plan includes design, hosting, maintenance, and support. You can cancel anytime and keep service through your paid billing period.
             </p>
             <p className="text-neutral-300 leading-relaxed">
               Compare that to paying thousands upfront to an agency and then being stuck with outdated content because updates cost extra. Our model keeps your site fresh, secure, and supported—all included.
@@ -162,7 +162,7 @@ const Compare: React.FC = () => {
         {/* Primary CTA */}
         <div className="text-center mb-8">
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Get Started?</h2>
-          <p className="text-xl text-neutral-300 mb-8">Launch your professional website for just $20/month. No contracts, no setup fees.</p>
+          <p className="text-xl text-neutral-300 mb-8">Launch your professional website for just $50/month. No contracts, no setup fees.</p>
           <Button asChild size="lg" variant="primary">
             <Link to="/contact">Start Your Project Today</Link>
           </Button>

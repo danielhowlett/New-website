@@ -1,9 +1,13 @@
 import React, { useEffect } from "react";
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
+import { Link, Navigate, useLocation } from "react-router-dom";
 
 const ContactSuccess: React.FC = () => {
+  const { state } = useLocation();
+  const submitted = state?.submitted === true;
+
   useEffect(() => {
+    if (!submitted) return;
     document.title = "Thank You - Message Received | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
@@ -16,12 +20,10 @@ const ContactSuccess: React.FC = () => {
         page_path: window.location.pathname + window.location.search,
       });
 
-      // Fire conversion event
-      window.gtag('event', 'conversion', {
-        'send_to': 'AW-17694251110/CONVERSION_LABEL'
-      });
     }
-  }, []);
+  }, [submitted]);
+
+  if (!submitted) return <Navigate to="/contact" replace />;
 
   return (
     <div className="min-h-screen pt-32 pb-16">
@@ -74,12 +76,6 @@ const ContactSuccess: React.FC = () => {
             </Link>
           </motion.div>
 
-          {/* Google Ads Conversion Tracking Pixel */}
-          <img
-            src="https://www.googleadservices.com/pagead/conversion/17694251110/?label=CONVERSION_LABEL&guid=ON&script=0"
-            alt=""
-            style={{ display: 'none' }}
-          />
         </motion.div>
       </div>
     </div>

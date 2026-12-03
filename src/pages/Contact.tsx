@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { AlertCircle } from "lucide-react";
-import { useNavigate } from "react-router-dom";
-import { Link } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 
 interface FormData {
   name: string;
@@ -21,12 +20,16 @@ interface FormErrors {
 
 const Contact: React.FC = () => {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
+  const plan = searchParams.get("plan");
+  const selectedPlan = plan === "monthly" ? "Monthly" : plan === "annual" ? "Annual" : plan === "custom" ? "Custom" : "";
+  const [submitError, setSubmitError] = useState("");
 
   useEffect(() => {
     document.title = "Contact Us - Get Your Website Quote Today | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Contact Pixel Lift to get started on your professional website. Fill out our quick form and we\'ll respond within 24 hours. $20/month, no setup fees, no long-term contracts.');
+      metaDescription.setAttribute('content', 'Contact Pixel Lift to get started on your professional website. Fill out our quick form and we\'ll respond within 1–2 business days. $50/month, no setup fees, no long-term contracts.');
     }
 
     // Fire pageview to Google Analytics
@@ -48,7 +51,7 @@ const Contact: React.FC = () => {
   const [errors, setErrors] = useState<FormErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const validateForm = (): boolean => {
+  const validateForm = (): FormErrors => {
     const newErrors: FormErrors = {};
 
     // Name validation
@@ -76,7 +79,7 @@ const Contact: React.FC = () => {
     }
 
     setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
+    return newErrors;
   };
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -93,48 +96,37 @@ const Contact: React.FC = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
-    if (!validateForm()) {
-      // Focus first error field
-      const firstErrorField = Object.keys(errors)[0] as keyof FormErrors;
-      if (firstErrorField) {
-        const element = document.querySelector(`[name="${firstErrorField}"]`) as HTMLElement;
-        element?.focus();
-      }
+    if (isSubmitting) return;
+    setSubmitError("");
+    const firstErrorField = Object.keys(validateForm())[0];
+    if (firstErrorField) {
+      document.getElementById(firstErrorField)?.focus();
       return;
     }
 
     setIsSubmitting(true);
-
-    const scriptURL = "https://script.google.com/macros/s/AKfycbxiPwmNf21hXp66BP5LCbcw_tam9oG-rYqU7qF3sw1up9yavYYrXWSo6C9y3Hxf-fUAnA/exec";
-
     try {
-      // Generate reCAPTCHA token
-      let recaptchaToken = '';
-      if (window.grecaptcha) {
-        await window.grecaptcha.ready(async () => {
-          recaptchaToken = await window.grecaptcha.execute('6LcnjwMsAAAAAPssG3xkw34mOltLYslpQi_fW06q', { action: 'submit' });
+      const recaptcha = window.grecaptcha;
+      if (!recaptcha) throw new Error("reCAPTCHA unavailable");
+      const token = await new Promise<string>((resolve, reject) => {
+        const timeout = window.setTimeout(() => reject(new Error("reCAPTCHA timed out")), 8_000);
+        recaptcha.ready(() => {
+          recaptcha.execute("6LcnjwMsAAAAAPssG3xkw34mOltLYslpQi_fW06q", { action: "submit" })
+            .then(resolve, reject)
+            .finally(() => window.clearTimeout(timeout));
         });
-      }
-
-      await fetch(scriptURL, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          company: formData.company,
-          message: formData.message,
-          recaptchaToken: recaptchaToken
-        })
       });
-      
-      // Redirect to success page
-      navigate('/contact/success');
-    } catch (error) {
-      console.error("Form submission error:", error);
-      // Still redirect to success since no-cors mode doesn't allow error detection
-      navigate('/contact/success');
+
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...formData, plan: selectedPlan, token }),
+        signal: AbortSignal.timeout(20_000),
+      });
+      if (!response.ok || !(await response.json()).ok) throw new Error("Message not accepted");
+      navigate("/contact/success", { state: { submitted: true } });
+    } catch {
+      setSubmitError("We couldn’t confirm your message was sent. Your details are still here. Try again or email us directly.");
     } finally {
       setIsSubmitting(false);
     }
@@ -173,7 +165,7 @@ const Contact: React.FC = () => {
         >
           <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 rounded-3xl blur-2xl" />
           <div className="relative glass rounded-3xl p-8 md:p-12">
-            <form onSubmit={handleSubmit} className="space-y-6">
+            <form noValidate onSubmit={handleSubmit} className="space-y-6">
               {/* Name Field */}
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-neutral-300 mb-2">
@@ -183,6 +175,8 @@ const Contact: React.FC = () => {
                   type="text"
                   id="name"
                   name="name"
+                  maxLength={120}
+                  required
                   value={formData.name}
                   onChange={handleInputChange}
                   className={`w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none ${
@@ -208,6 +202,8 @@ const Contact: React.FC = () => {
                   type="email"
                   id="email"
                   name="email"
+                  maxLength={254}
+                  required
                   value={formData.email}
                   onChange={handleInputChange}
                   className={`w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none ${
@@ -233,6 +229,7 @@ const Contact: React.FC = () => {
                   type="text"
                   id="company"
                   name="company"
+                  maxLength={160}
                   value={formData.company}
                   onChange={handleInputChange}
                   className="w-full px-4 py-3 rounded-xl bg-black/30 backdrop-blur border border-purple-500/20 text-white placeholder:text-neutral-400 focus:ring-2 focus:ring-purple-500/50 focus:outline-none"
@@ -248,6 +245,8 @@ const Contact: React.FC = () => {
                 <textarea
                   id="message"
                   name="message"
+                  maxLength={5000}
+                  required
                   value={formData.message}
                   onChange={handleInputChange}
                   rows={4}
@@ -272,6 +271,8 @@ const Contact: React.FC = () => {
                     type="checkbox"
                     id="privacyConsent"
                     name="privacyConsent"
+                    required
+                    aria-describedby={errors.privacyConsent ? "privacy-error" : undefined}
                     checked={formData.privacyConsent}
                     onChange={handleInputChange}
                     className="mt-1 w-4 h-4 rounded border-white/20 bg-black/30 text-purple-500 focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0 cursor-pointer accent-purple-500"
@@ -285,15 +286,24 @@ const Contact: React.FC = () => {
                   </label>
                 </div>
                 {errors.privacyConsent && (
-                  <div className="flex items-center mt-2 text-red-400 text-sm">
+                  <div id="privacy-error" className="flex items-center mt-2 text-red-400 text-sm">
                     <AlertCircle className="w-4 h-4 mr-2" />
                     {errors.privacyConsent}
                   </div>
                 )}
               </div>
 
+              {selectedPlan && <p className="text-sm text-neutral-200">Selected plan: {selectedPlan}</p>}
+              {submitError && <p role="alert" className="text-sm text-red-300">{submitError}</p>}
+              <a
+                className="block break-all text-center text-sm text-purple-300 underline"
+                href={`mailto:danielhowlett2002@gmail.com?subject=${encodeURIComponent("Pixel Lift website inquiry")}&body=${encodeURIComponent([selectedPlan && `Plan: ${selectedPlan}`, formData.name && `Name: ${formData.name}`, formData.email && `Email: ${formData.email}`, formData.company && `Company: ${formData.company}`, formData.message].filter(Boolean).join("\n"))}`}
+              >
+                Email danielhowlett2002@gmail.com directly
+              </a>
+
               {/* reCAPTCHA Notice */}
-              <div className="text-xs text-gray-400 text-center">
+              <div className="text-sm text-gray-300 text-center">
                 This site is protected by reCAPTCHA and the Google{" "}
                 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-300 underline">
                   Privacy Policy

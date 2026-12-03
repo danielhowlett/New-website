@@ -52,7 +52,7 @@ const Terms: React.FC = () => {
           <section className="mb-8">
             <h2 className="text-2xl font-bold text-white mb-4">4) Pricing & Payment</h2>
             <ul className="list-disc list-inside text-neutral-300 mb-4 space-y-2">
-              <li><strong className="text-white">Subscription:</strong> $20 per month — covers design, build, hosting, maintenance, and support.</li>
+              <li><strong className="text-white">Subscription:</strong> $50 monthly or $510 billed annually for the standard plan, including design, build, hosting, maintenance, and support. Custom projects are quoted separately.</li>
               <li><strong className="text-white">No Setup Fee:</strong> There is no upfront cost or one-time setup fee.</li>
               <li><strong className="text-white">When Charged:</strong> The monthly subscription begins when you sign up; your first payment is processed immediately, then recurs monthly.</li>
             </ul>
@@ -78,7 +78,7 @@ const Terms: React.FC = () => {
               <strong className="text-white">Subscription Cancellation:</strong> You may cancel your subscription at any time. Your service will continue through the end of your paid billing period.
             </p>
             <p className="text-neutral-300 mb-2">
-              <strong className="text-white">Refunds:</strong> No refunds for partially used months. There are no cancellation fees.
+              <strong className="text-white">Refunds:</strong> No refunds for partially used billing periods. There are no cancellation fees.
             </p>
             <p className="text-neutral-300">
               <strong className="text-white">Non-Payment:</strong> We may pause or terminate work for non-payment; hosting may be suspended after notice.
@@ -104,7 +104,7 @@ const Terms: React.FC = () => {
 
           {/* Section 8 */}
           <section className="mb-8">
-            <h2 className="text-2xl font-bold text-white mb-4">8) Hosting & Maintenance ($20/month)</h2>
+            <h2 className="text-2xl font-bold text-white mb-4">8) Hosting & Maintenance ($50/month)</h2>
             <p className="text-neutral-300 mb-3">
               <strong className="text-white">Included:</strong>
             </p>
@@ -175,7 +175,7 @@ const Terms: React.FC = () => {
             <p className="text-neutral-300">
               <strong className="text-white">Pixel Lift</strong><br />
               2011 Tammy Dr., Springfield, Tennessee 37172<br />
-              <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">info@pixel-lift.com</a>
+              <a href="mailto:danielhowlett2002@gmail.com" className="text-purple-400 hover:text-purple-300 transition-colors">danielhowlett2002@gmail.com</a>
             </p>
           </section>
 

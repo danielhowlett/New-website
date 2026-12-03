@@ -13,7 +13,7 @@ const Privacy: React.FC = () => {
           </p>
           <p className="text-neutral-400 mb-12">
             2011 Tammy Dr., Springfield, Tennessee<br />
-            <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">info@pixel-lift.com</a><br />
+            <a href="mailto:danielhowlett2002@gmail.com" className="text-purple-400 hover:text-purple-300 transition-colors">danielhowlett2002@gmail.com</a><br />
             Effective date: October 16, 2025
           </p>
 
@@ -100,7 +100,7 @@ const Privacy: React.FC = () => {
             </p>
             <ul className="list-disc list-inside text-neutral-300 mb-4 space-y-1">
               <li>Payment processing: Stripe</li>
-              <li>Forms / file intake: Google Forms / Tally</li>
+              <li>Website contact form: Cloudflare Workers, Google reCAPTCHA, and Resend</li>
               <li>Project docs & links: Notion / Google Drive</li>
               <li>Hosting & infrastructure: Replit / Cloudflare / Netlify</li>
             </ul>
@@ -134,7 +134,7 @@ const Privacy: React.FC = () => {
           <section className="mb-8">
             <h2 className="text-2xl font-bold text-white mb-4">9) Your choices & rights</h2>
             <p className="text-neutral-300 mb-2">
-              <strong className="text-white">Access / update:</strong> Email <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">info@pixel-lift.com</a> to request access, correction, or deletion (subject to legal retention requirements).
+              <strong className="text-white">Access / update:</strong> Email <a href="mailto:danielhowlett2002@gmail.com" className="text-purple-400 hover:text-purple-300 transition-colors">danielhowlett2002@gmail.com</a> to request access, correction, or deletion (subject to legal retention requirements).
             </p>
             <p className="text-neutral-300 mb-2">
               <strong className="text-white">Cookies:</strong> Control cookies in your browser settings.
@@ -143,7 +143,7 @@ const Privacy: React.FC = () => {
               <strong className="text-white">Emails:</strong> You can opt out of non-essential emails by replying "unsubscribe."
             </p>
             <p className="text-neutral-300">
-              <strong className="text-white">Residents of certain regions (e.g., California/EEA/UK):</strong> Depending on where you live, you may have additional rights (e.g., to access, delete, or port personal data, or object/restrict processing). We honor applicable laws. To exercise a right, email <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">info@pixel-lift.com</a> and include your location so we can process the request under the correct rules.
+              <strong className="text-white">Residents of certain regions (e.g., California/EEA/UK):</strong> Depending on where you live, you may have additional rights (e.g., to access, delete, or port personal data, or object/restrict processing). We honor applicable laws. To exercise a right, email <a href="mailto:danielhowlett2002@gmail.com" className="text-purple-400 hover:text-purple-300 transition-colors">danielhowlett2002@gmail.com</a> and include your location so we can process the request under the correct rules.
             </p>
           </section>
 
@@ -186,7 +186,7 @@ const Privacy: React.FC = () => {
               If you have questions or requests, contact:<br />
               <strong className="text-white">Pixel Lift</strong><br />
               2011 Tammy Dr., Springfield, Tennessee<br />
-              Email: <a href="mailto:info@pixel-lift.com" className="text-purple-400 hover:text-purple-300 transition-colors">info@pixel-lift.com</a>
+              Email: <a href="mailto:danielhowlett2002@gmail.com" className="text-purple-400 hover:text-purple-300 transition-colors">danielhowlett2002@gmail.com</a>
             </p>
           </section>
 

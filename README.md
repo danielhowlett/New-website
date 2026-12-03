@@ -87,3 +87,13 @@ react-vite-ui/
 ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](https://choosealicense.com/licenses/mit/) file for details.
+
+### Contact form delivery
+
+The Cloudflare Worker handles `POST /api/contact` and sends accepted inquiries to the Gmail address in `worker/index.js`. Configure the following on the deployed Worker before enabling automatic delivery.
+
+- `RECAPTCHA_SECRET_KEY` for the reCAPTCHA v3 site key in `index.html`. The reCAPTCHA key must allow the deployed hostname.
+- `RESEND_API_KEY` with sending access.
+- `CONTACT_FROM_EMAIL` using a sender address on a domain verified in Resend. The address does not require a paid mailbox.
+
+Set credentials as Cloudflare Worker secrets. After deployment, submit a test inquiry from the production hostname and confirm it arrives. The contact page offers direct email if the form cannot confirm delivery.
