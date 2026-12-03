@@ -1,14 +1,14 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Button from "../components/Button";
-import MobileCarousel from "../components/MobileCarousel";
+import PortfolioProjects from "../components/PortfolioProjects";
 
 const Portfolio: React.FC = () => {
   useEffect(() => {
     document.title = "Our Portfolio - Professional Website Examples | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Explore our portfolio of professional websites built for $20/month. See real examples of custom sites we\'ve created for contractors, DJs, property managers, and small businesses across Nashville and beyond.');
+      metaDescription.setAttribute('content', 'Explore Pixel Lift websites for construction, consulting, and chiropractic care.');
     }
 
     // Fire pageview to Google Analytics
@@ -32,84 +32,11 @@ const Portfolio: React.FC = () => {
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            Every site you see here was designed, developed, and launched for just $20/month with no setup fees or hidden costs.
+            Explore websites for a contractor, an automation consultancy, and a chiropractic practice.
           </p>
         </div>
 
-        {/* Featured Projects Grid */}
-        <MobileCarousel className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-          {/* Project 1 - HC Construction */}
-          <div className="relative">
-            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-            <div className="relative glass rounded-3xl p-8">
-              <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
-                <img
-                  src="/hc-construction-demo.png"
-                  alt="HC Construction website - premium home remodeling and roofing"
-                  className="w-full h-64 object-contain border border-purple-400/20"
-                />
-              </div>
-              <div className="text-center">
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
-                  HC Construction — Premium Home Remodeling & Roofing
-                </h3>
-                <Button asChild size="md" variant="primary">
-                  <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
-                    View Live Demo
-                  </a>
-                </Button>
-              </div>
-            </div>
-          </div>
-
-          {/* Project 2 - Cut Off DJ */}
-          <div className="relative">
-            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-            <div className="relative glass rounded-3xl p-8">
-              <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
-                <img
-                  src="/cutoff-dj-demo.png"
-                  alt="Cut Off Nashville DJ portfolio website"
-                  className="w-full h-64 object-contain border border-purple-400/20"
-                />
-              </div>
-              <div className="text-center">
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
-                  Cut Off — Nashville DJ Portfolio Site
-                </h3>
-                <Button asChild size="md" variant="primary">
-                  <a href="https://cutoffmusic.com/" target="_blank" rel="noopener noreferrer">
-                    View Live Demo
-                  </a>
-                </Button>
-              </div>
-            </div>
-          </div>
-
-          {/* Project 3 - Stay Ready */}
-          <div className="relative">
-            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-            <div className="relative glass rounded-3xl p-8">
-              <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
-                <img
-                  src="/stay-ready-demo.png"
-                  alt="Stay Ready short-term rental management website"
-                  className="w-full h-64 object-contain border border-purple-400/20"
-                />
-              </div>
-              <div className="text-center">
-                <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
-                  Stay Ready — Short-Term Rental Management Site
-                </h3>
-                <Button asChild size="md" variant="primary">
-                  <a href="https://stayready.cloud" target="_blank" rel="noopener noreferrer">
-                    View Live Demo
-                  </a>
-                </Button>
-              </div>
-            </div>
-          </div>
-        </MobileCarousel>
+        <PortfolioProjects />
 
         {/* Benefits */}
         <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
@@ -117,7 +44,7 @@ const Portfolio: React.FC = () => {
           <ul className="space-y-4 text-neutral-300 text-lg">
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Industry Diversity:</strong> We've successfully built websites for contractors, musicians, property managers, retailers, and service providers</span>
+              <span><strong className="text-white">Industry Diversity:</strong> See how the layout and calls to action fit three different businesses</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
@@ -125,7 +52,7 @@ const Portfolio: React.FC = () => {
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Fast Turnaround:</strong> All portfolio sites were completed within 5-10 business days from project kickoff</span>
+              <span><strong className="text-white">Fast Turnaround:</strong> Most standard sites launch 5–10 business days after we receive your content</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
@@ -141,7 +68,7 @@ const Portfolio: React.FC = () => {
         {/* Primary CTA */}
         <div className="text-center mb-8">
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Join Our Portfolio?</h2>
-          <p className="text-xl text-neutral-300 mb-8">Get your professional website built in 5-10 days for just $20/month</p>
+          <p className="text-xl text-neutral-300 mb-8">Get a managed website from $50/month</p>
           <Button asChild size="lg" variant="primary">
             <Link to="/contact">Start Your Project Today</Link>
           </Button>

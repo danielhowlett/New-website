@@ -8,7 +8,7 @@ const Features: React.FC = () => {
     document.title = "Website Features & Inclusions - Everything You Get | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Discover what\'s included in every $20/month Pixel Lift website: custom design, responsive mobile layout, hosting, SSL security, SEO setup, monthly content updates, and unlimited support. No hidden fees or surprise charges.');
+      metaDescription.setAttribute('content', 'Discover what\'s included in every $50/month Pixel Lift website: custom design, responsive mobile layout, hosting, SSL security, SEO setup, monthly content updates, and unlimited support. No hidden fees or surprise charges.');
     }
 
     // Fire pageview to Google Analytics
@@ -32,7 +32,7 @@ const Features: React.FC = () => {
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            Your $20/month subscription includes everything you need for a professional website. No nickel-and-diming, no surprise charges, no hidden fees.
+            Your $50/month subscription includes everything you need for a professional website. No nickel-and-diming, no surprise charges, no hidden fees.
           </p>
         </div>
 
@@ -149,7 +149,7 @@ const Features: React.FC = () => {
           <ul className="space-y-4 text-neutral-300 text-lg">
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">No Upfront Costs:</strong> Start with zero investment—just $20/month with no setup fees or deposits required</span>
+              <span><strong className="text-white">No Upfront Costs:</strong> Start with zero investment—just $50/month with no setup fees or deposits required</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
@@ -161,7 +161,7 @@ const Features: React.FC = () => {
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Fast Launch:</strong> Your site goes live in 5-10 business days, not months like traditional agencies</span>
+              <span><strong className="text-white">Fast Launch:</strong> Most standard sites launch 5–10 business days after we receive your content</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
@@ -173,7 +173,7 @@ const Features: React.FC = () => {
         {/* Primary CTA */}
         <div className="text-center mb-8">
           <h2 className="text-3xl font-bold text-white mb-4">Get Started Today</h2>
-          <p className="text-xl text-neutral-300 mb-8">Launch your professional website in 5-10 days for just $20/month</p>
+          <p className="text-xl text-neutral-300 mb-8">Get a managed website from $50/month</p>
           <Button asChild size="lg" variant="primary">
             <Link to="/contact">Start Your Project</Link>
           </Button>

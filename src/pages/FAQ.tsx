@@ -13,7 +13,7 @@ const FAQ: React.FC = () => {
     document.title = "Frequently Asked Questions - Your Questions Answered | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Get answers to common questions about Pixel Lift\'s $20/month website service. Learn about our pricing, turnaround times, included features, cancellation policy, and how we compare to traditional web design agencies.');
+      metaDescription.setAttribute('content', 'Get answers to common questions about Pixel Lift\'s $50/month website service. Learn about our pricing, turnaround times, included features, cancellation policy, and how we compare to traditional web design agencies.');
     }
 
     // Fire pageview to Google Analytics
@@ -37,7 +37,7 @@ const FAQ: React.FC = () => {
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            Everything you need to know about getting a professional website for just $20/month. Can't find your answer? Contact us anytime.
+            Everything you need to know about getting a professional website for just $50/month. Can't find your answer? Contact us anytime.
           </p>
         </div>
 
@@ -51,7 +51,7 @@ const FAQ: React.FC = () => {
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
-              <span><strong className="text-white">Quick Turnaround:</strong> Your website launches in 5-10 business days, not the 6-12 weeks typical agencies require</span>
+              <span><strong className="text-white">Quick Turnaround:</strong> Most standard sites launch 5–10 business days after we receive your content</span>
             </li>
             <li className="flex items-start gap-3">
               <span className="text-purple-400 text-2xl">•</span>
@@ -77,7 +77,7 @@ const FAQ: React.FC = () => {
               <AccordionItem value="item-1" className="border-none">
                 <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
                   <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                    What does the $20/month cover?
+                    What does the $50/month cover?
                   </AccordionTrigger>
                   <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
                     Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
@@ -113,7 +113,7 @@ const FAQ: React.FC = () => {
                     Can I cancel anytime?
                   </AccordionTrigger>
                   <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                    Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used months, but there are no cancellation fees.
+                    Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used billing periods, but there are no cancellation fees.
                   </AccordionContent>
                 </div>
               </AccordionItem>
@@ -124,7 +124,7 @@ const FAQ: React.FC = () => {
                     Do you offer discounts for annual plans?
                   </AccordionTrigger>
                   <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                    Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
+                    Yes. The annual plan is $510 paid yearly, saving $90 (15%) compared with twelve monthly payments. Contact us to switch billing plans.
                   </AccordionContent>
                 </div>
               </AccordionItem>
@@ -135,7 +135,7 @@ const FAQ: React.FC = () => {
                     Do I own my website?
                   </AccordionTrigger>
                   <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                    You own all the content and branding. The website code and hosting are part of your subscription. If you cancel, you can request a copy of your site files for a one-time export fee.
+                    You own all the content and branding. Hosting is part of your subscription. If you cancel, you can request the compiled site files for a one-time export fee. You own the final compiled website upon full payment.
                   </AccordionContent>
                 </div>
               </AccordionItem>

@@ -1,12 +1,12 @@
-import React from "react";
+import PortfolioProjects from "../components/PortfolioProjects";
+import React, { lazy, Suspense } from "react";
 import { Link } from "react-router-dom";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Star } from "lucide-react";
 import Button from "../components/Button";
 import OrganicDivider from "../components/OrganicDivider";
 import MobileCarousel from "../components/MobileCarousel";
 import { BuildIcon, HostIcon, MaintainIcon } from "../components/icons/AbstractIcons";
-import PixelBlastBackground from "../components/backgrounds/PixelBlastBackground";
 import {
   Accordion,
   AccordionContent,
@@ -14,24 +14,20 @@ import {
   AccordionTrigger,
 } from "../components/ui/accordion";
 
+const PixelBlastBackground = lazy(() => import("../components/backgrounds/PixelBlastBackground"));
+
 const Home: React.FC = () => {
+  const reduceMotion = useReducedMotion();
   return (
     <div className="relative min-h-screen">
-      {/* Skip to content link for accessibility */}
-      <a
-        href="#content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-blue-600 text-white px-4 py-2 rounded-md z-50 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:ring-offset-0"
-      >
-        Skip to main content
-      </a>
 
       {/* PixelBlast Background - layered above SiteBackground */}
       <div className="absolute inset-0 -z-40 pointer-events-none">
-        <PixelBlastBackground />
+        {!reduceMotion && <Suspense fallback={null}><PixelBlastBackground /></Suspense>}
       </div>
 
       {/* Main Content */}
-      <main id="content" className="relative z-10">
+      <div className="relative z-10">
         {/* Hero Section */}
         <section className="relative isolate min-h-screen flex items-center justify-center">
           <motion.div
@@ -46,18 +42,18 @@ const Home: React.FC = () => {
                 Professional websites.
                 <br />
                 <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
-                  Just $20/month.
+                  Just $50/month.
                 </span>
               </h1>
               <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-                Design, build, hosting, and support — all included. Get a modern website delivered in 5–10 days with no setup fees or hidden costs.
+                Get a custom website of up to three pages with hosting, support, and one content update per month. Most sites launch 5–10 business days after we receive your content.
               </p>
             </div>
             
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-6 justify-center pt-4">
               <Button asChild size="lg" variant="primary">
-                <Link to="/contact">Start for $20/month</Link>
+                <Link to="/contact?plan=monthly">Start for $50/month</Link>
               </Button>
               <Button asChild size="lg" variant="secondary">
                 <Link to="/pricing">See What's Included</Link>
@@ -143,95 +139,7 @@ const Home: React.FC = () => {
               </p>
             </div>
 
-            {/* Featured Projects Grid */}
-            <MobileCarousel className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {/* Project 1 - HC Construction */}
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-                <div className="relative glass rounded-3xl p-8">
-                  {/* Project Image */}
-                  <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
-                    <img
-                      src="/hc-construction-demo.png"
-                      alt="HC Construction website - premium home remodeling and roofing built for $20/month"
-                      className="w-full h-64 object-contain border border-purple-400/20"
-                    />
-                  </div>
-                  
-                  {/* Project Details */}
-                  <div className="text-center">
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
-                      HC Construction — Premium Home Remodeling & Roofing
-                    </h3>
-                    
-                    {/* CTA Button */}
-                    <Button asChild size="md" variant="primary">
-                      <a href="https://realestatedemosite-danielhowlett20.replit.app" target="_blank" rel="noopener noreferrer">
-                        View Live Demo
-                      </a>
-                    </Button>
-                  </div>
-                </div>
-              </div>
-
-              {/* Project 2 - Cut Off DJ */}
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-                <div className="relative glass rounded-3xl p-8">
-                  {/* Project Image */}
-                  <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
-                    <img
-                      src="/cutoff-dj-demo.png"
-                      alt="Cut Off Nashville DJ portfolio website built for $20/month"
-                      className="w-full h-64 object-contain border border-purple-400/20"
-                    />
-                  </div>
-                  
-                  {/* Project Details */}
-                  <div className="text-center">
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
-                      Cut Off — Nashville DJ Portfolio Site
-                    </h3>
-                    
-                    {/* CTA Button */}
-                    <Button asChild size="md" variant="primary">
-                      <a href="https://cutoffmusic.com/" target="_blank" rel="noopener noreferrer">
-                        View Live Demo
-                      </a>
-                    </Button>
-                  </div>
-                </div>
-              </div>
-
-              {/* Project 3 - Stay Ready */}
-              <div className="relative">
-                <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl" />
-                <div className="relative glass rounded-3xl p-8">
-                  {/* Project Image */}
-                  <div className="mb-6 bg-white/5 rounded-2xl overflow-hidden">
-                    <img
-                      src="/stay-ready-demo.png"
-                      alt="Stay Ready short-term rental management website built for $20/month"
-                      className="w-full h-64 object-contain border border-purple-400/20"
-                    />
-                  </div>
-                  
-                  {/* Project Details */}
-                  <div className="text-center">
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
-                      Stay Ready — Short-Term Rental Management Site
-                    </h3>
-                    
-                    {/* CTA Button */}
-                    <Button asChild size="md" variant="primary">
-                      <a href="https://stayready.cloud" target="_blank" rel="noopener noreferrer">
-                        View Live Demo
-                      </a>
-                    </Button>
-                  </div>
-                </div>
-              </div>
-            </MobileCarousel>
+            <PortfolioProjects />
           </div>
         </section>
 
@@ -345,9 +253,9 @@ const Home: React.FC = () => {
                 <div className="relative glass rounded-3xl p-8 md:p-10">
                   <div className="grid md:grid-cols-2 gap-8 items-center">
                     <div>
-                      <div className="text-5xl md:text-6xl font-bold text-white mb-2">$20</div>
+                      <div className="text-5xl md:text-6xl font-bold text-white mb-2">$50</div>
                       <div className="text-xl text-neutral-300 mb-6">per month — everything included</div>
-                      <div className="text-2xl font-semibold text-purple-400">$0 upfront</div>
+                      <div className="text-2xl font-semibold text-purple-400">No setup fee</div>
                       <div className="text-lg text-neutral-300">no setup fees or hidden costs</div>
                     </div>
                     <div className="space-y-4">
@@ -388,7 +296,7 @@ const Home: React.FC = () => {
                     <AccordionItem value="item-1" className="border-none">
                       <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden">
                         <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline">
-                          What does the $20/month cover?
+                          What does the $50/month cover?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
                           Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
@@ -424,7 +332,7 @@ const Home: React.FC = () => {
                           Can I cancel anytime?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used months, but there are no cancellation fees.
+                          Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used billing periods, but there are no cancellation fees.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -435,7 +343,7 @@ const Home: React.FC = () => {
                           Do you offer discounts for annual plans?
                         </AccordionTrigger>
                         <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                          Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
+                          Yes. The annual plan is $510 paid yearly, saving $90 (15%) compared with twelve monthly payments. Contact us to switch billing plans.
                         </AccordionContent>
                       </div>
                     </AccordionItem>
@@ -448,13 +356,13 @@ const Home: React.FC = () => {
             <div className="text-center">
               <Button asChild size="lg" variant="primary">
                 <Link to="/contact">
-                  Start for $20/month
+                  Start for $50/month
                 </Link>
               </Button>
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 };

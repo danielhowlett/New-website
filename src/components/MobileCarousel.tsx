@@ -26,7 +26,7 @@ const MobileCarousel: React.FC<MobileCarouselProps> = ({ children, className = '
       const scrollWidth = container.scrollWidth / children.length;
       container.scrollTo({
         left: scrollWidth * index,
-        behavior: 'smooth'
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
       });
       setCurrentIndex(index);
     }

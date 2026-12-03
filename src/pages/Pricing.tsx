@@ -12,10 +12,10 @@ import {
 
 const Pricing: React.FC = () => {
   useEffect(() => {
-    document.title = "Pricing - Just $20/Month for Professional Websites | Pixel Lift";
+    document.title = "Pricing - Just $50/Month for Professional Websites | Pixel Lift";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Get a professional website for just $20/month with no setup fees or hidden costs. Includes custom design, hosting, SSL, monthly updates, and unlimited support. Cancel anytime.');
+      metaDescription.setAttribute('content', 'Get a professional website for just $50/month with no setup fees or hidden costs. Includes custom design, hosting, SSL, monthly updates, and unlimited support. Cancel anytime.');
     }
 
     // Fire pageview to Google Analytics
@@ -38,57 +38,43 @@ const Pricing: React.FC = () => {
           className="text-center mb-20"
         >
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            One simple
+            Website
             <br />
             <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-violet-400 bg-clip-text text-transparent">
-              plan
+              plans
             </span>
           </h1>
           <p className="text-xl md:text-2xl text-neutral-300 max-w-3xl mx-auto leading-relaxed">
-            No hidden fees, no surprises. Just one straightforward plan that covers everything you need.
+            Choose monthly or annual billing for a managed website, or get a quote for a larger project.
           </p>
         </motion.div>
 
-        {/* Pricing Card */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.1 }}
-          viewport={{ once: true }}
-          className="max-w-4xl mx-auto mb-16"
-        >
-          <div className="relative group">
-            <div className="absolute inset-0 bg-gradient-to-br from-purple-500/20 to-indigo-500/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
-            <div className="relative glass rounded-3xl p-8 md:p-10">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="text-5xl md:text-6xl font-bold text-white mb-2">$20</div>
-                  <div className="text-xl text-neutral-300 mb-6">per month — everything included</div>
-                  <div className="text-2xl font-semibold text-purple-400">$0 upfront</div>
-                  <div className="text-lg text-neutral-300">no setup fees or hidden costs</div>
-                </div>
-                <div className="space-y-4">
-                  <div className="flex items-center space-x-3">
-                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">Custom design & development (up to 3 pages)</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">Hosting, SSL & uptime monitoring</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">1 content update per month</span>
-                  </div>
-                  <div className="flex items-center space-x-3">
-                    <div className="w-2 h-2 bg-purple-400 rounded-full flex-shrink-0"></div>
-                    <span className="text-neutral-300">Direct support & maintenance</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </motion.div>
+        <div className="mb-12 grid gap-5 md:grid-cols-3">
+          {[
+            { name: "Monthly", price: "$50 / month", detail: "Billed monthly. No setup fee.", link: "monthly", action: "Choose Monthly" },
+            { name: "Annual", price: "$510 / year", detail: "Billed yearly. Save $90 (15%) over monthly billing.", link: "annual", action: "Choose Annual" },
+            { name: "Custom", price: "Request a quote", detail: "For more than three pages, integrations, or a larger project.", link: "custom", action: "Discuss Your Project" },
+          ].map((plan) => (
+            <article key={plan.link} className="glass flex flex-col rounded-3xl p-6">
+              <h2 className="text-lg font-semibold text-purple-300">{plan.name}</h2>
+              <p className="my-3 text-2xl font-bold text-white">{plan.price}</p>
+              <p className="mb-6 flex-1 text-neutral-200">{plan.detail}</p>
+              <Button asChild size="md" variant={plan.link === "annual" ? "primary" : "secondary"}>
+                <Link to={`/contact?plan=${plan.link}`}>{plan.action}</Link>
+              </Button>
+            </article>
+          ))}
+        </div>
+
+        <section className="glass mb-16 rounded-3xl p-6 md:p-8">
+          <h2 className="mb-4 text-2xl font-bold text-white">Included with Monthly and Annual</h2>
+          <ul className="grid list-disc gap-x-8 gap-y-2 pl-5 text-neutral-200 sm:grid-cols-2">
+            <li>Custom responsive website, up to three pages</li>
+            <li>Hosting, SSL, and uptime monitoring</li>
+            <li>Basic SEO and one content update per month</li>
+            <li>Direct support and security maintenance</li>
+          </ul>
+        </section>
 
         {/* Organic Divider */}
         <OrganicDivider variant="dots" className="mb-20" />
@@ -110,7 +96,7 @@ const Pricing: React.FC = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-indigo-500/10 rounded-2xl blur-lg" />
                 <div className="relative glass rounded-2xl overflow-hidden">
                   <div className="overflow-x-auto">
-                    <table className="w-full">
+                    <table className="responsive-pricing-table w-full">
                       <thead>
                         <tr className="border-b border-purple-400/20">
                           <th className="px-6 py-4 text-left text-white font-semibold">Feature</th>
@@ -126,7 +112,7 @@ const Pricing: React.FC = () => {
                         </tr>
                         <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
                           <td className="px-6 py-4 text-neutral-300">Monthly Cost (All-Inclusive)</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$20/month</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">$50/month</td>
                           <td className="px-6 py-4 text-center text-neutral-400">$100+/month</td>
                         </tr>
                         <tr className="border-b border-purple-400/10">
@@ -136,7 +122,7 @@ const Pricing: React.FC = () => {
                         </tr>
                         <tr className="border-b border-purple-400/10 bg-[#2d255f]/30">
                           <td className="px-6 py-4 text-neutral-300">Delivery Time</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">5–10 days</td>
+                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">5–10 business days</td>
                           <td className="px-6 py-4 text-center text-neutral-400">4–6 weeks</td>
                         </tr>
                         <tr className="border-b border-purple-400/10">
@@ -146,8 +132,8 @@ const Pricing: React.FC = () => {
                         </tr>
                         <tr>
                           <td className="px-6 py-4 text-neutral-300">SEO & SSL</td>
-                          <td className="px-6 py-4 text-center text-purple-400 font-semibold">Included</td>
-                          <td className="px-6 py-4 text-center text-neutral-400">Often extra cost</td>
+                          <td data-label="Pixel Lift" className="px-6 py-4 text-center text-purple-400 font-semibold">Included</td>
+                          <td data-label="Traditional agency" className="px-6 py-4 text-center text-neutral-400">Often extra cost</td>
                         </tr>
                       </tbody>
                     </table>
@@ -166,7 +152,7 @@ const Pricing: React.FC = () => {
             >
               <Button asChild size="lg" variant="primary">
                 <Link to="/contact">
-                  Start for $20/month
+                  Start for $50/month
                 </Link>
               </Button>
             </motion.div>
@@ -201,7 +187,7 @@ const Pricing: React.FC = () => {
                   <AccordionItem value="item-1" className="border-none">
                     <div className="bg-[#1b1535]/80 backdrop-blur-sm border border-white/10 rounded-xl overflow-hidden hover:border-purple-500/30 transition-all duration-300">
                       <AccordionTrigger className="px-6 py-5 text-white text-lg font-semibold hover:no-underline hover:text-purple-300">
-                        What does the $20/month cover?
+                        What does the $50/month cover?
                       </AccordionTrigger>
                       <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
                         Everything you need for a professional website: custom design and development (up to 3 pages), responsive design for all devices, basic SEO setup, hosting, SSL certificate, domain management, uptime monitoring, security updates, and one content revision per month. No setup fees, no hidden costs.
@@ -237,7 +223,7 @@ const Pricing: React.FC = () => {
                         Can I cancel anytime?
                       </AccordionTrigger>
                       <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                        Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used months, but there are no cancellation fees.
+                        Yes. You may cancel your subscription at any time. Your service will continue through the end of your paid billing period. No refunds for partially used billing periods, but there are no cancellation fees.
                       </AccordionContent>
                     </div>
                   </AccordionItem>
@@ -248,7 +234,7 @@ const Pricing: React.FC = () => {
                         Do you offer discounts for annual plans?
                       </AccordionTrigger>
                       <AccordionContent className="px-6 pb-5 text-gray-300 leading-relaxed">
-                        Yes! Pay annually and save 15% on your subscription. That's just $204/year instead of $240 — two months free. Contact us to switch to annual billing at any time.
+                        Yes. The annual plan is $510 paid yearly, saving $90 (15%) compared with twelve monthly payments. Contact us to switch billing plans.
                       </AccordionContent>
                     </div>
                   </AccordionItem>

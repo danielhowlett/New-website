@@ -72,7 +72,7 @@ const Footer: React.FC = () => {
           </nav>
 
           {/* Tech Stack */}
-          <div className="text-gray-500 text-xs transition-colors duration-300 hover:text-gray-400">
+          <div className="text-gray-300 text-sm">
             Built with React + Vite
           </div>
         </div>
